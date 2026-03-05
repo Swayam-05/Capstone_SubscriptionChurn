@@ -1,0 +1,2501 @@
+user_id,signup_date,city_tier,segment,preferred_device,acquisition_channel,tenure_days,lifetime_paid_months,last_active_date,engagement_band
+U000001,2025-05-27,1,value,mobile,paid_social,150,5,2026-01-30,Very High
+U000002,2025-11-15,1,regular,web,search,70,2,2026-01-30,Medium
+U000003,2025-10-16,1,regular,web,referral,90,3,2026-01-30,High
+U000004,2025-08-23,2,regular,web,referral,154,5,2026-01-30,High
+U000005,2025-08-21,1,regular,mobile,organic,155,5,2026-01-30,High
+U000006,2025-12-06,3,value,mobile,organic,49,1,2026-01-30,Medium
+U000007,2025-05-26,3,value,mobile,organic,248,8,2026-01-30,Very High
+U000008,2025-10-27,3,value,web,organic,90,3,2026-01-30,High
+U000009,2025-06-24,2,premium,web,search,213,5,2026-01-30,Very High
+U000010,2025-05-28,3,value,web,organic,243,7,2026-01-30,Very High
+U000011,2025-09-14,1,premium,mobile,paid_social,131,4,2026-01-30,High
+U000012,2026-01-04,2,value,web,organic,19,1,2026-01-30,Low
+U000013,2025-11-05,2,value,web,organic,86,2,2026-01-30,Medium
+U000014,2025-11-12,3,value,mobile,paid_social,60,2,2026-01-30,Medium
+U000015,2025-11-01,2,value,web,search,60,2,2026-01-30,Medium
+U000016,2025-11-18,3,regular,mobile,search,71,2,2026-01-30,Medium
+U000017,2025-09-10,1,regular,web,referral,141,4,2026-01-30,High
+U000018,2025-06-06,3,value,,email,236,7,2026-01-30,Very High
+U000019,2025-12-01,2,regular,web,search,53,1,2026-01-30,Medium
+U000020,2025-08-26,2,regular,web,organic,153,4,2026-01-30,High
+U000021,2025-09-07,3,premium,web,organic,141,4,2026-01-30,High
+U000022,2025-08-06,2,premium,web,email,177,5,2026-01-30,High
+U000023,2025-06-19,2,regular,mobile,paid_social,150,5,2026-01-30,Very High
+U000024,2025-12-23,2,regular,web,paid_social,37,1,2026-01-30,Medium
+U000025,2025-11-17,1,regular,web,paid_social,73,2,2026-01-30,Medium
+U000026,2025-10-13,2,regular,mobile,organic,60,2,2026-01-30,High
+U000027,2025-08-14,1,regular,web,search,90,3,2026-01-30,High
+U000028,2025-11-27,1,value,mobile,referral,30,1,2026-01-30,Medium
+U000029,2025-09-18,3,regular,mobile,referral,130,4,2026-01-30,High
+U000030,2025-08-24,2,premium,web,organic,152,4,2026-01-30,High
+U000031,2025-08-26,2,value,mobile,paid_social,156,5,2026-01-30,High
+U000032,2025-07-01,2,regular,web,organic,150,5,2026-01-30,Very High
+U000033,2025-05-28,2,premium,web,email,30,1,2026-01-30,Very High
+U000034,2025-09-21,2,value,web,organic,90,3,2026-01-30,High
+U000035,2025-12-13,3,regular,mobile,paid_social,47,1,2026-01-30,Medium
+U000036,2025-05-21,3,premium,mobile,organic,90,3,2026-01-30,Very High
+U000037,2025-12-06,2,premium,web,paid_social,52,1,2026-01-30,Medium
+U000038,2025-11-28,2,value,mobile,paid_social,61,1,2026-01-30,Medium
+U000039,2025-07-13,2,value,web,organic,195,6,2026-01-30,Very High
+U000040,2025-10-10,2,regular,mobile,referral,106,3,2026-01-30,High
+U000041,2025-06-15,2,value,mobile,referral,227,7,2026-01-30,Very High
+U000042,2025-11-11,2,value,mobile,referral,30,1,2026-01-30,Medium
+U000043,2025-10-27,2,value,mobile,organic,92,2,2026-01-30,High
+U000044,2025-08-01,2,value,mobile,paid_social,30,1,2026-01-30,Very High
+U000045,2025-05-22,2,regular,web,search,252,8,2026-01-30,Very High
+U000046,2026-01-03,2,regular,mobile,paid_social,23,1,2026-01-30,Low
+U000047,2025-08-24,1,regular,mobile,search,153,5,2026-01-30,High
+U000048,2025-12-15,1,regular,mobile,paid_social,30,1,2026-01-30,Medium
+U000049,2025-10-22,2,regular,web,organic,100,3,2026-01-30,High
+U000050,2025-11-16,2,value,mobile,search,30,1,2026-01-30,Medium
+U000051,2025-11-11,1,value,web,organic,79,2,2026-01-30,Medium
+U000052,2025-06-22,2,value,web,organic,222,7,2026-01-30,Very High
+U000053,2025-08-04,3,value,web,organic,60,2,2026-01-30,High
+U000054,2025-08-30,2,value,web,organic,60,2,2026-01-30,High
+U000055,2025-09-06,3,value,mobile,referral,60,2,2026-01-30,High
+U000056,2025-05-15,3,value,web,search,257,8,2026-01-30,Very High
+U000057,2025-09-19,2,regular,mobile,organic,129,4,2026-01-30,High
+U000058,2025-06-12,2,regular,mobile,referral,180,6,2026-01-30,Very High
+U000059,2025-11-07,1,premium,web,email,30,1,2026-01-30,Medium
+U000060,2025-10-23,3,regular,mobile,referral,95,3,2026-01-30,High
+U000061,2025-12-22,2,regular,web,referral,37,1,2026-01-30,Medium
+U000062,2025-11-07,3,value,mobile,email,83,2,2026-01-30,Medium
+U000063,2025-08-05,2,regular,mobile,paid_social,172,5,2026-01-30,High
+U000064,2026-01-02,1,value,web,email,28,1,2026-01-30,Low
+U000065,2025-08-16,1,regular,mobile,email,160,5,2026-01-30,High
+U000066,2025-07-25,2,regular,web,organic,183,6,2026-01-30,Very High
+U000067,2025-12-18,2,regular,web,referral,40,1,2026-01-30,Medium
+U000068,2025-08-05,1,value,mobile,referral,178,5,2026-01-30,High
+U000069,2025-05-24,2,regular,web,paid_social,210,6,2026-01-30,Very High
+U000070,2025-08-30,3,regular,mobile,referral,30,1,2026-01-30,High
+U000071,2025-11-20,2,regular,web,search,30,1,2026-01-30,Medium
+U000072,2025-06-21,2,regular,web,search,217,7,2026-01-30,Very High
+U000073,2025-08-29,1,regular,mobile,paid_social,150,4,2026-01-30,High
+U000074,2025-06-06,3,value,web,paid_social,237,7,2026-01-30,Very High
+U000075,2025-10-24,2,regular,mobile,referral,96,3,2026-01-30,High
+U000076,2025-09-01,3,regular,web,referral,145,4,2026-01-30,High
+U000077,2025-07-26,2,value,mobile,paid_social,180,6,2026-01-29,Very High
+U000078,2025-06-30,2,value,mobile,email,120,4,2026-01-30,Very High
+U000079,2025-09-23,2,premium,web,organic,126,4,2026-01-30,High
+U000080,2025-10-20,1,regular,web,email,98,3,2026-01-30,High
+U000081,2025-12-27,3,regular,web,organic,27,1,2026-01-30,Medium
+U000082,2025-08-22,2,regular,mobile,search,157,5,2026-01-30,High
+U000083,2025-06-14,2,regular,web,organic,180,6,2026-01-30,Very High
+U000084,2025-11-30,3,regular,web,search,30,1,2026-01-30,Medium
+U000085,2025-10-10,3,value,mobile,search,109,3,2026-01-30,High
+U000086,2025-10-27,3,regular,web,organic,93,3,2026-01-30,High
+U000087,2025-05-29,1,regular,web,paid_social,243,6,2026-01-30,Very High
+U000088,2025-07-22,2,value,web,paid_social,90,3,2026-01-30,Very High
+U000089,2025-11-13,3,regular,web,organic,77,2,2026-01-30,Medium
+U000090,2025-11-29,2,value,mobile,paid_social,55,1,2026-01-30,Medium
+U000091,2025-08-22,1,regular,mobile,organic,156,5,2026-01-30,High
+U000092,2025-11-22,3,regular,mobile,organic,62,1,2026-01-30,Medium
+U000093,2025-12-02,2,regular,mobile,organic,55,1,2026-01-30,Medium
+U000094,2025-08-10,2,regular,web,paid_social,170,5,2026-01-30,High
+U000095,2025-12-16,3,premium,web,paid_social,44,1,2026-01-30,Medium
+U000096,2025-07-16,2,regular,mobile,paid_social,193,6,2026-01-30,Very High
+U000097,2025-07-04,2,regular,mobile,referral,206,6,2026-01-30,Very High
+U000098,2025-10-23,2,regular,mobile,paid_social,90,3,2026-01-30,High
+U000099,2025-10-11,2,value,web,referral,110,3,2026-01-30,High
+U000100,2025-06-09,1,value,mobile,email,228,7,2026-01-30,Very High
+U000101,2025-11-30,3,regular,mobile,search,55,1,2026-01-30,Medium
+U000102,2025-06-24,3,value,mobile,organic,180,6,2026-01-30,Very High
+U000103,2025-11-23,2,value,mobile,organic,30,1,2026-01-30,Medium
+U000104,2025-05-06,2,regular,web,paid_social,262,8,2026-01-30,Very High
+U000105,2025-11-21,3,regular,web,search,68,2,2026-01-30,Medium
+U000106,2025-11-18,1,value,web,organic,60,2,2026-01-30,Medium
+U000107,2025-11-16,2,regular,web,referral,30,1,2026-01-30,Medium
+U000108,2025-10-18,2,regular,mobile,email,30,1,2026-01-30,High
+U000109,2025-08-31,2,regular,web,organic,151,4,2026-01-30,High
+U000110,2025-10-28,1,value,web,organic,30,1,2026-01-30,High
+U000111,2025-07-13,2,regular,web,organic,200,6,2026-01-30,Very High
+U000112,2025-11-16,2,value,mobile,search,68,2,2026-01-30,Medium
+U000113,2025-09-21,2,regular,web,referral,120,4,2026-01-30,High
+U000114,2025-08-28,1,value,web,paid_social,151,5,2026-01-30,High
+U000115,2025-09-08,2,premium,mobile,organic,30,1,2026-01-30,High
+U000116,2025-09-24,2,value,web,search,125,4,2026-01-30,High
+U000117,2025-05-14,1,regular,web,organic,256,8,2026-01-30,Very High
+U000118,2025-06-09,1,value,web,search,235,7,2026-01-30,Very High
+U000119,2025-07-05,1,regular,mobile,search,90,3,2026-01-30,Very High
+U000120,2025-06-02,2,regular,mobile,paid_social,239,7,2026-01-30,Very High
+U000121,2025-08-23,1,value,mobile,search,154,5,2026-01-30,High
+U000122,2025-10-19,3,value,web,referral,97,3,2026-01-30,High
+U000123,2025-10-16,2,value,mobile,organic,105,3,2026-01-30,High
+U000124,2025-08-31,3,value,mobile,paid_social,149,4,2026-01-30,High
+U000125,2025-12-05,3,premium,web,organic,49,1,2026-01-30,Medium
+U000126,2025-09-23,1,regular,,organic,128,4,2026-01-30,High
+U000127,2025-05-24,2,value,web,referral,246,8,2026-01-30,Very High
+U000128,2025-11-13,3,premium,mobile,paid_social,74,2,2026-01-30,Medium
+U000129,2025-09-26,2,value,web,organic,121,3,2026-01-30,High
+U000130,2025-10-11,2,regular,web,search,30,1,2026-01-30,High
+U000131,2025-09-23,2,regular,mobile,paid_social,122,3,2026-01-30,High
+U000132,2025-09-20,1,premium,mobile,email,125,4,2026-01-30,High
+U000133,2025-05-27,2,regular,mobile,paid_social,245,7,2026-01-30,Very High
+U000134,2025-09-22,3,regular,mobile,organic,30,1,2026-01-30,High
+U000135,2025-11-20,3,premium,web,search,66,2,2026-01-30,Medium
+U000136,2025-07-20,1,value,mobile,organic,60,2,2026-01-30,Very High
+U000137,2025-10-03,2,premium,,organic,112,3,2026-01-30,High
+U000138,2025-05-12,2,regular,web,paid_social,259,8,2026-01-30,Very High
+U000139,2025-07-31,3,premium,mobile,paid_social,177,5,2026-01-30,Very High
+U000140,2025-08-22,1,value,web,organic,160,5,2026-01-30,High
+U000141,2026-01-06,3,value,web,referral,20,1,2026-01-30,Low
+U000142,2025-06-27,3,regular,mobile,paid_social,217,7,2026-01-30,Very High
+U000143,2025-07-13,1,regular,web,paid_social,194,6,2026-01-30,Very High
+U000144,2025-08-15,1,regular,web,organic,168,5,2026-01-30,High
+U000145,2026-01-09,3,premium,mobile,search,18,1,2026-01-30,Low
+U000146,2025-12-05,1,regular,mobile,organic,30,1,2026-01-30,Medium
+U000147,2025-05-13,2,value,mobile,organic,210,7,2026-01-30,Very High
+U000148,2025-07-02,3,regular,web,organic,150,5,2026-01-30,Very High
+U000149,2025-11-27,2,value,mobile,organic,60,2,2026-01-30,Medium
+U000150,2025-05-19,2,value,mobile,organic,256,8,2026-01-30,Very High
+U000151,2025-12-05,2,value,web,organic,50,1,2026-01-30,Medium
+U000152,2025-07-14,1,regular,web,email,198,6,2026-01-30,Very High
+U000153,2025-12-21,3,regular,web,referral,37,1,2026-01-30,Medium
+U000154,2025-07-17,2,regular,web,search,60,2,2026-01-30,Very High
+U000155,2025-08-22,1,value,web,email,120,4,2026-01-30,High
+U000156,2025-10-18,2,regular,mobile,organic,98,3,2026-01-30,High
+U000157,2025-06-05,3,regular,mobile,search,234,7,2026-01-30,Very High
+U000158,2025-09-21,1,premium,web,referral,126,4,2026-01-30,High
+U000159,2025-09-08,3,regular,mobile,search,30,1,2026-01-30,High
+U000160,2025-11-17,2,regular,web,organic,60,2,2026-01-30,Medium
+U000161,2026-01-10,3,regular,web,search,17,1,2026-01-30,Low
+U000162,2025-10-18,3,regular,mobile,search,30,1,2026-01-30,High
+U000163,2025-08-15,3,premium,web,paid_social,166,5,2026-01-30,High
+U000164,2025-08-15,3,regular,mobile,search,168,5,2026-01-30,High
+U000165,2025-08-17,1,regular,web,search,162,5,2026-01-30,High
+U000166,2025-11-25,3,value,web,organic,60,2,2026-01-30,Medium
+U000167,2025-07-24,2,regular,web,search,187,6,2026-01-30,Very High
+U000168,2025-06-15,2,regular,web,organic,30,1,2026-01-30,Very High
+U000169,2025-07-27,3,regular,mobile,referral,182,5,2026-01-30,Very High
+U000170,2025-05-10,3,regular,mobile,paid_social,262,8,2026-01-30,Very High
+U000171,2025-05-31,2,value,web,search,242,6,2026-01-30,Very High
+U000172,2025-05-27,2,premium,web,paid_social,244,7,2026-01-30,Very High
+U000173,2025-11-14,2,value,mobile,organic,72,2,2026-01-30,Medium
+U000174,2025-11-02,2,premium,mobile,search,83,2,2026-01-30,Medium
+U000175,2025-10-26,2,value,web,search,90,2,2026-01-30,High
+U000176,2025-08-28,2,regular,web,search,155,5,2026-01-30,High
+U000177,2025-10-31,1,regular,web,paid_social,88,2,2026-01-30,High
+U000178,2025-06-14,1,regular,web,email,223,7,2026-01-30,Very High
+U000179,2025-12-17,3,value,web,search,41,1,2026-01-30,Medium
+U000180,2025-09-07,2,premium,web,search,145,4,2026-01-30,High
+U000181,2025-12-26,3,regular,web,paid_social,30,1,2026-01-30,Medium
+U000182,2025-06-12,2,regular,web,organic,210,7,2026-01-30,Very High
+U000183,2025-09-06,1,regular,web,organic,142,4,2026-01-30,High
+U000184,2025-10-26,1,value,mobile,email,90,2,2026-01-30,High
+U000185,2025-09-06,1,regular,mobile,referral,142,4,2026-01-30,High
+U000186,2025-08-24,3,value,web,email,152,3,2026-01-29,High
+U000187,2025-06-15,1,value,web,organic,225,7,2026-01-30,Very High
+U000188,2025-08-08,2,regular,web,organic,60,2,2026-01-30,High
+U000189,2025-07-03,3,regular,mobile,search,210,7,2026-01-30,Very High
+U000190,2025-07-19,3,value,mobile,email,150,5,2026-01-30,Very High
+U000191,2025-10-23,1,value,web,organic,93,3,2026-01-30,High
+U000192,2025-10-10,1,value,mobile,organic,108,3,2026-01-30,High
+U000193,2025-10-04,1,value,mobile,organic,113,3,2026-01-30,High
+U000194,2025-08-03,1,regular,mobile,paid_social,178,5,2026-01-30,High
+U000195,2025-12-31,1,value,web,referral,24,1,2026-01-30,Medium
+U000196,2025-05-27,2,premium,web,paid_social,245,7,2026-01-30,Very High
+U000197,2025-07-29,3,value,mobile,organic,185,6,2026-01-30,Very High
+U000198,2025-06-03,2,value,web,paid_social,240,8,2026-01-30,Very High
+U000199,2025-07-29,2,premium,mobile,search,185,6,2026-01-30,Very High
+U000200,2026-01-01,1,value,mobile,organic,25,1,2026-01-30,Low
+U000201,2025-08-04,3,regular,web,organic,173,5,2026-01-30,High
+U000202,2025-12-19,2,premium,web,search,42,1,2026-01-30,Medium
+U000203,2025-09-06,3,premium,web,organic,144,4,2026-01-30,High
+U000204,2025-10-27,3,regular,web,email,60,2,2026-01-30,High
+U000205,2025-08-27,2,value,mobile,search,150,4,2026-01-30,High
+U000206,2025-07-10,1,regular,mobile,search,201,6,2026-01-30,Very High
+U000207,2025-11-12,1,premium,web,paid_social,78,2,2026-01-30,Medium
+U000208,2026-01-03,2,premium,mobile,paid_social,23,1,2026-01-30,Low
+U000209,2025-07-10,3,value,web,organic,203,6,2026-01-30,Very High
+U000210,2025-11-16,2,regular,mobile,paid_social,69,2,2026-01-30,Medium
+U000211,2025-07-09,3,value,web,organic,201,6,2026-01-30,Very High
+U000212,2025-10-31,2,value,mobile,search,85,2,2026-01-30,Medium
+U000213,2025-11-19,1,regular,mobile,paid_social,65,2,2026-01-30,Medium
+U000214,2025-08-25,2,value,web,search,150,5,2026-01-30,High
+U000215,2025-11-05,2,value,mobile,search,82,2,2026-01-30,Medium
+U000216,2025-07-12,2,value,mobile,organic,197,6,2026-01-30,Very High
+U000217,2025-05-24,2,regular,web,search,248,8,2026-01-30,Very High
+U000218,2025-05-29,1,value,mobile,organic,241,7,2026-01-30,Very High
+U000219,2025-08-25,2,regular,mobile,email,155,5,2026-01-30,High
+U000220,2025-12-17,1,value,mobile,search,42,1,2026-01-30,Medium
+U000221,2025-06-06,3,premium,web,referral,60,2,2026-01-30,Very High
+U000222,2025-08-27,1,value,,search,155,5,2026-01-30,High
+U000223,2025-10-28,1,regular,mobile,referral,88,2,2026-01-30,High
+U000224,2025-06-24,2,value,mobile,organic,214,6,2026-01-30,Very High
+U000225,2025-11-02,2,value,web,organic,83,2,2026-01-30,Medium
+U000226,2025-07-20,2,value,web,organic,189,6,2026-01-30,Very High
+U000227,2025-11-23,2,value,mobile,organic,30,1,2026-01-30,Medium
+U000228,2025-09-27,3,value,web,email,60,2,2026-01-30,High
+U000229,2025-09-19,2,regular,web,paid_social,127,4,2026-01-30,High
+U000230,2025-06-18,2,regular,web,paid_social,150,5,2026-01-30,Very High
+U000231,2025-08-29,2,value,mobile,search,30,1,2026-01-30,High
+U000232,2025-12-06,1,regular,web,search,53,1,2026-01-30,Medium
+U000233,2025-05-09,2,regular,mobile,paid_social,120,4,2026-01-30,Very High
+U000234,2025-11-11,1,value,mobile,referral,60,2,2026-01-30,Medium
+U000235,2025-09-05,2,value,mobile,paid_social,142,4,2026-01-30,High
+U000236,2025-11-01,1,value,mobile,paid_social,30,1,2026-01-30,Medium
+U000237,2025-10-18,3,value,web,organic,101,3,2026-01-29,High
+U000238,2025-08-21,2,regular,mobile,email,156,5,2026-01-30,High
+U000239,2025-07-21,3,premium,web,organic,180,6,2026-01-30,Very High
+U000240,2025-10-09,2,premium,mobile,search,112,3,2026-01-30,High
+U000241,2025-06-09,1,premium,web,referral,210,7,2026-01-30,Very High
+U000242,2025-09-28,3,regular,mobile,organic,60,2,2026-01-30,High
+U000243,2025-05-28,2,value,mobile,organic,150,4,2026-01-30,Very High
+U000244,2025-10-15,3,value,web,search,60,2,2026-01-30,High
+U000245,2025-10-09,2,value,mobile,search,112,3,2026-01-30,High
+U000246,2025-05-26,2,value,web,email,120,4,2026-01-30,Very High
+U000247,2025-11-11,3,value,web,referral,60,2,2026-01-30,Medium
+U000248,2025-08-17,2,regular,web,search,161,5,2026-01-30,High
+U000249,2025-11-18,2,value,web,email,68,2,2026-01-30,Medium
+U000250,2025-05-15,2,value,mobile,paid_social,30,1,2026-01-30,Very High
+U000251,2025-06-19,2,regular,mobile,referral,220,7,2026-01-30,Very High
+U000252,2025-09-05,3,value,web,organic,144,4,2026-01-30,High
+U000253,2025-06-21,2,premium,mobile,search,222,7,2026-01-30,Very High
+U000254,2025-07-26,2,value,mobile,organic,188,6,2026-01-30,Very High
+U000255,2025-10-17,3,regular,mobile,organic,99,3,2026-01-30,High
+U000256,2025-06-10,2,value,web,paid_social,30,1,2026-01-30,Very High
+U000257,2025-10-22,2,regular,mobile,organic,95,3,2026-01-30,High
+U000258,2025-05-30,2,value,web,search,241,7,2026-01-30,Very High
+U000259,2025-06-17,1,value,mobile,paid_social,226,7,2026-01-30,Very High
+U000260,2025-09-29,2,regular,mobile,organic,118,3,2026-01-30,High
+U000261,2025-11-20,1,value,mobile,search,70,2,2026-01-29,Medium
+U000262,2025-06-16,1,value,web,paid_social,224,7,2026-01-30,Very High
+U000263,2025-07-19,2,premium,web,referral,192,6,2026-01-30,Very High
+U000264,2025-12-23,2,value,mobile,organic,30,1,2026-01-30,Medium
+U000265,2026-01-08,3,regular,web,email,21,1,2026-01-30,Low
+U000266,2025-09-27,2,regular,web,referral,90,3,2026-01-30,High
+U000267,2025-08-25,1,value,mobile,paid_social,154,5,2026-01-30,High
+U000268,2025-07-31,3,regular,mobile,search,181,5,2026-01-30,High
+U000269,2025-10-05,1,value,web,paid_social,112,3,2026-01-30,High
+U000270,2025-09-30,1,regular,web,referral,120,3,2026-01-30,High
+U000271,2025-07-17,2,value,mobile,organic,196,6,2026-01-30,Very High
+U000272,2025-05-10,2,value,web,email,90,3,2026-01-30,Very High
+U000273,2025-06-12,3,value,web,email,231,7,2026-01-30,Very High
+U000274,2025-12-31,3,premium,web,search,27,1,2026-01-30,Medium
+U000275,2025-08-17,2,regular,web,paid_social,166,5,2026-01-30,High
+U000276,2025-09-03,1,premium,mobile,search,146,4,2026-01-30,High
+U000277,2025-08-30,2,regular,web,paid_social,90,3,2026-01-30,High
+U000278,2025-11-17,2,regular,web,referral,73,2,2026-01-30,Medium
+U000279,2025-05-21,1,regular,web,organic,180,6,2026-01-30,Very High
+U000280,2025-05-25,2,premium,web,organic,247,8,2026-01-29,Very High
+U000281,2025-07-13,2,regular,web,organic,199,6,2026-01-30,Very High
+U000282,2025-09-04,1,value,mobile,email,145,4,2026-01-30,High
+U000283,2025-10-20,2,regular,mobile,search,96,3,2026-01-30,High
+U000284,2025-09-05,2,regular,web,referral,120,4,2026-01-30,High
+U000285,2025-08-23,1,value,web,search,160,5,2026-01-30,High
+U000286,2025-12-26,2,regular,web,organic,30,1,2026-01-30,Medium
+U000287,2025-06-14,3,value,web,email,226,7,2026-01-30,Very High
+U000288,2025-09-25,2,regular,mobile,search,122,3,2026-01-30,High
+U000289,2025-09-18,3,value,web,search,30,1,2026-01-30,High
+U000290,2025-08-31,2,regular,mobile,organic,145,4,2026-01-30,High
+U000291,2025-11-23,3,regular,mobile,organic,30,1,2026-01-30,Medium
+U000292,2025-07-11,1,regular,web,organic,200,6,2026-01-30,Very High
+U000293,2025-12-30,2,value,mobile,search,25,1,2026-01-30,Medium
+U000294,2025-07-27,1,premium,web,paid_social,180,5,2026-01-30,Very High
+U000295,2025-09-18,2,regular,web,organic,132,4,2026-01-30,High
+U000296,2025-09-12,2,value,mobile,organic,139,4,2026-01-30,High
+U000297,2025-12-04,1,value,web,organic,55,1,2026-01-30,Medium
+U000298,2025-08-23,3,value,mobile,search,60,1,2026-01-30,High
+U000299,2025-07-15,2,value,mobile,email,198,6,2026-01-30,Very High
+U000300,2025-05-10,2,regular,web,search,261,8,2026-01-30,Very High
+U000301,2025-08-04,1,premium,mobile,organic,179,5,2026-01-30,High
+U000302,2025-11-28,2,regular,web,paid_social,58,1,2026-01-30,Medium
+U000303,2025-05-07,2,regular,mobile,email,266,8,2026-01-30,Very High
+U000304,2025-12-15,2,regular,web,referral,44,1,2026-01-30,Medium
+U000305,2025-09-18,1,regular,web,referral,129,4,2026-01-30,High
+U000306,2025-06-09,3,regular,web,email,235,7,2026-01-29,Very High
+U000307,2025-07-19,3,value,mobile,paid_social,193,6,2026-01-30,Very High
+U000308,2025-09-21,2,premium,web,email,131,4,2026-01-30,High
+U000309,2025-07-23,2,regular,mobile,organic,150,5,2026-01-30,Very High
+U000310,2025-06-01,3,regular,web,referral,237,7,2026-01-30,Very High
+U000311,2025-10-19,3,premium,web,referral,98,3,2026-01-30,High
+U000312,2025-10-20,2,regular,web,email,30,1,2026-01-30,High
+U000313,2025-06-03,3,value,web,search,237,7,2026-01-30,Very High
+U000314,2025-07-14,3,regular,mobile,referral,180,6,2026-01-30,Very High
+U000315,2025-07-05,3,value,web,organic,202,6,2026-01-30,Very High
+U000316,2025-10-17,2,regular,mobile,paid_social,98,3,2026-01-30,High
+U000317,2025-11-04,1,value,mobile,search,30,1,2026-01-30,Medium
+U000318,2025-11-03,1,regular,web,paid_social,84,2,2026-01-30,Medium
+U000319,2025-12-26,2,premium,mobile,paid_social,31,1,2026-01-30,Medium
+U000320,2025-11-13,2,value,mobile,search,60,2,2026-01-30,Medium
+U000321,2025-07-24,2,regular,mobile,organic,90,3,2026-01-30,Very High
+U000322,2025-06-01,2,regular,web,organic,236,7,2026-01-30,Very High
+U000323,2025-10-06,2,regular,mobile,paid_social,111,3,2026-01-30,High
+U000324,2025-12-20,3,value,mobile,paid_social,30,1,2026-01-30,Medium
+U000325,2026-01-04,1,value,web,paid_social,25,1,2026-01-30,Low
+U000326,2025-07-01,1,regular,mobile,organic,180,6,2026-01-30,Very High
+U000327,2025-07-03,3,regular,web,referral,210,7,2026-01-30,Very High
+U000328,2025-05-14,3,regular,mobile,paid_social,256,8,2026-01-30,Very High
+U000329,2025-06-09,3,value,mobile,organic,210,7,2026-01-30,Very High
+U000330,2025-09-21,3,regular,mobile,organic,124,4,2026-01-30,High
+U000331,2025-09-19,3,value,mobile,search,131,4,2026-01-30,High
+U000332,2025-08-06,2,value,mobile,search,60,2,2026-01-30,High
+U000333,2025-07-21,2,regular,mobile,organic,188,6,2026-01-30,Very High
+U000334,2025-11-29,2,value,web,organic,59,1,2026-01-30,Medium
+U000335,2025-08-28,2,regular,web,organic,60,2,2026-01-30,High
+U000336,2025-11-23,3,premium,web,organic,61,1,2026-01-30,Medium
+U000337,2026-01-01,2,regular,web,organic,22,1,2026-01-30,Low
+U000338,2025-07-23,2,regular,mobile,referral,191,6,2026-01-30,Very High
+U000339,2025-06-24,2,value,mobile,search,214,6,2026-01-30,Very High
+U000340,2025-12-30,1,value,web,search,29,1,2026-01-30,Medium
+U000341,2025-10-11,1,value,web,paid_social,110,3,2026-01-30,High
+U000342,2025-07-17,1,regular,mobile,search,191,6,2026-01-30,Very High
+U000343,2025-10-08,3,regular,web,organic,110,3,2026-01-30,High
+U000344,2025-09-11,2,value,mobile,organic,141,4,2026-01-30,High
+U000345,2025-12-18,3,value,mobile,organic,30,1,2026-01-30,Medium
+U000346,2025-07-08,2,value,web,paid_social,205,6,2026-01-30,Very High
+U000347,2026-01-08,1,regular,web,search,20,1,2026-01-30,Low
+U000348,2025-12-25,1,regular,web,search,30,1,2026-01-30,Medium
+U000349,2025-06-19,3,regular,web,search,225,7,2026-01-30,Very High
+U000350,2025-06-15,2,premium,web,email,223,7,2026-01-30,Very High
+U000351,2025-09-15,3,value,web,organic,134,4,2026-01-30,High
+U000352,2025-05-16,1,regular,web,search,120,4,2026-01-30,Very High
+U000353,2025-07-18,2,regular,web,search,189,6,2026-01-30,Very High
+U000354,2025-08-22,3,value,web,paid_social,160,5,2026-01-30,High
+U000355,2026-01-03,1,premium,mobile,paid_social,24,1,2026-01-30,Low
+U000356,2026-01-09,2,value,web,paid_social,21,1,2026-01-30,Low
+U000357,2025-06-12,3,regular,mobile,organic,90,3,2026-01-30,Very High
+U000358,2025-12-14,2,regular,web,search,43,1,2026-01-30,Medium
+U000359,2025-05-27,2,premium,web,referral,241,7,2026-01-30,Very High
+U000360,2025-11-08,2,regular,web,search,79,2,2026-01-30,Medium
+U000361,2025-12-03,2,value,mobile,email,30,1,2026-01-30,Medium
+U000362,2025-12-14,3,regular,web,search,30,1,2026-01-30,Medium
+U000363,2025-06-30,3,regular,web,search,210,7,2026-01-30,Very High
+U000364,2025-12-15,2,regular,web,search,44,1,2026-01-30,Medium
+U000365,2025-06-03,3,regular,mobile,search,239,7,2026-01-30,Very High
+U000366,2025-09-12,1,value,web,referral,136,4,2026-01-30,High
+U000367,2025-08-30,1,regular,web,organic,149,4,2026-01-30,High
+U000368,2025-07-23,2,premium,mobile,search,185,6,2026-01-30,Very High
+U000369,2025-05-10,3,value,web,paid_social,262,8,2026-01-30,Very High
+U000370,2025-11-14,1,regular,web,referral,77,2,2026-01-30,Medium
+U000371,2025-07-28,1,premium,mobile,paid_social,181,6,2026-01-30,Very High
+U000372,2025-10-18,2,regular,web,email,100,3,2026-01-30,High
+U000373,2025-08-15,3,premium,web,referral,163,5,2026-01-30,High
+U000374,2025-08-06,1,regular,web,search,150,5,2026-01-30,High
+U000375,2025-12-13,2,premium,web,referral,48,1,2026-01-30,Medium
+U000376,2025-05-28,2,value,mobile,email,241,7,2026-01-30,Very High
+U000377,2025-11-05,2,regular,mobile,organic,60,2,2026-01-30,Medium
+U000378,2025-11-08,1,regular,mobile,paid_social,82,2,2026-01-30,Medium
+U000379,2025-08-08,1,regular,web,organic,175,5,2026-01-30,High
+U000380,2025-07-09,2,premium,mobile,paid_social,205,6,2026-01-30,Very High
+U000381,2025-05-06,2,regular,mobile,organic,267,8,2026-01-30,Very High
+U000382,2025-12-26,3,regular,web,paid_social,28,1,2026-01-30,Medium
+U000383,2025-12-28,2,regular,mobile,search,33,1,2026-01-30,Medium
+U000384,2025-07-04,2,regular,mobile,paid_social,150,5,2026-01-30,Very High
+U000385,2025-05-13,3,regular,mobile,organic,256,8,2026-01-30,Very High
+U000386,2025-06-04,2,value,web,paid_social,30,1,2026-01-30,Very High
+U000387,2025-05-21,2,regular,web,search,251,8,2026-01-30,Very High
+U000388,2025-11-29,3,premium,mobile,paid_social,58,1,2026-01-30,Medium
+U000389,2025-12-14,1,regular,mobile,organic,43,1,2026-01-30,Medium
+U000390,2025-06-12,2,regular,web,organic,227,7,2026-01-30,Very High
+U000391,2025-11-08,3,regular,web,search,76,2,2026-01-30,Medium
+U000392,2025-06-18,1,regular,mobile,email,223,7,2026-01-30,Very High
+U000393,2025-08-05,2,value,web,organic,30,1,2026-01-30,High
+U000394,2025-10-02,1,regular,web,paid_social,30,1,2026-01-30,High
+U000395,2025-11-01,1,regular,mobile,organic,60,2,2026-01-30,Medium
+U000396,2025-12-10,2,value,web,paid_social,49,1,2026-01-30,Medium
+U000397,2025-05-16,2,value,web,organic,254,8,2026-01-30,Very High
+U000398,2025-06-23,3,regular,web,search,218,7,2026-01-30,Very High
+U000399,2025-07-14,3,regular,mobile,search,194,6,2026-01-30,Very High
+U000400,2025-07-21,3,regular,web,organic,120,4,2026-01-30,Very High
+U000401,2026-01-10,2,value,mobile,search,13,1,2026-01-30,Low
+U000402,2025-11-16,2,regular,mobile,search,72,2,2026-01-30,Medium
+U000403,2025-07-24,2,regular,mobile,search,190,6,2026-01-30,Very High
+U000404,2026-01-03,1,regular,web,email,24,1,2026-01-30,Low
+U000405,2025-09-07,3,regular,web,search,144,4,2026-01-30,High
+U000406,2025-09-07,2,value,web,email,90,3,2026-01-30,High
+U000407,2025-08-21,1,premium,mobile,search,120,4,2026-01-30,High
+U000408,2025-06-10,3,value,mobile,organic,232,7,2026-01-30,Very High
+U000409,2025-12-25,2,regular,mobile,organic,29,1,2026-01-30,Medium
+U000410,2025-05-08,1,value,web,search,240,8,2026-01-30,Very High
+U000411,2025-06-17,1,regular,web,organic,222,7,2026-01-30,Very High
+U000412,2025-07-01,2,value,mobile,referral,212,6,2026-01-30,Very High
+U000413,2025-07-14,3,premium,web,paid_social,120,4,2026-01-30,Very High
+U000414,2025-06-07,1,regular,mobile,search,233,7,2026-01-30,Very High
+U000415,2025-05-09,3,regular,web,search,262,8,2026-01-30,Very High
+U000416,2025-10-22,3,value,mobile,search,93,3,2026-01-30,High
+U000417,2026-01-03,3,value,mobile,paid_social,26,1,2026-01-30,Low
+U000418,2025-06-04,1,regular,web,organic,238,7,2026-01-30,Very High
+U000419,2025-07-18,1,regular,web,organic,193,6,2026-01-30,Very High
+U000420,2025-09-09,3,regular,mobile,organic,90,3,2026-01-30,High
+U000421,2025-12-23,2,premium,web,organic,31,1,2026-01-30,Medium
+U000422,2025-10-26,2,regular,web,paid_social,91,2,2026-01-30,High
+U000423,2025-11-13,3,premium,web,organic,76,2,2026-01-30,Medium
+U000424,2025-09-27,1,value,web,organic,60,2,2026-01-30,High
+U000425,2025-08-17,3,regular,mobile,email,164,5,2026-01-30,High
+U000426,2025-06-24,3,regular,web,email,220,7,2026-01-30,Very High
+U000427,2025-12-07,2,regular,web,search,51,1,2026-01-30,Medium
+U000428,2025-11-22,2,premium,mobile,search,64,2,2026-01-30,Medium
+U000429,2025-05-11,3,regular,web,paid_social,257,8,2026-01-30,Very High
+U000430,2025-10-31,2,premium,web,organic,86,2,2026-01-30,Medium
+U000431,2025-05-26,2,regular,mobile,search,246,8,2026-01-30,Very High
+U000432,2025-11-06,3,value,mobile,organic,84,2,2026-01-30,Medium
+U000433,2025-11-28,2,regular,mobile,search,62,1,2026-01-30,Medium
+U000434,2025-06-06,2,regular,mobile,email,235,7,2026-01-30,Very High
+U000435,2025-08-21,1,premium,web,paid_social,162,5,2026-01-30,High
+U000436,2025-06-05,1,regular,web,email,232,7,2026-01-30,Very High
+U000437,2025-09-24,2,value,mobile,paid_social,122,2,2026-01-30,High
+U000438,2025-12-23,2,value,mobile,paid_social,32,1,2026-01-30,Medium
+U000439,2025-05-25,2,value,mobile,paid_social,243,6,2026-01-30,Very High
+U000440,2025-08-12,2,regular,web,paid_social,164,5,2026-01-30,High
+U000441,2026-01-04,3,value,web,search,19,1,2026-01-30,Low
+U000442,2025-07-19,3,regular,web,organic,192,6,2026-01-30,Very High
+U000443,2025-06-07,1,regular,mobile,search,230,7,2026-01-30,Very High
+U000444,2025-09-04,2,regular,mobile,organic,141,4,2026-01-30,High
+U000445,2025-09-09,2,value,web,search,142,4,2026-01-30,High
+U000446,2025-10-18,2,regular,web,organic,98,3,2026-01-30,High
+U000447,2025-07-22,1,value,web,search,189,6,2026-01-30,Very High
+U000448,2025-12-30,3,premium,web,organic,28,1,2026-01-30,Medium
+U000449,2025-09-12,3,value,mobile,organic,134,4,2026-01-30,High
+U000450,2025-07-15,2,value,mobile,search,60,2,2026-01-30,Very High
+U000451,2026-01-01,3,value,web,organic,24,1,2026-01-30,Low
+U000452,2025-12-23,3,regular,mobile,email,30,1,2026-01-30,Medium
+U000453,2025-09-07,2,value,mobile,search,145,4,2026-01-30,High
+U000454,2025-05-11,2,regular,web,search,259,8,2026-01-30,Very High
+U000455,2025-10-01,2,regular,web,organic,117,3,2026-01-30,High
+U000456,2025-09-21,3,regular,web,referral,120,4,2026-01-30,High
+U000457,2025-06-11,1,value,web,paid_social,150,5,2026-01-30,Very High
+U000458,2025-10-11,2,value,web,search,111,3,2026-01-30,High
+U000459,2025-12-02,3,regular,mobile,organic,57,1,2026-01-30,Medium
+U000460,2025-05-31,2,value,web,paid_social,241,7,2026-01-30,Very High
+U000461,2025-11-02,3,regular,web,email,88,2,2026-01-30,Medium
+U000462,2025-06-09,2,value,mobile,search,235,7,2026-01-30,Very High
+U000463,2025-11-08,3,regular,web,organic,82,2,2026-01-30,Medium
+U000464,2025-08-18,3,value,mobile,organic,150,5,2026-01-30,High
+U000465,2025-05-06,2,regular,mobile,organic,267,8,2026-01-30,Very High
+U000466,2026-01-02,3,value,mobile,paid_social,24,1,2026-01-30,Low
+U000467,2025-06-15,2,regular,mobile,email,228,7,2026-01-30,Very High
+U000468,2025-10-01,2,value,mobile,email,30,1,2026-01-30,High
+U000469,2025-06-19,2,premium,mobile,referral,222,7,2026-01-30,Very High
+U000470,2025-12-25,3,regular,web,organic,31,1,2026-01-30,Medium
+U000471,2025-11-06,1,value,web,email,80,2,2026-01-30,Medium
+U000472,2025-11-22,1,value,web,organic,64,2,2026-01-30,Medium
+U000473,2025-08-21,2,value,web,organic,158,5,2026-01-30,High
+U000474,2025-08-30,2,value,web,paid_social,146,4,2026-01-30,High
+U000475,2025-10-11,2,value,web,organic,107,3,2026-01-30,High
+U000476,2025-11-17,1,premium,web,referral,71,2,2026-01-30,Medium
+U000477,2025-12-03,2,regular,web,email,30,1,2026-01-30,Medium
+U000478,2025-05-09,3,value,web,paid_social,210,7,2026-01-30,Very High
+U000479,2025-10-18,1,regular,mobile,referral,98,3,2026-01-30,High
+U000480,2025-06-01,2,value,mobile,search,241,8,2026-01-30,Very High
+U000481,2025-07-16,3,premium,mobile,organic,60,2,2026-01-30,Very High
+U000482,2025-11-29,1,value,web,referral,30,1,2026-01-30,Medium
+U000483,2025-07-06,2,regular,mobile,paid_social,205,6,2026-01-30,Very High
+U000484,2025-11-21,2,regular,mobile,email,30,1,2026-01-30,Medium
+U000485,2025-08-29,3,value,web,organic,153,4,2026-01-30,High
+U000486,2025-07-02,2,value,mobile,organic,211,6,2026-01-30,Very High
+U000487,2025-07-27,3,regular,web,search,180,6,2026-01-30,Very High
+U000488,2025-09-15,1,premium,mobile,paid_social,136,4,2026-01-30,High
+U000489,2025-11-13,2,regular,mobile,referral,60,2,2026-01-30,Medium
+U000490,2025-10-04,3,regular,web,email,117,3,2026-01-30,High
+U000491,2025-12-25,1,regular,mobile,organic,34,1,2026-01-30,Medium
+U000492,2025-12-08,1,regular,web,search,50,1,2026-01-30,Medium
+U000493,2025-11-10,1,regular,web,organic,74,2,2026-01-30,Medium
+U000494,2025-10-03,3,regular,web,organic,115,3,2026-01-30,High
+U000495,2025-07-16,2,regular,web,search,195,6,2026-01-30,Very High
+U000496,2025-08-16,2,value,web,paid_social,90,3,2026-01-30,High
+U000497,2025-06-03,2,premium,,search,120,4,2026-01-30,Very High
+U000498,2025-08-06,2,value,web,search,176,5,2026-01-30,High
+U000499,2025-12-23,2,value,web,paid_social,30,1,2026-01-30,Medium
+U000500,2025-08-19,2,regular,mobile,referral,60,2,2026-01-30,High
+U000501,2025-06-02,2,value,web,organic,150,5,2026-01-30,Very High
+U000502,2025-10-15,1,value,web,search,90,3,2026-01-30,High
+U000503,2026-01-01,3,value,mobile,paid_social,28,1,2026-01-30,Low
+U000504,2025-12-08,3,regular,mobile,paid_social,30,1,2026-01-30,Medium
+U000505,2025-07-12,2,regular,web,referral,197,6,2026-01-30,Very High
+U000506,2025-08-26,2,value,web,organic,153,4,2026-01-30,High
+U000507,2025-09-15,1,value,mobile,search,136,4,2026-01-30,High
+U000508,2025-07-06,3,regular,mobile,email,204,6,2026-01-30,Very High
+U000509,2025-07-11,3,premium,web,search,196,6,2026-01-30,Very High
+U000510,2025-07-03,3,value,web,search,60,2,2026-01-30,Very High
+U000511,2026-01-09,2,premium,web,email,14,1,2026-01-30,Low
+U000512,2025-11-08,1,premium,mobile,organic,81,2,2026-01-30,Medium
+U000513,2025-12-02,1,value,mobile,paid_social,58,1,2026-01-30,Medium
+U000514,2025-11-25,1,regular,mobile,referral,59,1,2026-01-30,Medium
+U000515,2025-12-31,1,regular,web,organic,24,1,2026-01-30,Medium
+U000516,2025-05-31,1,regular,mobile,paid_social,241,7,2026-01-30,Very High
+U000517,2025-12-12,3,regular,mobile,search,30,1,2026-01-30,Medium
+U000518,2025-05-21,1,regular,web,referral,253,8,2026-01-30,Very High
+U000519,2025-09-01,1,regular,mobile,email,150,5,2026-01-30,High
+U000520,2025-10-01,3,regular,web,referral,114,3,2026-01-30,High
+U000521,2025-08-02,2,premium,web,organic,177,5,2026-01-30,Very High
+U000522,2025-06-10,3,regular,mobile,paid_social,233,7,2026-01-30,Very High
+U000523,2025-06-22,2,regular,web,email,217,7,2026-01-30,Very High
+U000524,2025-11-27,3,premium,mobile,paid_social,30,1,2026-01-30,Medium
+U000525,2025-07-23,2,value,web,paid_social,60,2,2026-01-30,Very High
+U000526,2025-07-21,2,value,web,organic,193,6,2026-01-30,Very High
+U000527,2025-12-22,2,regular,web,referral,30,1,2026-01-30,Medium
+U000528,2025-06-10,2,premium,web,organic,234,7,2026-01-30,Very High
+U000529,2025-12-20,2,value,web,organic,30,1,2026-01-30,Medium
+U000530,2025-12-22,2,regular,mobile,email,34,1,2026-01-30,Medium
+U000531,2025-10-02,1,value,web,email,120,4,2026-01-30,High
+U000532,2025-06-15,3,value,web,email,228,7,2026-01-30,Very High
+U000533,2025-06-13,2,regular,mobile,search,120,4,2026-01-30,Very High
+U000534,2025-07-15,1,value,web,organic,195,6,2026-01-30,Very High
+U000535,2025-09-26,1,premium,mobile,search,119,3,2026-01-30,High
+U000536,2025-06-12,3,value,web,organic,228,7,2026-01-30,Very High
+U000537,2025-08-27,2,premium,web,referral,153,5,2026-01-30,High
+U000538,2025-06-02,2,value,mobile,search,241,8,2026-01-30,Very High
+U000539,2025-09-17,3,premium,mobile,search,131,4,2026-01-30,High
+U000540,2025-05-10,1,regular,mobile,organic,262,8,2026-01-30,Very High
+U000541,2025-10-29,3,value,web,search,91,3,2026-01-30,High
+U000542,2025-05-18,2,value,web,referral,251,8,2026-01-30,Very High
+U000543,2025-06-22,1,value,mobile,paid_social,221,7,2026-01-30,Very High
+U000544,2025-06-17,2,regular,mobile,organic,223,7,2026-01-30,Very High
+U000545,2025-11-29,3,regular,mobile,organic,62,2,2026-01-30,Medium
+U000546,2025-05-18,2,regular,mobile,search,252,8,2026-01-30,Very High
+U000547,2025-08-20,2,regular,mobile,organic,162,5,2026-01-30,High
+U000548,2025-09-30,2,regular,web,email,118,3,2026-01-30,High
+U000549,2025-09-11,2,regular,mobile,paid_social,30,1,2026-01-30,High
+U000550,2025-10-22,2,regular,web,organic,99,3,2026-01-30,High
+U000551,2025-11-22,2,regular,web,referral,62,1,2026-01-30,Medium
+U000552,2025-08-11,2,regular,mobile,search,172,5,2026-01-30,High
+U000553,2025-11-28,1,premium,web,organic,58,1,2026-01-30,Medium
+U000554,2025-07-23,2,value,web,search,90,3,2026-01-30,Very High
+U000555,2026-01-07,2,value,mobile,organic,21,1,2026-01-30,Low
+U000556,2025-09-08,2,value,mobile,search,143,4,2026-01-30,High
+U000557,2025-11-05,1,regular,web,referral,82,2,2026-01-30,Medium
+U000558,2025-12-10,2,value,mobile,email,30,1,2026-01-30,Medium
+U000559,2025-11-19,2,premium,web,search,60,2,2026-01-30,Medium
+U000560,2025-12-04,1,regular,mobile,paid_social,51,1,2026-01-30,Medium
+U000561,2025-09-16,1,regular,web,organic,134,4,2026-01-30,High
+U000562,2025-05-15,2,regular,web,search,259,8,2026-01-30,Very High
+U000563,2025-09-05,2,value,web,organic,146,4,2026-01-30,High
+U000564,2025-06-19,1,regular,web,search,220,7,2026-01-30,Very High
+U000565,2025-12-14,3,value,web,organic,30,1,2026-01-30,Medium
+U000566,2025-07-03,2,regular,web,email,211,6,2026-01-30,Very High
+U000567,2025-07-01,3,premium,mobile,referral,30,1,2026-01-30,Very High
+U000568,2025-07-06,2,regular,web,organic,205,6,2026-01-30,Very High
+U000569,2025-10-13,2,premium,web,paid_social,109,3,2026-01-30,High
+U000570,2025-09-25,2,regular,mobile,organic,127,4,2026-01-30,High
+U000571,2025-12-29,3,regular,,paid_social,30,1,2026-01-30,Medium
+U000572,2025-08-17,2,regular,mobile,organic,161,5,2026-01-30,High
+U000573,2025-07-14,2,regular,web,organic,60,2,2026-01-30,Very High
+U000574,2025-05-17,2,value,web,paid_social,257,8,2026-01-30,Very High
+U000575,2025-05-06,2,value,mobile,search,267,8,2026-01-30,Very High
+U000576,2025-08-06,1,regular,mobile,search,170,5,2026-01-30,High
+U000577,2025-12-23,2,value,web,search,32,1,2026-01-30,Medium
+U000578,2025-09-13,2,regular,mobile,organic,138,4,2026-01-30,High
+U000579,2025-12-15,3,regular,mobile,organic,43,1,2026-01-30,Medium
+U000580,2025-05-30,2,premium,mobile,paid_social,238,7,2026-01-30,Very High
+U000581,2025-05-28,2,value,web,paid_social,210,7,2026-01-30,Very High
+U000582,2025-11-30,3,premium,mobile,organic,58,1,2026-01-30,Medium
+U000583,2025-05-31,2,value,web,search,243,6,2026-01-30,Very High
+U000584,2025-05-18,1,regular,mobile,paid_social,30,1,2026-01-30,Very High
+U000585,2025-08-14,1,regular,web,paid_social,166,5,2026-01-30,High
+U000586,2025-12-23,1,value,web,referral,30,1,2026-01-30,Medium
+U000587,2025-10-25,1,value,web,search,91,3,2026-01-30,High
+U000588,2025-05-29,2,value,mobile,search,180,6,2026-01-30,Very High
+U000589,2025-12-01,3,regular,mobile,search,30,1,2026-01-30,Medium
+U000590,2025-12-02,2,regular,mobile,organic,58,1,2026-01-30,Medium
+U000591,2025-11-21,1,value,mobile,organic,64,2,2026-01-30,Medium
+U000592,2025-12-17,2,value,mobile,organic,44,1,2026-01-30,Medium
+U000593,2025-07-04,1,regular,mobile,referral,209,6,2026-01-30,Very High
+U000594,2026-01-05,3,value,web,organic,22,1,2026-01-30,Low
+U000595,2025-07-24,1,regular,mobile,paid_social,190,6,2026-01-30,Very High
+U000596,2025-11-22,2,premium,,search,65,2,2026-01-30,Medium
+U000597,2025-09-27,2,regular,web,search,60,2,2026-01-30,High
+U000598,2025-11-16,2,premium,web,referral,74,2,2026-01-30,Medium
+U000599,2025-10-09,2,regular,web,paid_social,90,3,2026-01-30,High
+U000600,2025-10-13,3,regular,mobile,organic,104,3,2026-01-30,High
+U000601,2025-10-06,1,value,mobile,paid_social,110,3,2026-01-30,High
+U000602,2025-11-16,3,value,web,search,68,2,2026-01-30,Medium
+U000603,2025-11-06,2,regular,mobile,search,82,2,2026-01-30,Medium
+U000604,2025-06-07,3,value,web,paid_social,180,6,2026-01-30,Very High
+U000605,2025-11-28,3,premium,web,paid_social,57,1,2026-01-30,Medium
+U000606,2025-09-16,3,regular,web,organic,129,4,2026-01-30,High
+U000607,2025-07-25,1,premium,web,email,186,6,2026-01-30,Very High
+U000608,2025-09-11,2,value,web,paid_social,136,4,2026-01-30,High
+U000609,2026-01-02,2,regular,web,paid_social,27,1,2026-01-30,Low
+U000610,2025-12-06,2,regular,web,organic,52,1,2026-01-30,Medium
+U000611,2025-11-30,2,value,web,organic,58,1,2026-01-30,Medium
+U000612,2025-08-29,3,regular,mobile,search,120,4,2026-01-30,High
+U000613,2025-11-17,3,regular,web,paid_social,30,1,2026-01-30,Medium
+U000614,2025-08-09,2,premium,web,search,174,5,2026-01-30,High
+U000615,2025-10-24,2,regular,web,paid_social,60,2,2026-01-30,High
+U000616,2025-10-12,3,value,web,organic,90,3,2026-01-30,High
+U000617,2025-07-06,3,regular,web,paid_social,120,4,2026-01-30,Very High
+U000618,2025-07-10,1,regular,web,referral,199,6,2026-01-30,Very High
+U000619,2025-05-20,2,value,mobile,paid_social,240,8,2026-01-30,Very High
+U000620,2025-06-09,3,regular,mobile,paid_social,233,7,2026-01-30,Very High
+U000621,2025-08-21,2,value,mobile,referral,156,5,2026-01-30,High
+U000622,2025-09-01,2,value,mobile,organic,90,3,2026-01-30,High
+U000623,2025-06-15,3,regular,web,paid_social,226,7,2026-01-30,Very High
+U000624,2025-08-17,3,value,web,email,165,5,2026-01-30,High
+U000625,2025-10-03,3,regular,web,search,117,3,2026-01-30,High
+U000626,2025-07-02,3,value,web,organic,205,6,2026-01-30,Very High
+U000627,2025-07-28,2,regular,web,email,30,1,2026-01-30,Very High
+U000628,2025-08-05,2,value,web,organic,30,1,2026-01-30,High
+U000629,2025-09-08,2,premium,mobile,organic,144,4,2026-01-30,High
+U000630,2025-08-04,2,value,web,organic,60,2,2026-01-30,High
+U000631,2025-11-05,2,regular,web,search,86,2,2026-01-30,Medium
+U000632,2025-07-26,2,value,mobile,search,180,6,2026-01-30,Very High
+U000633,2025-08-21,2,value,web,search,30,1,2026-01-30,High
+U000634,2025-08-08,2,regular,mobile,email,120,4,2026-01-30,High
+U000635,2025-06-19,2,regular,mobile,search,225,7,2026-01-30,Very High
+U000636,2025-10-24,2,premium,mobile,search,98,3,2026-01-30,High
+U000637,2025-07-03,1,value,web,referral,209,6,2026-01-30,Very High
+U000638,2025-07-18,1,value,web,referral,193,6,2026-01-30,Very High
+U000639,2025-11-19,3,regular,mobile,organic,60,2,2026-01-30,Medium
+U000640,2025-12-29,2,regular,mobile,organic,30,1,2026-01-30,Medium
+U000641,2025-10-20,1,value,mobile,paid_social,99,3,2026-01-30,High
+U000642,2025-12-21,3,regular,web,referral,40,1,2026-01-30,Medium
+U000643,2025-12-05,2,regular,web,search,51,1,2026-01-30,Medium
+U000644,2025-09-02,1,regular,web,organic,149,4,2026-01-30,High
+U000645,2025-11-14,2,value,web,paid_social,76,2,2026-01-30,Medium
+U000646,2025-07-26,1,regular,web,paid_social,183,5,2026-01-30,Very High
+U000647,2025-08-28,2,value,mobile,search,150,4,2026-01-30,High
+U000648,2025-09-16,2,regular,web,referral,90,3,2026-01-30,High
+U000649,2026-01-01,1,value,mobile,referral,24,1,2026-01-30,Low
+U000650,2025-12-03,1,regular,mobile,paid_social,54,1,2026-01-30,Medium
+U000651,2025-09-04,2,regular,web,paid_social,143,4,2026-01-30,High
+U000652,2025-10-15,1,regular,web,paid_social,60,2,2026-01-30,High
+U000653,2025-06-24,3,value,mobile,search,60,2,2026-01-30,Very High
+U000654,2025-11-22,1,value,web,search,69,2,2026-01-30,Medium
+U000655,2025-09-20,2,regular,web,paid_social,131,4,2026-01-30,High
+U000656,2025-09-15,2,regular,mobile,paid_social,133,4,2026-01-30,High
+U000657,2025-11-13,2,premium,mobile,search,30,1,2026-01-30,Medium
+U000658,2025-10-10,1,value,mobile,organic,107,3,2026-01-30,High
+U000659,2025-05-23,3,premium,mobile,paid_social,245,8,2026-01-30,Very High
+U000660,2025-07-16,3,value,web,paid_social,193,6,2026-01-30,Very High
+U000661,2025-06-18,1,value,mobile,search,225,7,2026-01-30,Very High
+U000662,2025-11-05,1,value,mobile,search,60,2,2026-01-30,Medium
+U000663,2025-05-13,3,regular,mobile,organic,255,8,2026-01-30,Very High
+U000664,2025-06-24,2,value,mobile,email,216,7,2026-01-30,Very High
+U000665,2025-10-01,1,value,mobile,referral,117,3,2026-01-30,High
+U000666,2025-10-26,1,regular,mobile,search,96,3,2026-01-30,High
+U000667,2025-09-08,2,regular,web,search,144,4,2026-01-30,High
+U000668,2025-12-07,2,value,mobile,paid_social,53,1,2026-01-30,Medium
+U000669,2025-12-21,2,value,web,search,33,1,2026-01-30,Medium
+U000670,2025-06-07,3,regular,mobile,email,233,7,2026-01-30,Very High
+U000671,2025-12-30,2,value,mobile,organic,27,1,2026-01-30,Medium
+U000672,2025-10-06,2,value,mobile,organic,113,3,2026-01-30,High
+U000673,2025-10-11,2,regular,,search,105,3,2026-01-30,High
+U000674,2025-05-28,2,value,web,organic,242,6,2026-01-30,Very High
+U000675,2025-10-08,1,regular,web,paid_social,109,3,2026-01-30,High
+U000676,2025-11-03,1,value,web,referral,60,2,2026-01-30,Medium
+U000677,2025-09-27,2,value,web,organic,122,3,2026-01-30,High
+U000678,2025-05-26,2,value,mobile,search,210,7,2026-01-30,Very High
+U000679,2025-09-13,1,value,web,paid_social,30,1,2026-01-30,High
+U000680,2025-12-25,2,value,mobile,referral,30,1,2026-01-30,Medium
+U000681,2025-11-02,2,value,web,search,60,2,2026-01-30,Medium
+U000682,2025-06-08,2,premium,mobile,organic,232,7,2026-01-30,Very High
+U000683,2025-12-31,3,regular,mobile,paid_social,28,1,2026-01-30,Low
+U000684,2025-12-31,3,value,mobile,search,28,1,2026-01-30,Medium
+U000685,2025-06-16,2,regular,mobile,paid_social,30,1,2026-01-30,Very High
+U000686,2025-11-22,1,regular,mobile,search,60,2,2026-01-30,Medium
+U000687,2025-08-15,2,regular,mobile,organic,162,5,2026-01-30,High
+U000688,2025-10-01,2,value,mobile,paid_social,119,3,2026-01-30,High
+U000689,2025-08-24,1,value,web,search,154,5,2026-01-30,High
+U000690,2025-11-17,1,value,web,organic,60,2,2026-01-30,Medium
+U000691,2026-01-10,1,value,mobile,search,17,1,2026-01-30,Low
+U000692,2025-11-20,2,value,web,email,69,2,2026-01-30,Medium
+U000693,2025-12-24,2,premium,web,paid_social,30,1,2026-01-30,Medium
+U000694,2025-12-28,1,premium,mobile,organic,30,1,2026-01-30,Medium
+U000695,2025-05-27,3,value,web,paid_social,150,5,2026-01-30,Very High
+U000696,2025-07-07,3,regular,mobile,organic,180,6,2026-01-30,Very High
+U000697,2025-11-02,1,regular,mobile,search,84,2,2026-01-30,Medium
+U000698,2025-09-30,3,regular,mobile,search,30,1,2026-01-30,High
+U000699,2025-05-17,1,regular,mobile,organic,255,8,2026-01-30,Very High
+U000700,2025-05-28,3,value,mobile,search,245,7,2026-01-30,Very High
+U000701,2025-09-12,3,regular,mobile,email,133,4,2026-01-30,High
+U000702,2025-10-06,1,premium,mobile,organic,116,3,2026-01-30,High
+U000703,2025-06-16,3,regular,web,referral,228,7,2026-01-30,Very High
+U000704,2025-06-16,3,regular,mobile,paid_social,60,2,2026-01-30,Very High
+U000705,2025-06-06,3,regular,mobile,search,30,1,2026-01-30,Very High
+U000706,2025-09-23,3,value,web,organic,30,1,2026-01-30,High
+U000707,2025-05-06,2,value,web,organic,180,6,2026-01-30,Very High
+U000708,2025-09-25,1,regular,mobile,organic,125,4,2026-01-30,High
+U000709,2025-09-01,3,value,web,paid_social,149,4,2026-01-30,High
+U000710,2025-08-29,2,regular,mobile,email,150,5,2026-01-30,High
+U000711,2025-10-22,2,regular,web,referral,97,3,2026-01-30,High
+U000712,2025-09-13,2,regular,web,organic,136,4,2026-01-30,High
+U000713,2025-11-03,2,value,mobile,organic,85,2,2026-01-30,Medium
+U000714,2025-11-12,1,premium,web,organic,72,2,2026-01-30,Medium
+U000715,2025-12-21,2,value,web,email,36,1,2026-01-30,Medium
+U000716,2025-11-21,1,value,mobile,organic,30,1,2026-01-30,Medium
+U000717,2025-09-11,2,value,web,organic,140,4,2026-01-30,High
+U000718,2025-09-05,3,regular,web,paid_social,147,4,2026-01-30,High
+U000719,2025-07-03,2,premium,mobile,search,210,6,2026-01-30,Very High
+U000720,2025-10-02,2,value,mobile,organic,119,3,2026-01-30,High
+U000721,2025-06-08,2,premium,mobile,paid_social,233,7,2026-01-30,Very High
+U000722,2025-12-24,3,value,web,organic,30,1,2026-01-30,Medium
+U000723,2025-12-03,2,regular,web,organic,54,1,2026-01-30,Medium
+U000724,2025-06-04,2,value,mobile,organic,239,7,2026-01-30,Very High
+U000725,2025-11-18,1,regular,mobile,search,70,2,2026-01-30,Medium
+U000726,2025-06-03,1,regular,web,email,235,7,2026-01-30,Very High
+U000727,2025-11-02,2,regular,mobile,search,88,2,2026-01-30,Medium
+U000728,2025-05-27,3,value,web,paid_social,180,4,2026-01-30,Very High
+U000729,2025-09-04,2,regular,mobile,organic,145,4,2026-01-30,High
+U000730,2025-10-17,1,premium,mobile,paid_social,101,3,2026-01-30,High
+U000731,2025-11-03,3,regular,mobile,email,60,2,2026-01-30,Medium
+U000732,2025-08-18,2,regular,mobile,search,161,5,2026-01-30,High
+U000733,2025-12-22,3,regular,web,email,33,1,2026-01-30,Medium
+U000734,2025-11-15,1,value,mobile,paid_social,69,2,2026-01-30,Medium
+U000735,2025-06-26,2,premium,web,paid_social,217,7,2026-01-30,Very High
+U000736,2025-10-20,3,value,mobile,organic,60,2,2026-01-30,High
+U000737,2025-11-04,2,regular,mobile,paid_social,87,2,2026-01-30,Medium
+U000738,2025-07-27,2,value,web,search,120,3,2026-01-30,Very High
+U000739,2025-11-06,3,value,web,email,80,2,2026-01-30,Medium
+U000740,2025-12-16,1,regular,web,email,43,1,2026-01-30,Medium
+U000741,2025-11-26,1,regular,web,search,59,1,2026-01-30,Medium
+U000742,2025-11-12,2,premium,web,email,74,2,2026-01-30,Medium
+U000743,2025-10-11,2,premium,mobile,referral,30,1,2026-01-30,High
+U000744,2025-07-11,1,value,web,paid_social,197,6,2026-01-30,Very High
+U000745,2025-11-20,2,value,mobile,organic,60,2,2026-01-30,Medium
+U000746,2025-08-04,3,value,mobile,organic,179,5,2026-01-30,High
+U000747,2025-09-15,2,regular,mobile,organic,120,4,2026-01-30,High
+U000748,2025-07-22,2,regular,web,organic,185,6,2026-01-30,Very High
+U000749,2025-07-22,3,premium,mobile,email,192,6,2026-01-30,Very High
+U000750,2025-06-13,2,regular,mobile,organic,180,6,2026-01-30,Very High
+U000751,2026-01-01,3,value,mobile,paid_social,24,1,2026-01-30,Low
+U000752,2025-06-11,2,regular,mobile,paid_social,233,7,2026-01-30,Very High
+U000753,2025-05-26,3,regular,mobile,paid_social,90,3,2026-01-30,Very High
+U000754,2025-12-25,2,regular,web,organic,34,1,2026-01-30,Medium
+U000755,2025-09-21,1,value,mobile,search,124,4,2026-01-30,High
+U000756,2025-08-22,3,regular,web,paid_social,157,5,2026-01-30,High
+U000757,2025-11-06,2,regular,mobile,search,30,1,2026-01-30,Medium
+U000758,2025-08-09,1,value,web,organic,167,5,2026-01-30,High
+U000759,2025-06-06,1,regular,web,paid_social,233,7,2026-01-30,Very High
+U000760,2025-11-04,2,value,web,organic,30,1,2026-01-30,Medium
+U000761,2025-06-18,1,regular,web,paid_social,223,7,2026-01-30,Very High
+U000762,2025-09-20,2,regular,mobile,search,128,4,2026-01-30,High
+U000763,2025-12-29,1,premium,web,organic,29,1,2026-01-30,Medium
+U000764,2025-12-25,2,value,mobile,referral,34,1,2026-01-30,Medium
+U000765,2025-08-03,2,value,web,organic,175,5,2026-01-30,High
+U000766,2025-11-16,2,value,mobile,email,71,2,2026-01-30,Medium
+U000767,2025-10-05,2,regular,web,referral,60,2,2026-01-30,High
+U000768,2025-09-02,1,value,web,search,145,4,2026-01-30,High
+U000769,2025-06-09,2,regular,web,organic,228,7,2026-01-30,Very High
+U000770,2025-08-07,2,value,mobile,organic,174,5,2026-01-30,High
+U000771,2025-10-15,2,value,mobile,email,106,3,2026-01-30,High
+U000772,2026-01-07,1,regular,mobile,paid_social,23,1,2026-01-30,Low
+U000773,2025-05-06,1,regular,web,organic,269,8,2026-01-30,Very High
+U000774,2025-11-01,1,premium,web,search,83,2,2026-01-30,Medium
+U000775,2025-12-03,2,regular,web,organic,51,1,2026-01-30,Medium
+U000776,2025-12-29,2,regular,web,search,30,1,2026-01-30,Medium
+U000777,2025-08-19,3,regular,mobile,search,163,5,2026-01-30,High
+U000778,2025-06-03,2,regular,web,organic,237,7,2026-01-30,Very High
+U000779,2025-07-12,2,value,mobile,referral,60,2,2026-01-30,Very High
+U000780,2025-12-04,2,regular,mobile,organic,53,1,2026-01-30,Medium
+U000781,2025-12-11,1,regular,web,search,43,1,2026-01-30,Medium
+U000782,2025-10-11,2,value,web,paid_social,60,2,2026-01-30,High
+U000783,2025-06-04,2,regular,web,email,239,7,2026-01-30,Very High
+U000784,2025-06-04,2,regular,web,search,90,3,2026-01-30,Very High
+U000785,2025-09-02,1,regular,web,email,150,5,2026-01-30,High
+U000786,2025-09-29,3,value,mobile,search,122,2,2026-01-30,High
+U000787,2025-05-13,3,regular,web,referral,255,8,2026-01-30,Very High
+U000788,2025-10-24,1,premium,mobile,organic,95,3,2026-01-30,High
+U000789,2025-09-18,2,value,mobile,paid_social,60,2,2026-01-30,High
+U000790,2025-05-08,3,value,mobile,organic,150,5,2026-01-30,Very High
+U000791,2025-05-29,2,value,mobile,email,242,7,2026-01-30,Very High
+U000792,2025-08-27,3,value,web,email,152,4,2026-01-30,High
+U000793,2025-11-02,2,premium,web,search,87,2,2026-01-30,Medium
+U000794,2025-11-28,3,regular,web,search,59,1,2026-01-30,Medium
+U000795,2025-08-21,3,value,mobile,paid_social,60,2,2026-01-30,High
+U000796,2025-07-18,1,value,mobile,organic,192,6,2026-01-30,Very High
+U000797,2026-01-03,2,premium,web,paid_social,21,1,2026-01-30,Low
+U000798,2025-08-28,2,value,web,paid_social,60,2,2026-01-30,High
+U000799,2025-07-23,1,regular,web,search,184,6,2026-01-30,Very High
+U000800,2025-08-24,2,value,web,organic,150,5,2026-01-30,High
+U000801,2025-05-08,3,value,mobile,email,60,2,2026-01-30,Very High
+U000802,2025-07-19,1,regular,web,organic,194,6,2026-01-30,Very High
+U000803,2025-09-11,2,value,web,paid_social,120,4,2026-01-30,High
+U000804,2025-12-21,3,regular,web,organic,36,1,2026-01-30,Medium
+U000805,2025-11-06,2,value,web,organic,81,2,2026-01-30,Medium
+U000806,2025-11-17,2,regular,web,organic,60,2,2026-01-30,Medium
+U000807,2025-09-18,3,regular,mobile,search,130,4,2026-01-30,High
+U000808,2025-06-01,2,regular,web,paid_social,243,7,2026-01-30,Very High
+U000809,2025-08-11,1,value,mobile,search,120,4,2026-01-30,High
+U000810,2026-01-10,1,regular,web,paid_social,15,1,2026-01-30,Low
+U000811,2025-05-16,3,premium,web,paid_social,254,8,2026-01-30,Very High
+U000812,2025-12-11,2,value,web,organic,44,1,2026-01-30,Medium
+U000813,2025-10-23,2,value,web,organic,99,3,2026-01-30,High
+U000814,2025-07-15,1,regular,web,paid_social,194,6,2026-01-30,Very High
+U000815,2025-11-16,2,value,,paid_social,69,2,2026-01-30,Medium
+U000816,2025-12-01,3,regular,mobile,search,58,1,2026-01-30,Medium
+U000817,2025-05-15,2,regular,mobile,organic,253,8,2026-01-30,Very High
+U000818,2025-05-31,3,value,mobile,referral,237,7,2026-01-30,Very High
+U000819,2025-10-19,2,regular,web,organic,98,3,2026-01-30,High
+U000820,2026-01-10,2,regular,mobile,paid_social,14,1,2026-01-30,Low
+U000821,2025-05-11,3,value,mobile,organic,263,8,2026-01-30,Very High
+U000822,2025-10-19,2,premium,web,paid_social,97,3,2026-01-30,High
+U000823,2025-06-08,2,value,web,search,236,7,2026-01-30,Very High
+U000824,2025-10-15,3,value,web,paid_social,101,3,2026-01-30,High
+U000825,2025-10-08,2,regular,mobile,organic,113,3,2026-01-30,High
+U000826,2025-05-27,2,value,web,search,245,8,2026-01-30,Very High
+U000827,2025-10-22,3,regular,web,organic,98,3,2026-01-30,High
+U000828,2025-12-16,1,value,mobile,paid_social,39,1,2026-01-30,Medium
+U000829,2025-12-07,2,regular,web,organic,52,1,2026-01-29,Medium
+U000830,2025-05-12,1,value,mobile,organic,257,8,2026-01-30,Very High
+U000831,2025-07-05,2,regular,mobile,paid_social,205,6,2026-01-30,Very High
+U000832,2025-07-04,1,regular,mobile,organic,208,6,2026-01-30,Very High
+U000833,2025-08-26,2,regular,mobile,organic,156,5,2026-01-30,High
+U000834,2025-06-09,1,premium,web,referral,231,7,2026-01-30,Very High
+U000835,2025-12-05,2,regular,mobile,referral,56,1,2026-01-30,Medium
+U000836,2025-11-15,2,regular,mobile,referral,75,2,2026-01-30,Medium
+U000837,2025-11-23,2,regular,mobile,organic,67,2,2026-01-30,Medium
+U000838,2025-06-23,2,premium,web,search,219,7,2026-01-30,Very High
+U000839,2025-05-08,2,regular,web,paid_social,210,7,2026-01-30,Very High
+U000840,2025-12-19,2,premium,web,organic,42,1,2026-01-30,Medium
+U000841,2025-07-16,2,value,web,paid_social,196,6,2026-01-30,Very High
+U000842,2025-10-16,3,regular,mobile,organic,30,1,2026-01-30,High
+U000843,2025-12-19,2,regular,mobile,email,30,1,2026-01-30,Medium
+U000844,2025-05-14,1,value,mobile,paid_social,259,8,2026-01-30,Very High
+U000845,2025-05-06,3,value,mobile,search,264,8,2026-01-30,Very High
+U000846,2025-05-06,2,premium,web,search,263,8,2026-01-30,Very High
+U000847,2025-06-13,1,regular,web,organic,229,7,2026-01-30,Very High
+U000848,2025-05-17,2,value,web,search,210,7,2026-01-30,Very High
+U000849,2025-11-26,1,value,web,paid_social,63,2,2026-01-30,Medium
+U000850,2025-10-04,1,regular,web,search,30,1,2026-01-30,High
+U000851,2026-01-05,2,regular,web,search,19,1,2026-01-30,Low
+U000852,2025-11-22,1,premium,web,organic,64,2,2026-01-30,Medium
+U000853,2026-01-01,3,premium,mobile,paid_social,27,1,2026-01-30,Low
+U000854,2025-07-03,3,regular,web,search,206,6,2026-01-30,Very High
+U000855,2025-07-16,2,regular,web,organic,150,5,2026-01-30,Very High
+U000856,2025-12-04,2,value,web,email,51,1,2026-01-30,Medium
+U000857,2025-07-05,2,premium,mobile,search,206,6,2026-01-30,Very High
+U000858,2025-05-19,3,value,mobile,search,256,8,2026-01-30,Very High
+U000859,2025-10-19,2,value,web,email,99,3,2026-01-30,High
+U000860,2025-11-22,1,premium,web,search,69,2,2026-01-30,Medium
+U000861,2026-01-03,2,premium,mobile,email,24,1,2026-01-30,Low
+U000862,2025-12-23,2,value,mobile,paid_social,34,1,2026-01-30,Medium
+U000863,2025-06-04,1,regular,mobile,paid_social,210,7,2026-01-30,Very High
+U000864,2025-11-14,2,regular,web,organic,74,2,2026-01-30,Medium
+U000865,2025-12-03,1,value,mobile,organic,30,1,2026-01-30,Medium
+U000866,2025-10-27,3,value,mobile,search,30,1,2026-01-30,High
+U000867,2025-11-26,2,value,web,organic,60,2,2026-01-30,Medium
+U000868,2025-12-01,1,regular,mobile,organic,58,1,2026-01-30,Medium
+U000869,2025-08-25,1,regular,web,paid_social,120,4,2026-01-30,High
+U000870,2025-05-15,1,regular,mobile,paid_social,257,8,2026-01-30,Very High
+U000871,2025-08-27,2,value,web,organic,149,4,2026-01-30,High
+U000872,2025-06-24,1,premium,web,paid_social,217,7,2026-01-30,Very High
+U000873,2025-06-02,2,regular,mobile,email,240,8,2026-01-30,Very High
+U000874,2025-06-05,1,premium,mobile,paid_social,235,7,2026-01-30,Very High
+U000875,2025-10-27,2,value,web,referral,90,3,2026-01-30,High
+U000876,2025-09-08,2,regular,mobile,paid_social,140,4,2026-01-30,High
+U000877,2025-09-17,2,regular,web,organic,132,4,2026-01-30,High
+U000878,2025-11-08,2,value,web,search,60,2,2026-01-30,Medium
+U000879,2025-09-19,1,value,mobile,email,127,4,2026-01-30,High
+U000880,2025-10-10,1,value,web,paid_social,112,3,2026-01-30,High
+U000881,2025-05-26,1,value,web,referral,246,8,2026-01-30,Very High
+U000882,2025-12-04,3,regular,,email,53,1,2026-01-30,Medium
+U000883,2025-08-25,3,value,web,organic,60,2,2026-01-30,High
+U000884,2025-06-12,3,value,web,organic,228,7,2026-01-30,Very High
+U000885,2025-11-25,2,regular,web,paid_social,60,2,2026-01-30,Medium
+U000886,2025-11-05,2,value,mobile,organic,83,2,2026-01-30,Medium
+U000887,2025-05-18,2,value,web,search,254,8,2026-01-30,Very High
+U000888,2025-06-22,3,regular,web,referral,216,7,2026-01-30,Very High
+U000889,2025-05-08,3,value,mobile,paid_social,30,1,2026-01-30,Very High
+U000890,2025-07-11,3,value,web,organic,180,6,2026-01-30,Very High
+U000891,2025-05-30,3,value,web,paid_social,244,7,2026-01-30,Very High
+U000892,2025-10-30,2,value,mobile,organic,86,2,2026-01-30,High
+U000893,2025-09-13,3,regular,mobile,referral,133,4,2026-01-30,High
+U000894,2026-01-06,3,value,web,organic,23,1,2026-01-30,Low
+U000895,2025-11-09,2,value,mobile,referral,78,2,2026-01-30,Medium
+U000896,2025-10-05,3,premium,mobile,search,110,3,2026-01-30,High
+U000897,2025-09-09,1,premium,web,search,140,4,2026-01-30,High
+U000898,2025-05-18,3,value,mobile,search,252,8,2026-01-30,Very High
+U000899,2025-05-22,3,value,mobile,organic,251,8,2026-01-30,Very High
+U000900,2025-10-06,1,regular,mobile,search,116,3,2026-01-30,High
+U000901,2025-05-06,2,regular,mobile,referral,266,8,2026-01-30,Very High
+U000902,2025-05-15,1,regular,mobile,referral,253,8,2026-01-30,Very High
+U000903,2025-06-29,3,value,mobile,organic,214,6,2026-01-30,Very High
+U000904,2025-12-12,3,value,mobile,paid_social,43,1,2026-01-30,Medium
+U000905,2025-08-28,2,regular,mobile,referral,154,5,2026-01-30,High
+U000906,2025-10-30,3,premium,mobile,referral,85,2,2026-01-29,High
+U000907,2025-08-16,1,premium,mobile,search,167,5,2026-01-30,High
+U000908,2025-06-17,2,value,mobile,organic,150,5,2026-01-30,Very High
+U000909,2025-08-06,2,regular,web,email,175,5,2026-01-30,High
+U000910,2025-05-28,1,value,web,search,244,7,2026-01-30,Very High
+U000911,2025-11-14,2,regular,mobile,search,76,2,2026-01-30,Medium
+U000912,2025-06-20,2,premium,web,paid_social,224,7,2026-01-30,Very High
+U000913,2025-08-07,2,regular,mobile,organic,173,5,2026-01-30,High
+U000914,2026-01-05,2,value,mobile,referral,20,1,2026-01-30,Low
+U000915,2025-09-30,3,regular,mobile,organic,117,3,2026-01-30,High
+U000916,2025-08-28,2,regular,web,paid_social,149,4,2026-01-30,High
+U000917,2025-09-18,3,regular,mobile,email,132,4,2026-01-30,High
+U000918,2025-11-17,2,value,web,email,68,2,2026-01-30,Medium
+U000919,2025-07-07,2,premium,web,email,205,6,2026-01-30,Very High
+U000920,2025-10-11,2,value,web,referral,107,3,2026-01-30,High
+U000921,2025-12-10,2,value,web,organic,51,1,2026-01-30,Medium
+U000922,2025-09-25,2,value,web,email,120,3,2026-01-30,High
+U000923,2025-08-25,2,value,mobile,email,150,5,2026-01-30,High
+U000924,2025-06-10,1,value,mobile,search,234,7,2026-01-30,Very High
+U000925,2025-07-06,2,regular,web,search,204,6,2026-01-30,Very High
+U000926,2025-12-28,2,value,web,organic,31,1,2026-01-30,Medium
+U000927,2025-09-17,2,value,web,paid_social,133,4,2026-01-30,High
+U000928,2025-07-19,3,value,mobile,paid_social,189,6,2026-01-30,Very High
+U000929,2025-08-18,2,value,mobile,search,163,5,2026-01-30,High
+U000930,2025-09-27,3,premium,web,search,124,4,2026-01-30,High
+U000931,2025-09-16,3,premium,web,search,120,4,2026-01-30,High
+U000932,2025-10-27,3,value,web,organic,92,2,2026-01-30,High
+U000933,2025-07-08,3,regular,mobile,email,200,6,2026-01-30,Very High
+U000934,2025-10-14,1,regular,web,organic,105,3,2026-01-30,High
+U000935,2025-08-24,2,premium,web,organic,153,4,2026-01-30,High
+U000936,2025-12-27,1,value,web,organic,28,1,2026-01-30,Medium
+U000937,2025-06-13,3,value,web,referral,228,7,2026-01-30,Very High
+U000938,2025-06-11,2,regular,web,referral,229,7,2026-01-30,Very High
+U000939,2025-08-28,2,premium,web,organic,153,5,2026-01-30,High
+U000940,2025-09-09,3,regular,mobile,organic,138,4,2026-01-30,High
+U000941,2025-10-25,1,regular,web,search,95,3,2026-01-30,High
+U000942,2025-08-14,2,value,web,organic,169,5,2026-01-30,High
+U000943,2025-12-20,2,regular,mobile,paid_social,41,1,2026-01-30,Medium
+U000944,2025-09-01,1,premium,web,organic,148,4,2026-01-30,High
+U000945,2025-06-06,2,regular,mobile,search,231,7,2026-01-30,Very High
+U000946,2025-06-03,3,regular,mobile,search,241,7,2026-01-30,Very High
+U000947,2026-01-04,1,regular,web,search,24,1,2026-01-30,Low
+U000948,2025-06-07,2,regular,mobile,search,230,7,2026-01-30,Very High
+U000949,2025-12-28,2,regular,mobile,organic,30,1,2026-01-30,Medium
+U000950,2025-07-13,2,regular,mobile,organic,195,6,2026-01-30,Very High
+U000951,2025-05-28,1,premium,web,organic,240,7,2026-01-30,Very High
+U000952,2025-07-20,3,regular,web,organic,194,6,2026-01-30,Very High
+U000953,2025-10-06,3,value,web,email,116,3,2026-01-30,High
+U000954,2025-08-20,1,value,mobile,organic,90,3,2026-01-30,High
+U000955,2025-11-18,2,value,mobile,organic,69,2,2026-01-30,Medium
+U000956,2025-10-05,2,value,web,organic,117,3,2026-01-30,High
+U000957,2025-08-13,2,value,web,paid_social,166,5,2026-01-30,High
+U000958,2025-10-11,2,regular,web,email,110,3,2026-01-30,High
+U000959,2026-01-03,1,value,web,referral,21,1,2026-01-30,Low
+U000960,2025-08-16,1,value,mobile,paid_social,150,5,2026-01-30,High
+U000961,2025-06-12,3,regular,web,referral,232,7,2026-01-30,Very High
+U000962,2025-08-15,2,value,mobile,search,167,5,2026-01-30,High
+U000963,2025-12-01,3,regular,mobile,referral,59,1,2026-01-30,Medium
+U000964,2025-06-28,2,premium,mobile,referral,214,6,2026-01-30,Very High
+U000965,2025-12-29,3,regular,mobile,organic,29,1,2026-01-30,Medium
+U000966,2025-09-29,1,value,web,search,120,4,2026-01-30,High
+U000967,2025-10-02,1,value,mobile,organic,116,3,2026-01-30,High
+U000968,2025-07-23,3,regular,mobile,organic,186,6,2026-01-30,Very High
+U000969,2025-12-22,3,regular,web,referral,35,1,2026-01-30,Medium
+U000970,2025-05-14,2,value,web,organic,180,6,2026-01-30,Very High
+U000971,2025-07-18,2,regular,web,paid_social,195,6,2026-01-30,Very High
+U000972,2025-08-18,2,regular,web,email,161,5,2026-01-30,High
+U000973,2025-09-01,2,value,web,search,90,3,2026-01-30,High
+U000974,2025-09-01,1,regular,web,search,147,4,2026-01-30,High
+U000975,2025-06-11,3,value,mobile,paid_social,233,7,2026-01-30,Very High
+U000976,2025-06-30,2,value,web,referral,60,2,2026-01-30,Very High
+U000977,2025-05-28,2,regular,web,organic,246,8,2026-01-30,Very High
+U000978,2025-09-25,1,value,web,organic,30,1,2026-01-30,High
+U000979,2025-08-01,1,regular,web,paid_social,176,5,2026-01-30,High
+U000980,2025-09-24,2,regular,mobile,email,124,4,2026-01-30,High
+U000981,2025-09-30,2,value,web,organic,121,3,2026-01-30,High
+U000982,2025-10-28,2,premium,web,search,89,2,2026-01-30,High
+U000983,2025-09-19,1,value,web,email,126,4,2026-01-30,High
+U000984,2025-10-14,3,value,web,organic,102,3,2026-01-30,High
+U000985,2025-09-29,2,premium,mobile,organic,117,3,2026-01-30,High
+U000986,2025-10-15,3,regular,mobile,paid_social,60,2,2026-01-30,High
+U000987,2025-10-06,1,regular,web,organic,114,3,2026-01-30,High
+U000988,2025-07-23,2,value,mobile,organic,150,5,2026-01-30,Very High
+U000989,2025-07-05,2,value,web,paid_social,207,6,2026-01-30,Very High
+U000990,2025-11-18,2,regular,mobile,paid_social,60,2,2026-01-30,Medium
+U000991,2025-07-30,2,value,mobile,search,178,5,2026-01-30,Very High
+U000992,2025-09-19,1,value,web,search,120,4,2026-01-30,High
+U000993,2025-06-23,2,regular,mobile,search,218,7,2026-01-30,Very High
+U000994,2025-08-21,2,value,mobile,paid_social,30,1,2026-01-30,High
+U000995,2025-09-14,2,value,web,referral,60,2,2026-01-30,High
+U000996,2025-10-09,1,value,mobile,referral,111,3,2026-01-30,High
+U000997,2025-09-14,2,regular,mobile,paid_social,120,4,2026-01-30,High
+U000998,2025-08-03,2,regular,web,referral,150,5,2026-01-30,High
+U000999,2026-01-01,2,premium,mobile,referral,26,1,2026-01-30,Low
+U001000,2025-09-10,2,value,mobile,organic,30,1,2026-01-30,High
+U001001,2025-11-23,2,value,web,email,64,2,2026-01-30,Medium
+U001002,2025-11-05,3,regular,web,referral,85,2,2026-01-30,Medium
+U001003,2025-09-22,2,value,mobile,organic,126,4,2026-01-30,High
+U001004,2025-12-13,2,regular,mobile,organic,47,1,2026-01-30,Medium
+U001005,2025-06-06,3,premium,web,paid_social,210,7,2026-01-30,Very High
+U001006,2025-12-22,2,regular,web,search,38,1,2026-01-30,Medium
+U001007,2025-12-04,3,regular,web,paid_social,56,1,2026-01-30,Medium
+U001008,2025-09-08,3,premium,mobile,search,90,3,2026-01-30,High
+U001009,2025-11-05,1,value,mobile,organic,84,2,2026-01-30,Medium
+U001010,2025-09-12,2,premium,web,organic,138,4,2026-01-30,High
+U001011,2025-07-11,2,regular,mobile,referral,60,2,2026-01-30,Very High
+U001012,2025-11-21,3,regular,mobile,organic,67,2,2026-01-30,Medium
+U001013,2025-07-05,2,premium,web,paid_social,202,6,2026-01-30,Very High
+U001014,2025-07-22,1,regular,web,organic,188,6,2026-01-30,Very High
+U001015,2025-09-12,2,regular,mobile,search,137,4,2026-01-30,High
+U001016,2025-12-01,1,value,web,search,30,1,2026-01-30,Medium
+U001017,2025-08-09,3,regular,web,organic,174,5,2026-01-30,High
+U001018,2025-09-06,2,regular,mobile,paid_social,144,4,2026-01-30,High
+U001019,2025-05-15,2,value,mobile,paid_social,256,8,2026-01-30,Very High
+U001020,2025-06-03,3,regular,web,organic,234,7,2026-01-30,Very High
+U001021,2025-05-19,2,regular,mobile,search,251,8,2026-01-30,Very High
+U001022,2025-05-23,2,regular,mobile,paid_social,90,3,2026-01-30,Very High
+U001023,2025-12-08,3,value,web,paid_social,50,1,2026-01-30,Medium
+U001024,2025-12-02,3,regular,web,search,30,1,2026-01-30,Medium
+U001025,2025-11-27,3,value,mobile,paid_social,64,2,2026-01-30,Medium
+U001026,2025-05-18,1,value,mobile,organic,250,8,2026-01-30,Very High
+U001027,2025-05-24,2,regular,web,organic,248,8,2026-01-30,Very High
+U001028,2025-07-14,1,value,mobile,paid_social,197,6,2026-01-30,Very High
+U001029,2025-09-23,3,value,mobile,paid_social,127,4,2026-01-30,High
+U001030,2025-07-27,2,regular,mobile,referral,180,6,2026-01-30,Very High
+U001031,2025-09-04,2,value,mobile,organic,141,4,2026-01-30,High
+U001032,2025-06-17,1,premium,web,search,227,7,2026-01-30,Very High
+U001033,2025-11-04,2,premium,web,paid_social,87,2,2026-01-30,Medium
+U001034,2025-07-22,2,regular,web,organic,60,2,2026-01-30,Very High
+U001035,2025-05-21,1,premium,mobile,search,250,8,2026-01-30,Very High
+U001036,2025-11-07,1,premium,mobile,paid_social,78,2,2026-01-30,Medium
+U001037,2025-12-17,3,value,mobile,organic,30,1,2026-01-30,Medium
+U001038,2025-05-08,3,regular,web,search,150,5,2026-01-30,Very High
+U001039,2025-08-22,1,value,mobile,organic,160,5,2026-01-30,High
+U001040,2025-11-28,2,regular,web,email,56,1,2026-01-30,Medium
+U001041,2025-10-29,3,regular,web,organic,30,1,2026-01-30,High
+U001042,2025-12-05,2,value,web,organic,30,1,2026-01-30,Medium
+U001043,2025-08-17,2,value,mobile,organic,161,5,2026-01-30,High
+U001044,2025-08-06,2,premium,web,organic,172,5,2026-01-30,High
+U001045,2025-10-30,2,value,mobile,organic,60,2,2026-01-30,High
+U001046,2025-06-12,1,value,mobile,paid_social,180,6,2026-01-30,Very High
+U001047,2025-07-04,2,value,mobile,organic,203,6,2026-01-30,Very High
+U001048,2025-10-02,1,regular,web,organic,114,3,2026-01-30,High
+U001049,2025-10-19,1,regular,mobile,organic,98,3,2026-01-30,High
+U001050,2025-06-04,2,regular,mobile,search,240,8,2026-01-30,Very High
+U001051,2025-09-09,3,regular,web,organic,143,4,2026-01-30,High
+U001052,2025-08-04,3,value,mobile,paid_social,177,5,2026-01-30,High
+U001053,2025-09-07,2,value,mobile,paid_social,140,4,2026-01-30,High
+U001054,2025-12-31,2,regular,web,paid_social,25,1,2026-01-30,Medium
+U001055,2025-05-24,2,regular,web,organic,248,8,2026-01-30,Very High
+U001056,2026-01-09,2,regular,web,referral,18,1,2026-01-30,Low
+U001057,2025-08-25,2,regular,web,paid_social,158,5,2026-01-30,High
+U001058,2025-11-14,2,regular,mobile,organic,74,2,2026-01-30,Medium
+U001059,2025-08-19,2,regular,web,search,158,5,2026-01-30,High
+U001060,2025-07-22,3,regular,web,paid_social,186,6,2026-01-30,Very High
+U001061,2025-11-14,3,regular,web,organic,60,2,2026-01-30,Medium
+U001062,2025-10-24,1,regular,web,search,97,3,2026-01-30,High
+U001063,2025-06-10,2,regular,web,paid_social,230,7,2026-01-30,Very High
+U001064,2025-10-29,1,premium,mobile,organic,93,3,2026-01-30,High
+U001065,2025-11-10,2,regular,web,email,60,2,2026-01-30,Medium
+U001066,2025-08-10,2,value,web,organic,30,1,2026-01-30,High
+U001067,2025-12-23,1,value,mobile,organic,32,1,2026-01-30,Medium
+U001068,2025-10-12,3,regular,mobile,organic,30,1,2026-01-30,High
+U001069,2025-07-27,2,regular,web,search,182,5,2026-01-30,Very High
+U001070,2025-05-07,3,regular,web,referral,267,8,2026-01-30,Very High
+U001071,2025-10-21,1,regular,web,referral,30,1,2026-01-30,High
+U001072,2025-06-26,1,value,web,email,212,6,2026-01-30,Very High
+U001073,2025-11-10,2,regular,web,search,76,2,2026-01-30,Medium
+U001074,2025-09-13,1,regular,mobile,search,136,4,2026-01-30,High
+U001075,2025-08-30,2,regular,mobile,search,152,4,2026-01-30,High
+U001076,2025-06-15,3,regular,web,organic,225,7,2026-01-30,Very High
+U001077,2025-10-30,1,value,mobile,email,86,2,2026-01-30,High
+U001078,2025-06-15,1,regular,web,search,229,7,2026-01-30,Very High
+U001079,2025-08-17,2,regular,web,search,160,5,2026-01-30,High
+U001080,2025-11-30,2,premium,web,search,59,1,2026-01-30,Medium
+U001081,2025-12-22,2,regular,web,referral,30,1,2026-01-30,Medium
+U001082,2026-01-08,2,value,mobile,organic,15,1,2026-01-30,Low
+U001083,2025-12-31,3,regular,web,paid_social,24,1,2026-01-30,Medium
+U001084,2025-09-21,1,regular,mobile,paid_social,126,4,2026-01-30,High
+U001085,2025-06-24,2,value,web,referral,218,7,2026-01-30,Very High
+U001086,2025-12-01,2,regular,mobile,organic,53,1,2026-01-30,Medium
+U001087,2025-11-22,3,value,mobile,organic,68,2,2026-01-30,Medium
+U001088,2026-01-08,2,value,web,search,18,1,2026-01-30,Low
+U001089,2025-10-15,2,value,web,referral,60,2,2026-01-30,High
+U001090,2025-06-09,1,value,mobile,email,229,7,2026-01-30,Very High
+U001091,2025-09-08,1,premium,web,paid_social,142,4,2026-01-30,High
+U001092,2025-08-25,1,regular,web,organic,120,4,2026-01-30,High
+U001093,2025-12-02,2,value,mobile,organic,59,1,2026-01-30,Medium
+U001094,2025-08-11,2,regular,web,paid_social,168,5,2026-01-30,High
+U001095,2025-07-26,2,regular,web,organic,182,4,2026-01-30,Very High
+U001096,2025-05-25,1,value,web,search,244,6,2026-01-30,Very High
+U001097,2025-11-30,3,value,web,referral,54,1,2026-01-30,Medium
+U001098,2025-11-10,3,regular,web,search,30,1,2026-01-30,Medium
+U001099,2025-05-15,1,value,web,search,260,8,2026-01-30,Very High
+U001100,2025-08-21,1,regular,web,organic,159,5,2026-01-30,High
+U001101,2025-09-02,1,value,web,organic,120,4,2026-01-30,High
+U001102,2025-08-30,3,regular,web,paid_social,149,4,2026-01-30,High
+U001103,2025-12-21,1,regular,mobile,search,37,1,2026-01-30,Medium
+U001104,2025-06-11,2,value,mobile,organic,30,1,2026-01-30,Very High
+U001105,2025-07-20,2,value,web,organic,180,6,2026-01-30,Very High
+U001106,2025-06-19,3,premium,web,organic,224,7,2026-01-30,Very High
+U001107,2025-07-05,2,regular,mobile,paid_social,180,6,2026-01-30,Very High
+U001108,2025-12-18,2,regular,web,paid_social,41,1,2026-01-30,Medium
+U001109,2025-12-27,3,value,web,search,30,1,2026-01-30,Medium
+U001110,2025-05-16,1,value,mobile,search,253,8,2026-01-30,Very High
+U001111,2025-10-10,3,regular,web,organic,107,3,2026-01-30,High
+U001112,2025-07-02,1,premium,mobile,search,205,6,2026-01-30,Very High
+U001113,2025-06-22,2,value,mobile,organic,150,5,2026-01-30,Very High
+U001114,2025-07-17,3,regular,mobile,email,193,6,2026-01-30,Very High
+U001115,2025-06-22,2,regular,web,organic,220,7,2026-01-30,Very High
+U001116,2025-09-05,2,value,web,search,143,4,2026-01-30,High
+U001117,2026-01-09,2,value,web,organic,19,1,2026-01-30,Low
+U001118,2025-09-29,2,value,mobile,referral,60,2,2026-01-30,High
+U001119,2025-11-02,2,regular,mobile,organic,60,2,2026-01-30,Medium
+U001120,2025-09-05,2,regular,mobile,email,30,1,2026-01-30,High
+U001121,2025-05-08,2,regular,web,organic,265,8,2026-01-30,Very High
+U001122,2025-05-26,2,value,mobile,referral,244,7,2026-01-30,Very High
+U001123,2025-07-11,2,regular,web,paid_social,202,6,2026-01-30,Very High
+U001124,2025-07-05,2,regular,mobile,organic,180,6,2026-01-30,Very High
+U001125,2025-12-01,2,regular,web,organic,54,1,2026-01-30,Medium
+U001126,2025-12-02,1,regular,web,search,55,1,2026-01-30,Medium
+U001127,2025-12-05,3,value,web,referral,52,1,2026-01-30,Medium
+U001128,2025-10-12,2,regular,mobile,referral,107,3,2026-01-30,High
+U001129,2025-09-21,1,regular,web,organic,126,4,2026-01-30,High
+U001130,2025-10-14,2,value,web,search,106,3,2026-01-30,High
+U001131,2025-08-15,3,value,web,organic,162,5,2026-01-30,High
+U001132,2025-10-20,1,regular,web,organic,96,3,2026-01-30,High
+U001133,2025-11-20,1,regular,mobile,paid_social,60,2,2026-01-30,Medium
+U001134,2025-11-12,1,value,web,search,73,2,2026-01-30,Medium
+U001135,2025-10-06,1,premium,web,organic,114,3,2026-01-30,High
+U001136,2025-05-19,3,regular,mobile,referral,255,8,2026-01-30,Very High
+U001137,2025-11-02,3,value,web,paid_social,89,2,2026-01-30,Medium
+U001138,2025-08-05,1,regular,web,paid_social,178,5,2026-01-30,High
+U001139,2025-11-07,2,regular,web,organic,83,2,2026-01-30,Medium
+U001140,2025-09-17,1,premium,web,email,120,4,2026-01-30,High
+U001141,2025-12-12,2,value,web,search,44,1,2026-01-30,Medium
+U001142,2025-07-28,3,value,web,search,184,6,2026-01-30,Very High
+U001143,2025-12-24,2,regular,web,organic,31,1,2026-01-30,Medium
+U001144,2025-12-02,1,value,mobile,referral,53,1,2026-01-30,Medium
+U001145,2025-07-27,2,regular,mobile,search,186,6,2026-01-30,Very High
+U001146,2025-09-03,3,regular,,referral,146,4,2026-01-30,High
+U001147,2025-09-15,2,value,web,paid_social,137,4,2026-01-30,High
+U001148,2025-11-13,1,regular,web,referral,77,2,2026-01-30,Medium
+U001149,2025-10-24,1,premium,mobile,paid_social,97,3,2026-01-30,High
+U001150,2025-12-04,2,regular,mobile,email,57,1,2026-01-30,Medium
+U001151,2025-08-05,2,regular,web,organic,120,4,2026-01-30,High
+U001152,2025-09-08,3,value,web,organic,141,4,2026-01-30,High
+U001153,2025-08-21,3,value,web,paid_social,158,5,2026-01-30,High
+U001154,2025-12-19,3,premium,web,search,37,1,2026-01-30,Medium
+U001155,2025-07-20,3,regular,web,paid_social,193,6,2026-01-30,Very High
+U001156,2025-09-29,1,regular,web,paid_social,116,3,2026-01-30,High
+U001157,2025-06-04,2,premium,mobile,search,240,8,2026-01-30,Very High
+U001158,2025-12-04,2,value,mobile,referral,30,1,2026-01-30,Medium
+U001159,2025-08-09,2,regular,mobile,organic,120,4,2026-01-30,High
+U001160,2025-07-29,3,value,web,referral,60,2,2026-01-30,Very High
+U001161,2025-09-28,2,value,mobile,organic,122,4,2026-01-30,High
+U001162,2025-09-07,3,regular,mobile,paid_social,143,4,2026-01-30,High
+U001163,2025-12-03,2,regular,web,referral,55,1,2026-01-30,Medium
+U001164,2025-09-15,2,premium,mobile,organic,133,4,2026-01-30,High
+U001165,2025-09-11,2,value,mobile,organic,135,4,2026-01-30,High
+U001166,2025-05-31,1,regular,mobile,organic,238,7,2026-01-30,Very High
+U001167,2025-05-10,1,regular,web,search,261,8,2026-01-30,Very High
+U001168,2025-08-13,2,regular,mobile,search,169,5,2026-01-30,High
+U001169,2026-01-10,1,premium,web,organic,16,1,2026-01-30,Low
+U001170,2025-12-21,3,regular,web,referral,30,1,2026-01-30,Medium
+U001171,2025-10-09,1,regular,,organic,110,3,2026-01-30,High
+U001172,2025-10-10,1,value,web,search,107,3,2026-01-30,High
+U001173,2025-08-11,3,value,web,paid_social,171,5,2026-01-30,High
+U001174,2025-06-18,1,premium,web,organic,220,7,2026-01-30,Very High
+U001175,2025-05-07,3,regular,mobile,organic,266,8,2026-01-30,Very High
+U001176,2025-07-29,2,value,web,email,150,5,2026-01-30,Very High
+U001177,2025-07-23,1,value,mobile,paid_social,180,6,2026-01-30,Very High
+U001178,2025-06-22,2,regular,web,organic,218,7,2026-01-30,Very High
+U001179,2025-07-09,2,regular,,referral,205,6,2026-01-29,Very High
+U001180,2025-05-11,3,value,mobile,search,261,8,2026-01-30,Very High
+U001181,2025-10-04,3,regular,mobile,organic,118,3,2026-01-30,High
+U001182,2025-12-23,2,regular,mobile,paid_social,32,1,2026-01-30,Medium
+U001183,2025-10-25,2,regular,mobile,search,92,2,2026-01-30,High
+U001184,2025-08-25,2,value,web,organic,153,4,2026-01-30,High
+U001185,2025-08-18,2,regular,web,referral,163,5,2026-01-30,High
+U001186,2025-07-21,3,value,web,organic,150,5,2026-01-30,Very High
+U001187,2025-06-09,2,value,web,organic,180,6,2026-01-30,Very High
+U001188,2025-10-02,2,regular,web,organic,117,3,2026-01-30,High
+U001189,2025-09-24,2,regular,web,paid_social,60,2,2026-01-30,High
+U001190,2025-05-06,3,value,mobile,paid_social,266,8,2026-01-30,Very High
+U001191,2025-08-17,3,premium,mobile,email,160,5,2026-01-30,High
+U001192,2025-07-13,1,value,mobile,organic,201,6,2026-01-30,Very High
+U001193,2025-06-16,1,regular,mobile,referral,226,7,2026-01-30,Very High
+U001194,2025-10-28,2,premium,web,search,88,2,2026-01-30,High
+U001195,2025-09-13,2,regular,web,organic,132,4,2026-01-30,High
+U001196,2025-10-11,2,regular,mobile,organic,60,2,2026-01-30,High
+U001197,2025-10-31,1,regular,mobile,referral,89,2,2026-01-30,High
+U001198,2026-01-06,2,regular,web,organic,22,1,2026-01-30,Low
+U001199,2025-11-22,2,regular,web,paid_social,30,1,2026-01-30,Medium
+U001200,2025-10-07,2,regular,web,search,30,1,2026-01-30,High
+U001201,2025-12-11,2,value,web,organic,30,1,2026-01-30,Medium
+U001202,2025-09-01,2,regular,web,email,90,3,2026-01-30,High
+U001203,2026-01-07,2,value,web,referral,20,1,2026-01-30,Low
+U001204,2025-11-12,3,premium,mobile,search,30,1,2026-01-30,Medium
+U001205,2025-10-15,2,value,mobile,paid_social,104,3,2026-01-30,High
+U001206,2025-12-17,2,value,web,search,39,1,2026-01-30,Medium
+U001207,2025-09-11,2,premium,mobile,paid_social,137,4,2026-01-30,High
+U001208,2025-11-01,1,value,mobile,organic,90,2,2026-01-30,Medium
+U001209,2025-07-15,2,value,web,search,150,5,2026-01-30,Very High
+U001210,2026-01-01,2,regular,mobile,organic,25,1,2026-01-30,Low
+U001211,2025-10-08,3,value,web,search,114,3,2026-01-30,High
+U001212,2025-11-17,2,value,mobile,search,71,2,2026-01-30,Medium
+U001213,2025-08-28,1,regular,web,organic,149,4,2026-01-30,High
+U001214,2025-12-08,2,value,mobile,email,50,1,2026-01-30,Medium
+U001215,2025-05-23,1,value,mobile,organic,30,1,2026-01-30,Very High
+U001216,2025-06-02,2,value,,organic,238,7,2026-01-30,Very High
+U001217,2025-09-09,3,value,web,search,137,4,2026-01-30,High
+U001218,2025-11-04,2,value,web,paid_social,81,2,2026-01-30,Medium
+U001219,2025-11-24,2,value,mobile,organic,62,1,2026-01-30,Medium
+U001220,2025-08-23,2,regular,mobile,search,155,5,2026-01-30,High
+U001221,2025-10-15,2,regular,web,paid_social,105,3,2026-01-30,High
+U001222,2025-09-20,3,value,mobile,organic,125,4,2026-01-30,High
+U001223,2026-01-01,2,value,web,email,28,1,2026-01-30,Low
+U001224,2025-10-16,2,premium,web,organic,100,3,2026-01-30,High
+U001225,2025-08-17,2,regular,web,paid_social,30,1,2026-01-30,High
+U001226,2026-01-03,1,regular,web,organic,21,1,2026-01-30,Low
+U001227,2025-05-31,1,regular,web,paid_social,238,7,2026-01-30,Very High
+U001228,2026-01-07,1,value,web,referral,18,1,2026-01-30,Low
+U001229,2025-06-12,2,regular,web,organic,226,7,2026-01-30,Very High
+U001230,2025-07-16,3,premium,mobile,organic,192,6,2026-01-30,Very High
+U001231,2025-11-27,2,premium,web,organic,58,1,2026-01-30,Medium
+U001232,2025-11-05,1,value,mobile,organic,80,2,2026-01-30,Medium
+U001233,2026-01-03,1,value,mobile,email,26,1,2026-01-30,Low
+U001234,2025-11-09,2,value,mobile,paid_social,76,2,2026-01-30,Medium
+U001235,2025-10-11,3,value,web,paid_social,60,2,2026-01-30,High
+U001236,2025-07-30,2,value,mobile,email,30,1,2026-01-30,Very High
+U001237,2025-05-06,3,regular,web,referral,60,2,2026-01-30,Very High
+U001238,2025-06-05,3,value,web,referral,232,7,2026-01-30,Very High
+U001239,2025-07-18,1,premium,web,organic,195,6,2026-01-30,Very High
+U001240,2025-05-15,2,value,web,organic,258,8,2026-01-30,Very High
+U001241,2025-09-09,3,value,mobile,organic,139,4,2026-01-30,High
+U001242,2025-11-16,2,premium,mobile,search,72,2,2026-01-30,Medium
+U001243,2026-01-01,1,regular,mobile,search,24,1,2026-01-30,Low
+U001244,2025-09-04,3,value,web,organic,60,2,2026-01-30,High
+U001245,2025-12-10,3,regular,mobile,search,46,1,2026-01-30,Medium
+U001246,2026-01-07,2,value,mobile,search,18,1,2026-01-30,Low
+U001247,2025-12-06,2,value,web,organic,49,1,2026-01-30,Medium
+U001248,2025-08-29,1,regular,web,organic,30,1,2026-01-30,High
+U001249,2025-07-25,3,value,mobile,search,183,5,2026-01-30,Very High
+U001250,2026-01-05,2,regular,web,search,18,1,2026-01-30,Low
+U001251,2025-07-04,1,value,web,paid_social,30,1,2026-01-30,Very High
+U001252,2025-08-16,2,regular,mobile,paid_social,150,5,2026-01-30,High
+U001253,2025-05-23,3,regular,web,organic,250,8,2026-01-30,Very High
+U001254,2025-11-20,3,value,web,organic,70,2,2026-01-30,Medium
+U001255,2025-10-15,2,value,web,organic,105,3,2026-01-30,High
+U001256,2025-05-26,1,regular,mobile,organic,243,6,2026-01-30,Very High
+U001257,2025-06-29,3,regular,mobile,search,212,6,2026-01-30,Very High
+U001258,2025-09-21,3,regular,mobile,email,131,4,2026-01-30,High
+U001259,2025-09-17,2,regular,mobile,organic,128,4,2026-01-30,High
+U001260,2025-11-22,2,regular,mobile,organic,66,2,2026-01-30,Medium
+U001261,2025-07-10,2,value,mobile,paid_social,202,6,2026-01-30,Very High
+U001262,2025-12-23,2,regular,web,search,30,1,2026-01-30,Medium
+U001263,2025-08-24,1,value,web,organic,158,5,2026-01-30,High
+U001264,2025-11-27,1,regular,mobile,organic,64,2,2026-01-30,Medium
+U001265,2025-07-03,1,value,mobile,email,205,6,2026-01-30,Very High
+U001266,2025-05-14,3,value,web,organic,258,8,2026-01-30,Very High
+U001267,2025-05-18,1,regular,mobile,paid_social,240,8,2026-01-30,Very High
+U001268,2025-08-06,1,regular,mobile,referral,172,5,2026-01-30,High
+U001269,2025-12-30,2,regular,web,organic,24,1,2026-01-30,Medium
+U001270,2025-05-17,1,regular,web,paid_social,254,8,2026-01-30,Very High
+U001271,2025-08-05,1,premium,web,organic,176,5,2026-01-30,High
+U001272,2025-06-01,2,regular,web,organic,237,7,2026-01-30,Very High
+U001273,2025-12-24,2,premium,web,organic,32,1,2026-01-30,Medium
+U001274,2025-10-21,2,regular,web,email,97,3,2026-01-30,High
+U001275,2025-11-12,3,regular,web,organic,60,2,2026-01-30,Medium
+U001276,2025-10-31,1,regular,web,organic,90,3,2026-01-30,High
+U001277,2025-10-16,3,regular,mobile,email,106,3,2026-01-30,High
+U001278,2025-11-15,3,value,mobile,organic,60,2,2026-01-30,Medium
+U001279,2025-05-07,3,regular,web,referral,265,8,2026-01-30,Very High
+U001280,2025-12-08,2,value,web,paid_social,30,1,2026-01-30,Medium
+U001281,2025-11-06,2,value,web,search,60,2,2026-01-30,Medium
+U001282,2025-11-06,2,premium,web,paid_social,84,2,2026-01-30,Medium
+U001283,2025-08-11,2,value,web,paid_social,165,5,2026-01-30,High
+U001284,2025-11-22,1,regular,web,organic,30,1,2026-01-30,Medium
+U001285,2025-08-08,3,regular,web,email,171,5,2026-01-30,High
+U001286,2025-05-17,2,value,mobile,email,258,8,2026-01-30,Very High
+U001287,2025-12-18,3,premium,web,referral,36,1,2026-01-30,Medium
+U001288,2025-07-02,2,value,mobile,paid_social,209,6,2026-01-30,Very High
+U001289,2025-05-30,1,premium,web,search,240,8,2026-01-30,Very High
+U001290,2025-10-08,2,regular,web,search,114,3,2026-01-30,High
+U001291,2025-07-02,2,value,mobile,organic,210,7,2026-01-30,Very High
+U001292,2025-12-06,2,value,web,search,53,1,2026-01-30,Medium
+U001293,2025-08-24,2,value,mobile,paid_social,155,5,2026-01-30,High
+U001294,2025-05-06,1,regular,mobile,paid_social,30,1,2026-01-30,Very High
+U001295,2025-12-29,2,value,mobile,organic,29,1,2026-01-30,Medium
+U001296,2025-09-11,2,premium,web,search,137,4,2026-01-30,High
+U001297,2025-07-10,3,value,web,paid_social,30,1,2026-01-30,Very High
+U001298,2025-10-21,1,regular,web,search,90,3,2026-01-30,High
+U001299,2025-09-15,2,value,web,email,135,4,2026-01-30,High
+U001300,2025-05-12,2,premium,web,paid_social,261,8,2026-01-30,Very High
+U001301,2025-11-11,2,value,mobile,organic,78,2,2026-01-30,Medium
+U001302,2025-08-13,2,regular,mobile,organic,163,5,2026-01-30,High
+U001303,2025-10-27,2,regular,web,paid_social,94,3,2026-01-30,High
+U001304,2025-12-15,3,value,web,search,30,1,2026-01-30,Medium
+U001305,2025-10-05,2,regular,mobile,referral,117,3,2026-01-30,High
+U001306,2025-10-20,2,value,mobile,organic,30,1,2026-01-30,High
+U001307,2025-07-07,1,regular,web,organic,205,6,2026-01-30,Very High
+U001308,2025-07-03,2,regular,web,search,206,6,2026-01-30,Very High
+U001309,2025-08-17,2,regular,mobile,paid_social,160,5,2026-01-30,High
+U001310,2025-12-05,1,value,mobile,email,30,1,2026-01-30,Medium
+U001311,2025-09-13,2,value,mobile,referral,138,4,2026-01-30,High
+U001312,2025-07-31,2,value,web,search,176,5,2026-01-30,High
+U001313,2025-11-16,2,value,web,referral,60,2,2026-01-30,Medium
+U001314,2025-12-05,2,value,web,organic,30,1,2026-01-30,Medium
+U001315,2025-12-17,2,premium,web,search,40,1,2026-01-30,Medium
+U001316,2025-07-19,2,regular,mobile,email,90,3,2026-01-30,Very High
+U001317,2025-10-30,1,regular,web,search,85,2,2026-01-30,High
+U001318,2025-09-30,1,value,mobile,email,120,3,2026-01-30,High
+U001319,2025-08-25,2,value,mobile,organic,154,5,2026-01-30,High
+U001320,2025-08-12,3,regular,mobile,organic,150,5,2026-01-30,High
+U001321,2025-06-02,1,value,mobile,search,239,7,2026-01-30,Very High
+U001322,2025-07-12,2,value,mobile,email,120,4,2026-01-30,Very High
+U001323,2025-09-19,3,regular,web,organic,128,4,2026-01-30,High
+U001324,2025-12-13,3,regular,web,referral,43,1,2026-01-30,Medium
+U001325,2025-12-08,2,premium,web,organic,30,1,2026-01-30,Medium
+U001326,2025-06-21,2,value,mobile,paid_social,218,7,2026-01-30,Very High
+U001327,2025-10-22,2,regular,mobile,search,60,2,2026-01-30,High
+U001328,2025-05-26,3,value,web,organic,248,8,2026-01-30,Very High
+U001329,2025-10-21,1,value,web,paid_social,97,3,2026-01-30,High
+U001330,2025-07-29,3,regular,web,paid_social,185,6,2026-01-30,Very High
+U001331,2025-08-25,1,value,web,search,158,5,2026-01-30,High
+U001332,2025-11-01,3,regular,mobile,organic,83,2,2026-01-30,Medium
+U001333,2025-08-19,1,regular,web,organic,162,5,2026-01-30,High
+U001334,2025-11-23,1,value,mobile,email,60,1,2026-01-30,Medium
+U001335,2025-09-15,1,premium,mobile,paid_social,137,4,2026-01-30,High
+U001336,2026-01-10,2,regular,web,referral,14,1,2026-01-30,Low
+U001337,2025-10-12,2,regular,web,paid_social,109,3,2026-01-30,High
+U001338,2025-07-18,1,regular,mobile,referral,60,2,2026-01-30,Very High
+U001339,2025-11-15,2,premium,mobile,organic,60,2,2026-01-30,Medium
+U001340,2025-08-15,2,value,web,search,166,5,2026-01-30,High
+U001341,2025-09-16,3,regular,web,paid_social,120,4,2026-01-30,High
+U001342,2025-06-08,3,regular,mobile,organic,232,7,2026-01-30,Very High
+U001343,2025-06-03,2,value,mobile,organic,234,7,2026-01-30,Very High
+U001344,2025-09-26,1,value,mobile,paid_social,30,1,2026-01-30,High
+U001345,2025-06-20,2,premium,mobile,referral,217,7,2026-01-30,Very High
+U001346,2026-01-10,3,regular,mobile,paid_social,14,1,2026-01-30,Low
+U001347,2025-12-05,1,regular,web,organic,30,1,2026-01-30,Medium
+U001348,2025-10-27,2,regular,mobile,email,91,2,2026-01-30,High
+U001349,2025-11-05,3,regular,web,organic,60,2,2026-01-30,Medium
+U001350,2025-10-01,3,premium,mobile,organic,116,3,2026-01-30,High
+U001351,2025-05-20,2,regular,mobile,email,250,8,2026-01-30,Very High
+U001352,2025-08-11,2,value,mobile,paid_social,170,5,2026-01-30,High
+U001353,2025-09-06,2,value,web,email,142,4,2026-01-30,High
+U001354,2025-12-20,3,regular,mobile,referral,35,1,2026-01-30,Medium
+U001355,2025-06-29,1,regular,mobile,paid_social,211,6,2026-01-30,Very High
+U001356,2025-09-06,1,regular,mobile,organic,139,4,2026-01-30,High
+U001357,2025-07-30,2,value,mobile,organic,150,5,2026-01-30,Very High
+U001358,2025-06-07,1,value,web,email,231,7,2026-01-30,Very High
+U001359,2025-05-30,2,regular,web,referral,245,7,2026-01-30,Very High
+U001360,2025-08-04,2,regular,mobile,search,176,5,2026-01-30,High
+U001361,2025-05-25,3,value,mobile,search,60,2,2026-01-30,Very High
+U001362,2025-05-21,3,regular,mobile,organic,150,5,2026-01-30,Very High
+U001363,2025-08-01,2,regular,mobile,organic,177,5,2026-01-30,High
+U001364,2025-06-24,3,premium,web,referral,219,7,2026-01-30,Very High
+U001365,2025-09-21,2,value,web,organic,60,2,2026-01-30,High
+U001366,2025-05-09,2,premium,mobile,search,262,8,2026-01-30,Very High
+U001367,2025-07-19,1,regular,web,email,90,3,2026-01-30,Very High
+U001368,2025-08-26,3,regular,mobile,search,152,5,2026-01-30,High
+U001369,2026-01-01,3,value,mobile,search,22,1,2026-01-30,Low
+U001370,2025-10-11,3,regular,mobile,organic,106,3,2026-01-30,High
+U001371,2025-12-12,3,regular,web,organic,44,1,2026-01-30,Medium
+U001372,2025-07-30,3,value,mobile,organic,180,5,2026-01-30,Very High
+U001373,2025-08-25,1,regular,web,organic,152,4,2026-01-30,High
+U001374,2025-08-18,3,regular,web,organic,158,5,2026-01-30,High
+U001375,2025-12-13,2,regular,web,organic,43,1,2026-01-30,Medium
+U001376,2025-12-31,2,value,web,organic,30,1,2026-01-30,Medium
+U001377,2026-01-01,2,regular,mobile,organic,22,1,2026-01-30,Low
+U001378,2025-11-09,2,value,mobile,email,81,2,2026-01-30,Medium
+U001379,2025-09-08,2,premium,web,organic,139,4,2026-01-30,High
+U001380,2025-09-17,1,premium,mobile,search,132,4,2026-01-30,High
+U001381,2026-01-06,1,value,web,referral,22,1,2026-01-30,Low
+U001382,2025-07-15,2,value,mobile,organic,192,6,2026-01-30,Very High
+U001383,2025-07-31,3,value,mobile,search,179,5,2026-01-29,Very High
+U001384,2025-12-16,2,regular,mobile,referral,43,1,2026-01-30,Medium
+U001385,2025-08-09,2,premium,web,search,168,5,2026-01-30,High
+U001386,2025-07-03,2,regular,web,organic,204,6,2026-01-30,Very High
+U001387,2025-09-22,2,value,web,paid_social,130,4,2026-01-30,High
+U001388,2025-07-25,1,value,mobile,paid_social,182,4,2026-01-30,Very High
+U001389,2025-12-14,3,value,mobile,search,45,1,2026-01-30,Medium
+U001390,2025-12-19,1,regular,web,organic,41,1,2026-01-30,Medium
+U001391,2025-07-20,2,regular,web,organic,120,4,2026-01-30,Very High
+U001392,2025-09-14,3,regular,mobile,referral,138,4,2026-01-30,High
+U001393,2026-01-06,2,value,web,organic,21,1,2026-01-30,Low
+U001394,2025-11-07,3,premium,mobile,organic,79,2,2026-01-30,Medium
+U001395,2025-06-28,2,value,mobile,search,180,5,2026-01-30,Very High
+U001396,2025-09-30,3,regular,web,email,120,4,2026-01-30,High
+U001397,2025-10-07,2,premium,web,organic,109,3,2026-01-30,High
+U001398,2025-10-16,3,regular,web,organic,60,2,2026-01-30,High
+U001399,2025-05-11,2,premium,web,search,259,8,2026-01-30,Very High
+U001400,2025-07-19,3,value,,paid_social,120,4,2026-01-30,Very High
+U001401,2025-12-05,3,regular,mobile,search,30,1,2026-01-30,Medium
+U001402,2025-07-04,2,value,web,referral,207,6,2026-01-30,Very High
+U001403,2025-07-19,3,regular,web,organic,193,6,2026-01-30,Very High
+U001404,2025-07-24,2,value,web,search,150,5,2026-01-30,Very High
+U001405,2025-06-18,2,value,web,search,210,7,2026-01-30,Very High
+U001406,2025-06-13,3,value,mobile,search,230,7,2026-01-30,Very High
+U001407,2025-07-31,2,value,mobile,search,179,5,2026-01-30,Very High
+U001408,2025-12-10,2,regular,mobile,referral,44,1,2026-01-30,Medium
+U001409,2025-05-05,1,regular,web,organic,267,8,2026-01-30,Very High
+U001410,2025-07-15,1,value,mobile,paid_social,30,1,2026-01-30,Very High
+U001411,2025-05-20,3,premium,web,organic,210,7,2026-01-30,Very High
+U001412,2025-09-22,2,premium,mobile,search,128,4,2026-01-30,High
+U001413,2025-07-06,2,value,mobile,search,207,6,2026-01-30,Very High
+U001414,2025-11-19,1,regular,mobile,search,65,2,2026-01-30,Medium
+U001415,2025-09-28,2,regular,web,organic,123,4,2026-01-30,High
+U001416,2025-11-17,3,regular,web,email,72,2,2026-01-30,Medium
+U001417,2025-10-11,3,value,mobile,email,108,3,2026-01-30,High
+U001418,2025-08-23,1,regular,web,referral,157,5,2026-01-30,High
+U001419,2025-12-07,2,value,mobile,referral,30,1,2026-01-30,Medium
+U001420,2025-09-01,2,value,web,organic,145,4,2026-01-30,High
+U001421,2025-12-29,2,regular,mobile,search,28,1,2026-01-30,Medium
+U001422,2026-01-09,2,regular,web,organic,17,1,2026-01-30,Low
+U001423,2025-09-29,2,regular,mobile,referral,119,3,2026-01-30,High
+U001424,2025-10-21,2,value,,organic,97,3,2026-01-30,High
+U001425,2025-07-08,2,value,web,organic,204,6,2026-01-30,Very High
+U001426,2025-11-25,2,value,web,paid_social,30,1,2026-01-30,Medium
+U001427,2025-10-20,2,value,web,organic,95,3,2026-01-30,High
+U001428,2025-12-17,3,value,mobile,paid_social,41,1,2026-01-30,Medium
+U001429,2025-07-11,2,regular,mobile,organic,203,6,2026-01-30,Very High
+U001430,2025-11-18,2,regular,mobile,paid_social,69,2,2026-01-30,Medium
+U001431,2025-08-31,3,regular,mobile,referral,150,4,2026-01-30,High
+U001432,2025-06-20,3,regular,mobile,paid_social,218,7,2026-01-30,Very High
+U001433,2025-06-16,1,value,web,organic,227,7,2026-01-30,Very High
+U001434,2025-09-23,2,regular,mobile,organic,123,3,2026-01-30,High
+U001435,2025-07-24,2,value,web,organic,185,6,2026-01-30,Very High
+U001436,2025-05-30,2,premium,mobile,organic,242,7,2026-01-30,Very High
+U001437,2025-08-20,1,value,web,search,120,4,2026-01-30,High
+U001438,2025-10-15,2,regular,mobile,search,107,3,2026-01-30,High
+U001439,2025-07-24,2,premium,web,organic,186,6,2026-01-29,Very High
+U001440,2025-12-30,2,regular,web,organic,25,1,2026-01-30,Medium
+U001441,2025-11-16,3,regular,web,email,60,2,2026-01-30,Medium
+U001442,2025-09-10,2,regular,web,organic,138,4,2026-01-30,High
+U001443,2025-12-25,3,value,web,organic,30,1,2026-01-30,Medium
+U001444,2025-08-21,3,regular,web,search,90,3,2026-01-30,High
+U001445,2025-06-09,3,premium,web,organic,150,5,2026-01-30,Very High
+U001446,2025-05-13,1,premium,mobile,email,261,8,2026-01-30,Very High
+U001447,2025-12-26,3,regular,web,organic,30,1,2026-01-30,Medium
+U001448,2025-12-31,1,value,mobile,paid_social,26,1,2026-01-30,Low
+U001449,2025-11-06,2,regular,web,paid_social,83,2,2026-01-30,Medium
+U001450,2025-05-30,3,regular,mobile,referral,241,7,2026-01-30,Very High
+U001451,2025-07-17,2,value,web,paid_social,196,6,2026-01-30,Very High
+U001452,2025-05-15,2,value,web,paid_social,253,8,2026-01-30,Very High
+U001453,2025-05-17,2,value,mobile,search,257,8,2026-01-30,Very High
+U001454,2025-07-05,3,regular,mobile,search,204,6,2026-01-30,Very High
+U001455,2025-09-25,2,value,web,paid_social,124,4,2026-01-30,High
+U001456,2025-05-21,2,value,web,search,240,8,2026-01-30,Very High
+U001457,2026-01-07,3,value,web,search,21,1,2026-01-30,Low
+U001458,2025-08-27,1,premium,web,organic,120,3,2026-01-30,High
+U001459,2025-07-10,1,value,web,organic,201,6,2026-01-30,Very High
+U001460,2025-09-11,2,value,mobile,search,137,4,2026-01-30,High
+U001461,2025-11-19,3,regular,web,organic,67,2,2026-01-30,Medium
+U001462,2025-07-22,1,value,mobile,search,187,6,2026-01-30,Very High
+U001463,2025-05-16,1,premium,web,organic,252,8,2026-01-30,Very High
+U001464,2025-05-17,1,premium,web,search,257,8,2026-01-30,Very High
+U001465,2025-12-04,3,regular,web,paid_social,30,1,2026-01-30,Medium
+U001466,2025-06-02,1,regular,web,search,236,7,2026-01-30,Very High
+U001467,2025-10-11,2,value,web,paid_social,90,3,2026-01-30,High
+U001468,2025-08-09,3,value,mobile,organic,150,5,2026-01-30,High
+U001469,2025-11-16,1,value,mobile,organic,74,2,2026-01-30,Medium
+U001470,2025-05-20,2,value,web,paid_social,249,8,2026-01-30,Very High
+U001471,2025-12-16,2,value,web,referral,43,1,2026-01-30,Medium
+U001472,2025-10-27,3,regular,mobile,paid_social,88,2,2026-01-30,High
+U001473,2025-08-25,2,value,web,paid_social,150,5,2026-01-30,High
+U001474,2025-06-25,2,value,web,paid_social,213,6,2026-01-30,Very High
+U001475,2026-01-05,1,regular,mobile,paid_social,24,1,2026-01-30,Low
+U001476,2025-07-19,2,regular,web,paid_social,194,6,2026-01-30,Very High
+U001477,2025-09-05,3,value,web,paid_social,145,4,2026-01-30,High
+U001478,2025-08-11,1,value,web,organic,167,5,2026-01-30,High
+U001479,2025-07-01,2,value,mobile,organic,209,6,2026-01-30,Very High
+U001480,2025-08-17,3,value,web,search,60,2,2026-01-30,High
+U001481,2025-06-12,1,regular,mobile,search,227,7,2026-01-30,Very High
+U001482,2025-05-05,2,premium,web,paid_social,267,8,2026-01-30,Very High
+U001483,2025-07-16,2,regular,web,organic,194,6,2026-01-30,Very High
+U001484,2025-06-02,2,regular,web,organic,242,7,2026-01-30,Very High
+U001485,2025-08-17,2,regular,mobile,referral,160,5,2026-01-30,High
+U001486,2025-12-07,2,regular,web,organic,30,1,2026-01-30,Medium
+U001487,2025-06-14,1,value,mobile,referral,150,5,2026-01-30,Very High
+U001488,2025-05-05,2,value,web,organic,265,8,2026-01-30,Very High
+U001489,2025-06-01,2,regular,web,search,30,1,2026-01-30,Very High
+U001490,2025-09-09,2,regular,web,search,120,4,2026-01-30,High
+U001491,2025-07-12,1,value,web,organic,180,6,2026-01-30,Very High
+U001492,2025-09-04,3,value,web,organic,143,4,2026-01-30,High
+U001493,2025-05-12,1,value,mobile,organic,150,5,2026-01-30,Very High
+U001494,2025-07-27,3,value,mobile,organic,180,5,2026-01-30,Very High
+U001495,2025-08-15,2,regular,mobile,organic,163,5,2026-01-30,High
+U001496,2025-08-21,3,regular,mobile,referral,158,5,2026-01-30,High
+U001497,2025-09-20,1,regular,web,organic,127,4,2026-01-30,High
+U001498,2025-11-16,1,value,mobile,search,74,2,2026-01-30,Medium
+U001499,2025-08-30,2,value,web,organic,150,5,2026-01-30,High
+U001500,2025-12-02,1,regular,mobile,email,59,1,2026-01-30,Medium
+U001501,2025-09-14,1,regular,mobile,referral,132,4,2026-01-30,High
+U001502,2025-07-09,2,value,web,email,203,6,2026-01-30,Very High
+U001503,2025-07-01,3,value,mobile,email,211,6,2026-01-30,Very High
+U001504,2025-07-24,1,regular,mobile,organic,188,6,2026-01-30,Very High
+U001505,2025-10-01,3,regular,web,paid_social,30,1,2026-01-30,High
+U001506,2025-07-04,3,premium,mobile,organic,209,6,2026-01-30,Very High
+U001507,2025-12-20,3,regular,web,referral,36,1,2026-01-30,Medium
+U001508,2025-09-02,2,regular,web,search,147,4,2026-01-30,High
+U001509,2025-12-07,2,regular,web,search,51,1,2026-01-30,Medium
+U001510,2025-10-23,2,value,mobile,email,60,2,2026-01-30,High
+U001511,2025-07-27,2,regular,web,referral,184,6,2026-01-30,Very High
+U001512,2025-07-01,3,regular,mobile,email,211,6,2026-01-30,Very High
+U001513,2025-11-07,1,value,web,organic,77,2,2026-01-30,Medium
+U001514,2025-07-27,2,premium,web,organic,184,5,2026-01-30,Very High
+U001515,2025-07-05,1,value,mobile,organic,202,6,2026-01-30,Very High
+U001516,2025-12-24,3,value,web,search,34,1,2026-01-30,Medium
+U001517,2025-09-03,2,value,mobile,search,149,4,2026-01-30,High
+U001518,2025-05-17,2,premium,web,organic,253,8,2026-01-30,Very High
+U001519,2025-09-06,3,premium,mobile,referral,142,4,2026-01-30,High
+U001520,2025-08-28,3,regular,mobile,organic,150,5,2026-01-30,High
+U001521,2025-12-07,1,premium,web,paid_social,53,1,2026-01-29,Medium
+U001522,2025-10-30,3,premium,web,referral,60,2,2026-01-30,High
+U001523,2025-06-22,3,regular,web,paid_social,90,3,2026-01-30,Very High
+U001524,2025-06-11,1,premium,mobile,search,229,7,2026-01-30,Very High
+U001525,2025-10-03,3,regular,mobile,organic,117,3,2026-01-30,High
+U001526,2025-05-16,2,regular,web,organic,255,8,2026-01-30,Very High
+U001527,2025-07-24,2,regular,web,paid_social,120,4,2026-01-30,Very High
+U001528,2025-06-08,2,regular,mobile,search,150,5,2026-01-30,Very High
+U001529,2025-05-10,2,value,web,organic,264,8,2026-01-30,Very High
+U001530,2025-12-21,1,regular,mobile,email,33,1,2026-01-30,Medium
+U001531,2025-05-27,1,premium,mobile,paid_social,120,4,2026-01-30,Very High
+U001532,2025-05-07,1,value,web,referral,90,3,2026-01-30,Very High
+U001533,2025-12-25,2,premium,web,search,31,1,2026-01-30,Medium
+U001534,2025-06-21,2,value,web,email,221,7,2026-01-30,Very High
+U001535,2025-11-25,1,value,web,organic,64,2,2026-01-30,Medium
+U001536,2025-05-12,2,value,mobile,organic,256,8,2026-01-30,Very High
+U001537,2025-06-12,2,regular,mobile,referral,232,7,2026-01-30,Very High
+U001538,2025-06-01,2,regular,mobile,referral,241,8,2026-01-29,Very High
+U001539,2025-10-29,3,value,web,search,92,3,2026-01-30,High
+U001540,2025-10-07,2,regular,web,organic,115,3,2026-01-30,High
+U001541,2025-09-01,3,value,mobile,organic,149,4,2026-01-30,High
+U001542,2025-07-04,1,regular,web,paid_social,209,6,2026-01-30,Very High
+U001543,2025-05-27,2,premium,web,referral,243,7,2026-01-30,Very High
+U001544,2025-09-24,3,regular,web,search,123,4,2026-01-30,High
+U001545,2025-07-01,3,regular,mobile,organic,212,6,2026-01-30,Very High
+U001546,2025-09-30,2,regular,mobile,paid_social,122,3,2026-01-30,High
+U001547,2025-10-24,2,premium,web,paid_social,96,3,2026-01-29,High
+U001548,2025-12-04,2,value,mobile,search,53,1,2026-01-30,Medium
+U001549,2025-09-05,2,value,web,paid_social,140,4,2026-01-30,High
+U001550,2025-05-06,3,value,web,email,267,8,2026-01-30,Very High
+U001551,2025-07-14,3,regular,web,organic,150,5,2026-01-30,Very High
+U001552,2025-12-05,2,regular,mobile,search,30,1,2026-01-30,Medium
+U001553,2025-09-15,1,regular,web,paid_social,131,4,2026-01-30,High
+U001554,2025-10-07,2,value,web,search,60,2,2026-01-30,High
+U001555,2025-08-27,1,value,web,referral,153,4,2026-01-30,High
+U001556,2025-06-14,1,regular,mobile,paid_social,226,7,2026-01-30,Very High
+U001557,2025-12-16,2,premium,mobile,search,40,1,2026-01-30,Medium
+U001558,2025-11-15,2,value,web,organic,70,2,2026-01-30,Medium
+U001559,2026-01-09,1,value,mobile,paid_social,20,1,2026-01-30,Low
+U001560,2025-12-05,1,value,web,organic,54,1,2026-01-30,Medium
+U001561,2025-07-17,1,regular,web,organic,193,6,2026-01-30,Very High
+U001562,2025-07-07,3,value,mobile,search,90,3,2026-01-30,Very High
+U001563,2025-07-06,2,value,mobile,search,205,6,2026-01-30,Very High
+U001564,2025-12-21,1,regular,web,email,35,1,2026-01-30,Medium
+U001565,2025-09-21,1,value,mobile,paid_social,131,4,2026-01-30,High
+U001566,2025-08-27,2,regular,web,referral,151,4,2026-01-30,High
+U001567,2026-01-03,2,value,mobile,search,24,1,2026-01-30,Low
+U001568,2025-10-03,2,premium,mobile,search,30,1,2026-01-30,High
+U001569,2025-12-19,2,regular,mobile,email,41,1,2026-01-30,Medium
+U001570,2026-01-07,3,value,web,search,18,1,2026-01-30,Low
+U001571,2025-05-24,2,value,mobile,referral,249,8,2026-01-30,Very High
+U001572,2025-08-03,2,regular,mobile,search,30,1,2026-01-30,Very High
+U001573,2025-11-05,1,premium,web,organic,81,2,2026-01-30,Medium
+U001574,2025-11-25,3,value,web,paid_social,59,1,2026-01-30,Medium
+U001575,2025-06-11,3,value,mobile,organic,232,7,2026-01-30,Very High
+U001576,2025-07-23,2,value,web,organic,191,6,2026-01-30,Very High
+U001577,2025-09-19,2,regular,mobile,organic,126,4,2026-01-30,High
+U001578,2025-11-21,1,premium,web,organic,67,2,2026-01-30,Medium
+U001579,2025-06-02,3,regular,mobile,search,240,8,2026-01-30,Very High
+U001580,2025-10-02,2,value,web,referral,30,1,2026-01-30,High
+U001581,2025-07-18,1,regular,mobile,search,190,6,2026-01-30,Very High
+U001582,2025-06-28,2,regular,mobile,referral,180,6,2026-01-30,Very High
+U001583,2025-09-11,2,value,web,search,139,4,2026-01-30,High
+U001584,2025-08-16,3,value,mobile,organic,167,5,2026-01-30,High
+U001585,2025-10-11,2,value,mobile,organic,104,3,2026-01-30,High
+U001586,2025-07-23,2,regular,web,email,189,6,2026-01-30,Very High
+U001587,2025-11-27,2,regular,web,paid_social,30,1,2026-01-30,Medium
+U001588,2025-05-24,2,regular,mobile,email,245,7,2026-01-30,Very High
+U001589,2025-12-07,2,regular,mobile,organic,48,1,2026-01-30,Medium
+U001590,2025-05-12,1,value,web,paid_social,260,8,2026-01-30,Very High
+U001591,2025-11-05,3,value,mobile,paid_social,83,2,2026-01-30,Medium
+U001592,2025-07-30,2,value,web,email,179,5,2026-01-30,Very High
+U001593,2025-08-09,2,premium,web,organic,174,5,2026-01-30,High
+U001594,2025-05-09,1,regular,mobile,email,259,8,2026-01-30,Very High
+U001595,2025-10-28,1,value,web,search,89,2,2026-01-30,High
+U001596,2025-06-15,2,value,web,referral,227,7,2026-01-30,Very High
+U001597,2025-10-17,1,regular,web,search,99,3,2026-01-30,High
+U001598,2025-11-03,1,regular,web,search,60,2,2026-01-30,Medium
+U001599,2025-12-03,3,regular,web,search,30,1,2026-01-30,Medium
+U001600,2025-10-29,2,value,mobile,referral,89,2,2026-01-30,High
+U001601,2025-07-19,2,premium,web,organic,189,6,2026-01-30,Very High
+U001602,2025-11-06,2,regular,mobile,search,84,2,2026-01-30,Medium
+U001603,2025-11-28,3,regular,mobile,search,62,2,2026-01-30,Medium
+U001604,2025-07-23,2,regular,web,paid_social,189,6,2026-01-30,Very High
+U001605,2025-06-05,3,premium,web,search,234,7,2026-01-30,Very High
+U001606,2025-12-14,3,premium,mobile,paid_social,40,1,2026-01-30,Medium
+U001607,2025-06-11,2,regular,web,search,230,7,2026-01-30,Very High
+U001608,2025-10-01,2,regular,web,paid_social,116,3,2026-01-30,High
+U001609,2025-07-03,2,value,mobile,paid_social,206,6,2026-01-30,Very High
+U001610,2025-06-05,2,regular,mobile,paid_social,235,7,2026-01-30,Very High
+U001611,2025-11-15,2,regular,mobile,referral,75,2,2026-01-30,Medium
+U001612,2025-06-10,2,value,web,search,180,6,2026-01-30,Very High
+U001613,2025-10-20,2,value,web,organic,101,3,2026-01-30,High
+U001614,2025-10-25,1,premium,web,paid_social,92,2,2026-01-30,High
+U001615,2025-05-20,2,premium,mobile,organic,250,8,2026-01-30,Very High
+U001616,2025-06-17,1,premium,web,organic,227,7,2026-01-30,Very High
+U001617,2025-11-20,2,regular,web,referral,69,2,2026-01-30,Medium
+U001618,2025-09-09,2,regular,web,search,30,1,2026-01-30,High
+U001619,2025-06-04,3,regular,mobile,search,210,7,2026-01-30,Very High
+U001620,2026-01-08,1,value,mobile,email,15,1,2026-01-30,Low
+U001621,2025-07-10,2,value,web,organic,200,6,2026-01-30,Very High
+U001622,2025-05-06,2,premium,web,organic,266,8,2026-01-29,Very High
+U001623,2025-12-22,1,value,web,organic,39,1,2026-01-30,Medium
+U001624,2025-05-09,1,regular,web,organic,60,2,2026-01-30,Very High
+U001625,2025-09-20,1,regular,web,paid_social,127,4,2026-01-30,High
+U001626,2026-01-09,1,regular,web,paid_social,14,1,2026-01-30,Low
+U001627,2025-09-27,2,value,mobile,search,119,3,2026-01-30,High
+U001628,2025-09-28,2,regular,mobile,organic,124,4,2026-01-30,High
+U001629,2025-08-10,2,value,mobile,search,120,4,2026-01-30,High
+U001630,2025-06-05,1,regular,mobile,organic,238,7,2026-01-30,Very High
+U001631,2025-09-25,1,value,web,paid_social,90,2,2026-01-30,High
+U001632,2025-12-16,1,regular,web,paid_social,41,1,2026-01-30,Medium
+U001633,2025-05-27,2,regular,web,organic,242,6,2026-01-30,Very High
+U001634,2025-12-11,2,value,mobile,referral,30,1,2026-01-30,Medium
+U001635,2025-08-17,2,value,web,paid_social,159,5,2026-01-30,High
+U001636,2025-09-16,1,regular,web,organic,132,4,2026-01-30,High
+U001637,2025-06-15,1,value,web,paid_social,60,2,2026-01-30,Very High
+U001638,2025-10-08,3,value,web,paid_social,60,2,2026-01-30,High
+U001639,2025-06-19,1,regular,mobile,organic,221,7,2026-01-30,Very High
+U001640,2025-07-12,1,premium,mobile,organic,199,6,2026-01-30,Very High
+U001641,2025-11-02,1,regular,web,paid_social,60,2,2026-01-30,Medium
+U001642,2025-05-17,3,regular,mobile,email,120,4,2026-01-30,Very High
+U001643,2025-08-25,2,premium,web,search,154,5,2026-01-30,High
+U001644,2025-10-01,2,regular,web,search,60,2,2026-01-30,High
+U001645,2025-06-07,3,regular,web,paid_social,230,7,2026-01-30,Very High
+U001646,2025-07-17,1,regular,mobile,search,192,6,2026-01-30,Very High
+U001647,2025-07-30,3,value,mobile,organic,180,6,2026-01-30,Very High
+U001648,2025-10-18,1,value,web,search,90,3,2026-01-30,High
+U001649,2026-01-05,2,regular,mobile,email,20,1,2026-01-30,Low
+U001650,2025-11-30,2,value,web,referral,30,1,2026-01-30,Medium
+U001651,2025-06-21,2,regular,web,email,216,7,2026-01-30,Very High
+U001652,2025-05-09,3,value,mobile,organic,150,5,2026-01-30,Very High
+U001653,2025-05-18,1,regular,mobile,search,255,8,2026-01-30,Very High
+U001654,2025-10-01,3,value,mobile,paid_social,117,3,2026-01-30,High
+U001655,2025-06-13,2,regular,mobile,organic,226,7,2026-01-30,Very High
+U001656,2025-07-02,2,regular,web,organic,120,4,2026-01-30,Very High
+U001657,2025-12-03,3,value,mobile,referral,30,1,2026-01-30,Medium
+U001658,2025-12-10,1,value,mobile,paid_social,50,1,2026-01-30,Medium
+U001659,2025-12-01,3,value,web,paid_social,56,1,2026-01-30,Medium
+U001660,2025-07-07,2,regular,web,organic,202,6,2026-01-30,Very High
+U001661,2025-10-07,2,value,mobile,search,114,3,2026-01-30,High
+U001662,2025-10-05,1,regular,web,organic,111,3,2026-01-30,High
+U001663,2025-06-20,2,value,web,organic,220,7,2026-01-30,Very High
+U001664,2025-09-20,2,value,mobile,search,131,4,2026-01-30,High
+U001665,2025-09-13,2,regular,mobile,organic,135,4,2026-01-30,High
+U001666,2025-08-12,1,regular,mobile,email,168,5,2026-01-30,High
+U001667,2025-11-09,1,value,mobile,search,81,2,2026-01-30,Medium
+U001668,2025-10-22,3,premium,web,organic,100,3,2026-01-30,High
+U001669,2025-09-15,1,value,mobile,organic,30,1,2026-01-30,High
+U001670,2025-11-03,2,value,web,paid_social,84,2,2026-01-30,Medium
+U001671,2025-11-12,3,regular,mobile,organic,72,2,2026-01-30,Medium
+U001672,2025-09-24,1,regular,web,organic,30,1,2026-01-30,High
+U001673,2025-07-11,1,regular,mobile,search,201,6,2026-01-30,Very High
+U001674,2025-11-11,2,value,mobile,organic,60,2,2026-01-30,Medium
+U001675,2025-11-01,1,premium,mobile,paid_social,83,2,2026-01-30,High
+U001676,2026-01-06,2,regular,web,search,21,1,2026-01-30,Low
+U001677,2025-06-11,2,premium,web,organic,228,7,2026-01-30,Very High
+U001678,2025-08-18,2,regular,web,referral,165,5,2026-01-30,High
+U001679,2025-12-22,2,premium,web,search,30,1,2026-01-30,Medium
+U001680,2025-09-11,2,regular,mobile,paid_social,60,2,2026-01-30,High
+U001681,2025-12-27,2,value,web,organic,27,1,2026-01-30,Medium
+U001682,2025-05-08,1,regular,mobile,paid_social,262,8,2026-01-30,Very High
+U001683,2025-05-13,2,regular,web,organic,90,3,2026-01-30,Very High
+U001684,2025-11-20,3,regular,web,search,66,2,2026-01-30,Medium
+U001685,2025-08-02,2,regular,mobile,organic,179,5,2026-01-30,Very High
+U001686,2025-09-12,2,value,web,email,120,4,2026-01-30,High
+U001687,2025-08-20,2,regular,web,organic,162,5,2026-01-30,High
+U001688,2025-08-15,1,value,web,email,163,5,2026-01-30,High
+U001689,2025-12-26,1,premium,web,email,28,1,2026-01-30,Medium
+U001690,2025-05-28,1,value,mobile,search,246,8,2026-01-30,Very High
+U001691,2025-11-14,3,value,web,organic,70,2,2026-01-30,Medium
+U001692,2025-12-14,1,regular,web,search,44,1,2026-01-30,Medium
+U001693,2025-10-17,3,regular,mobile,email,105,3,2026-01-30,High
+U001694,2025-08-12,1,regular,web,paid_social,171,5,2026-01-30,High
+U001695,2025-06-14,2,premium,mobile,search,228,7,2026-01-30,Very High
+U001696,2025-10-23,2,value,,organic,98,3,2026-01-30,High
+U001697,2025-08-30,2,regular,mobile,referral,152,4,2026-01-30,High
+U001698,2025-06-11,3,value,web,organic,30,1,2026-01-30,Very High
+U001699,2025-08-03,3,regular,web,organic,173,5,2026-01-30,High
+U001700,2026-01-01,3,regular,mobile,organic,23,1,2026-01-30,Low
+U001701,2025-07-10,1,value,mobile,search,60,2,2026-01-30,Very High
+U001702,2025-06-18,3,regular,mobile,referral,226,7,2026-01-30,Very High
+U001703,2025-10-23,1,regular,mobile,referral,99,3,2026-01-30,High
+U001704,2025-06-24,3,value,web,organic,216,7,2026-01-30,Very High
+U001705,2025-12-21,2,premium,mobile,search,33,1,2026-01-30,Medium
+U001706,2025-12-06,2,regular,mobile,referral,55,1,2026-01-30,Medium
+U001707,2026-01-06,1,value,web,search,17,1,2026-01-30,Low
+U001708,2025-12-20,1,regular,web,organic,39,1,2026-01-30,Medium
+U001709,2025-07-05,1,value,web,search,90,3,2026-01-30,Very High
+U001710,2025-06-27,3,value,mobile,paid_social,213,6,2026-01-30,Very High
+U001711,2025-07-30,3,regular,web,email,184,6,2026-01-30,Very High
+U001712,2025-08-30,3,value,web,paid_social,150,4,2026-01-30,High
+U001713,2025-12-11,1,value,mobile,organic,48,1,2026-01-30,Medium
+U001714,2025-11-05,2,regular,mobile,paid_social,60,2,2026-01-30,Medium
+U001715,2025-10-13,2,value,web,organic,109,3,2026-01-30,High
+U001716,2025-12-11,2,regular,mobile,referral,30,1,2026-01-30,Medium
+U001717,2025-10-14,2,regular,web,search,108,3,2026-01-30,High
+U001718,2025-08-08,2,value,mobile,organic,174,5,2026-01-30,High
+U001719,2025-08-16,2,regular,web,search,167,5,2026-01-30,High
+U001720,2025-09-11,1,value,web,organic,30,1,2026-01-30,High
+U001721,2025-05-27,2,regular,mobile,organic,242,7,2026-01-30,Very High
+U001722,2025-11-07,2,value,web,search,60,2,2026-01-30,Medium
+U001723,2025-10-15,1,premium,web,paid_social,107,3,2026-01-30,High
+U001724,2025-11-04,3,value,web,referral,85,2,2026-01-30,Medium
+U001725,2025-09-16,2,regular,mobile,search,135,4,2026-01-30,High
+U001726,2025-11-17,3,value,mobile,organic,73,2,2026-01-30,Medium
+U001727,2025-12-29,2,value,mobile,search,27,1,2026-01-30,Medium
+U001728,2025-09-25,2,regular,mobile,search,122,3,2026-01-30,High
+U001729,2025-08-24,2,regular,mobile,organic,156,5,2026-01-30,High
+U001730,2025-05-31,3,premium,web,referral,237,7,2026-01-30,Very High
+U001731,2025-11-16,2,value,web,email,30,1,2026-01-30,Medium
+U001732,2025-12-17,2,value,mobile,organic,43,1,2026-01-30,Medium
+U001733,2025-10-27,1,value,mobile,referral,92,3,2026-01-30,High
+U001734,2025-12-08,2,value,mobile,paid_social,47,1,2026-01-30,Medium
+U001735,2025-12-07,1,premium,mobile,organic,52,1,2026-01-30,Medium
+U001736,2025-11-21,1,premium,web,paid_social,63,2,2026-01-30,Medium
+U001737,2025-09-08,1,premium,mobile,organic,143,4,2026-01-30,High
+U001738,2025-05-30,2,value,mobile,organic,244,7,2026-01-30,Very High
+U001739,2025-05-05,1,regular,mobile,email,30,1,2026-01-30,Very High
+U001740,2025-06-25,2,regular,mobile,paid_social,210,6,2026-01-30,Very High
+U001741,2025-08-21,3,value,mobile,organic,161,5,2026-01-30,High
+U001742,2025-11-07,3,regular,mobile,search,78,2,2026-01-30,Medium
+U001743,2025-08-27,2,value,web,email,150,4,2026-01-30,High
+U001744,2025-05-10,2,value,mobile,search,263,8,2026-01-30,Very High
+U001745,2025-06-26,2,premium,web,email,213,6,2026-01-30,Very High
+U001746,2026-01-05,2,value,web,referral,23,1,2026-01-30,Low
+U001747,2026-01-07,2,premium,web,search,22,1,2026-01-30,Low
+U001748,2025-08-07,1,value,web,paid_social,169,5,2026-01-30,High
+U001749,2025-11-23,3,value,web,paid_social,60,2,2026-01-30,Medium
+U001750,2025-11-01,1,value,mobile,paid_social,60,2,2026-01-30,Medium
+U001751,2025-12-24,3,value,mobile,search,35,1,2026-01-30,Medium
+U001752,2025-12-13,2,regular,mobile,organic,44,1,2026-01-30,Medium
+U001753,2025-10-09,1,value,web,organic,107,3,2026-01-30,High
+U001754,2025-08-12,2,regular,web,paid_social,60,2,2026-01-30,High
+U001755,2025-10-09,1,premium,mobile,paid_social,111,3,2026-01-30,High
+U001756,2025-07-24,3,value,mobile,paid_social,180,6,2026-01-30,Very High
+U001757,2025-07-31,2,value,web,paid_social,178,5,2026-01-30,Very High
+U001758,2025-10-04,1,regular,mobile,organic,112,3,2026-01-30,High
+U001759,2025-09-25,1,regular,mobile,organic,126,4,2026-01-30,High
+U001760,2025-09-27,3,regular,mobile,referral,118,3,2026-01-30,High
+U001761,2025-08-09,2,value,mobile,search,172,5,2026-01-30,High
+U001762,2025-08-15,3,regular,mobile,referral,167,5,2026-01-30,High
+U001763,2025-05-07,3,regular,mobile,organic,264,8,2026-01-30,Very High
+U001764,2025-10-03,2,value,web,search,90,3,2026-01-30,High
+U001765,2025-09-26,2,value,web,email,90,2,2026-01-30,High
+U001766,2025-12-25,2,premium,web,organic,31,1,2026-01-30,Medium
+U001767,2025-09-08,3,value,mobile,organic,30,1,2026-01-30,High
+U001768,2025-08-30,1,value,mobile,paid_social,60,2,2026-01-30,High
+U001769,2025-05-21,2,value,web,paid_social,248,8,2026-01-30,Very High
+U001770,2025-06-23,1,regular,mobile,email,219,7,2026-01-29,Very High
+U001771,2025-07-28,2,regular,,email,90,3,2026-01-30,Very High
+U001772,2025-08-07,2,value,web,paid_social,175,5,2026-01-30,High
+U001773,2025-08-04,2,regular,mobile,organic,150,5,2026-01-30,High
+U001774,2025-08-11,2,regular,web,search,30,1,2026-01-30,High
+U001775,2025-11-13,2,value,web,referral,71,2,2026-01-30,Medium
+U001776,2025-06-06,1,premium,web,search,234,7,2026-01-30,Very High
+U001777,2025-07-27,2,value,web,email,180,5,2026-01-30,Very High
+U001778,2025-06-14,3,value,mobile,paid_social,30,1,2026-01-30,Very High
+U001779,2025-07-21,2,premium,mobile,organic,186,6,2026-01-30,Very High
+U001780,2025-10-23,2,regular,mobile,search,99,3,2026-01-30,High
+U001781,2025-05-16,3,value,mobile,paid_social,257,8,2026-01-30,Very High
+U001782,2025-07-29,1,regular,web,organic,60,2,2026-01-30,Very High
+U001783,2025-05-10,2,regular,mobile,search,260,8,2026-01-30,Very High
+U001784,2025-12-30,1,value,web,paid_social,26,1,2026-01-30,Medium
+U001785,2025-11-03,3,regular,web,organic,85,2,2026-01-30,Medium
+U001786,2025-07-05,2,regular,mobile,search,207,6,2026-01-30,Very High
+U001787,2025-06-23,2,value,web,paid_social,90,3,2026-01-30,Very High
+U001788,2025-05-29,1,regular,web,paid_social,60,2,2026-01-30,Very High
+U001789,2025-08-31,1,value,,search,151,4,2026-01-30,High
+U001790,2025-11-10,2,value,mobile,email,60,2,2026-01-30,Medium
+U001791,2025-09-28,2,premium,web,email,122,3,2026-01-30,High
+U001792,2025-12-12,3,regular,web,search,44,1,2026-01-30,Medium
+U001793,2025-07-30,3,regular,mobile,organic,183,5,2026-01-30,High
+U001794,2025-07-13,2,regular,web,paid_social,120,4,2026-01-30,Very High
+U001795,2025-09-01,2,regular,mobile,organic,30,1,2026-01-30,High
+U001796,2025-06-24,3,value,web,referral,180,6,2026-01-30,Very High
+U001797,2026-01-04,2,premium,mobile,paid_social,22,1,2026-01-30,Low
+U001798,2025-06-20,2,regular,mobile,search,217,7,2026-01-30,Very High
+U001799,2025-09-02,3,regular,web,search,148,4,2026-01-30,High
+U001800,2025-09-13,1,regular,mobile,search,135,4,2026-01-30,High
+U001801,2025-05-19,3,value,web,email,251,8,2026-01-30,Very High
+U001802,2025-08-30,1,value,mobile,organic,148,4,2026-01-30,High
+U001803,2025-08-27,2,value,mobile,email,120,4,2026-01-30,High
+U001804,2025-07-09,3,value,mobile,organic,198,6,2026-01-30,Very High
+U001805,2025-06-06,2,regular,mobile,paid_social,233,7,2026-01-30,Very High
+U001806,2025-05-16,2,premium,mobile,email,254,8,2026-01-30,Very High
+U001807,2025-05-07,2,value,mobile,search,264,8,2026-01-30,Very High
+U001808,2025-09-02,1,value,web,organic,149,4,2026-01-30,High
+U001809,2025-05-27,1,regular,mobile,referral,245,7,2026-01-30,Very High
+U001810,2025-12-31,2,value,mobile,referral,28,1,2026-01-30,Medium
+U001811,2025-07-05,2,premium,mobile,organic,207,6,2026-01-30,Very High
+U001812,2025-10-15,2,value,web,search,107,3,2026-01-30,High
+U001813,2025-10-21,1,value,web,referral,94,3,2026-01-30,High
+U001814,2025-09-06,3,value,mobile,organic,141,4,2026-01-30,High
+U001815,2025-12-12,2,premium,mobile,paid_social,45,1,2026-01-30,Medium
+U001816,2025-06-01,2,value,web,search,240,8,2026-01-30,Very High
+U001817,2025-07-02,2,regular,web,organic,208,6,2026-01-30,Very High
+U001818,2025-07-07,1,value,web,referral,207,6,2026-01-30,Very High
+U001819,2025-06-07,2,value,web,organic,150,5,2026-01-30,Very High
+U001820,2025-07-17,2,premium,mobile,email,196,6,2026-01-30,Very High
+U001821,2025-07-22,1,value,web,search,185,6,2026-01-30,Very High
+U001822,2025-11-12,3,value,web,search,79,2,2026-01-30,Medium
+U001823,2025-07-19,3,regular,web,search,188,6,2026-01-30,Very High
+U001824,2025-12-11,2,premium,web,search,47,1,2026-01-30,Medium
+U001825,2025-11-14,3,value,mobile,referral,70,2,2026-01-30,Medium
+U001826,2025-12-17,3,value,web,paid_social,30,1,2026-01-30,Medium
+U001827,2025-05-31,2,premium,web,paid_social,242,6,2026-01-30,Very High
+U001828,2026-01-07,2,regular,web,search,22,1,2026-01-30,Low
+U001829,2025-10-06,2,premium,mobile,organic,111,3,2026-01-30,High
+U001830,2026-01-06,2,regular,mobile,organic,19,1,2026-01-30,Low
+U001831,2025-08-02,1,regular,web,paid_social,120,4,2026-01-30,Very High
+U001832,2025-12-30,1,regular,mobile,search,28,1,2026-01-30,Medium
+U001833,2025-09-29,2,value,web,search,120,3,2026-01-30,High
+U001834,2025-05-23,3,regular,mobile,search,246,8,2026-01-30,Very High
+U001835,2025-08-15,3,regular,web,search,162,5,2026-01-30,High
+U001836,2025-06-08,2,premium,mobile,paid_social,231,7,2026-01-30,Very High
+U001837,2025-12-27,1,regular,mobile,paid_social,34,1,2026-01-29,Medium
+U001838,2025-07-20,2,value,web,email,120,4,2026-01-30,Very High
+U001839,2025-06-29,2,regular,web,organic,213,5,2026-01-30,Very High
+U001840,2025-09-20,3,regular,web,search,128,4,2026-01-30,High
+U001841,2025-08-19,3,regular,web,organic,162,5,2026-01-30,High
+U001842,2025-05-29,3,regular,web,referral,243,7,2026-01-30,Very High
+U001843,2025-11-25,3,regular,web,paid_social,60,1,2026-01-30,Medium
+U001844,2025-12-03,3,value,mobile,search,58,1,2026-01-30,Medium
+U001845,2025-11-07,2,regular,web,referral,60,2,2026-01-30,Medium
+U001846,2025-10-06,1,regular,mobile,search,60,2,2026-01-30,High
+U001847,2025-08-14,1,premium,web,organic,166,5,2026-01-30,High
+U001848,2025-09-18,2,regular,web,search,128,4,2026-01-30,High
+U001849,2025-09-12,2,regular,web,organic,30,1,2026-01-30,High
+U001850,2025-06-15,1,regular,mobile,referral,90,3,2026-01-30,Very High
+U001851,2025-05-25,3,regular,web,paid_social,247,8,2026-01-30,Very High
+U001852,2025-07-07,1,value,web,paid_social,202,6,2026-01-30,Very High
+U001853,2025-08-27,3,premium,mobile,referral,149,4,2026-01-30,High
+U001854,2025-06-14,3,premium,mobile,referral,226,7,2026-01-30,Very High
+U001855,2025-05-31,2,regular,mobile,search,237,7,2026-01-30,Very High
+U001856,2025-12-04,2,regular,web,organic,54,1,2026-01-30,Medium
+U001857,2025-08-07,2,value,web,search,169,5,2026-01-30,High
+U001858,2025-09-28,2,regular,mobile,email,117,3,2026-01-30,High
+U001859,2025-09-13,1,regular,mobile,email,135,4,2026-01-30,High
+U001860,2025-11-05,3,regular,mobile,paid_social,79,2,2026-01-30,Medium
+U001861,2025-11-06,2,value,web,organic,80,2,2026-01-30,Medium
+U001862,2025-07-18,2,regular,web,organic,191,6,2026-01-30,Very High
+U001863,2025-12-03,2,value,mobile,referral,54,1,2026-01-30,Medium
+U001864,2025-08-06,2,regular,mobile,organic,175,5,2026-01-30,High
+U001865,2025-11-30,2,regular,web,paid_social,59,1,2026-01-30,Medium
+U001866,2025-08-14,2,value,mobile,search,165,5,2026-01-30,High
+U001867,2025-06-01,1,regular,mobile,organic,240,8,2026-01-30,Very High
+U001868,2025-11-11,2,regular,web,paid_social,78,2,2026-01-30,Medium
+U001869,2025-05-12,2,regular,web,email,259,8,2026-01-30,Very High
+U001870,2025-11-14,2,value,mobile,paid_social,74,2,2026-01-30,Medium
+U001871,2025-05-15,1,regular,web,search,257,8,2026-01-30,Very High
+U001872,2025-06-25,2,value,mobile,search,217,7,2026-01-30,Very High
+U001873,2025-10-03,2,regular,mobile,email,117,3,2026-01-30,High
+U001874,2025-12-27,2,regular,web,search,30,1,2026-01-30,Medium
+U001875,2025-08-15,1,value,mobile,search,30,1,2026-01-30,High
+U001876,2025-06-04,1,regular,web,paid_social,235,7,2026-01-30,Very High
+U001877,2025-07-02,2,regular,web,organic,208,6,2026-01-30,Very High
+U001878,2025-12-15,1,regular,mobile,organic,46,1,2026-01-30,Medium
+U001879,2025-11-03,2,value,mobile,referral,83,2,2026-01-30,Medium
+U001880,2025-05-30,3,value,web,paid_social,245,7,2026-01-30,Very High
+U001881,2025-08-09,2,regular,mobile,organic,171,5,2026-01-30,High
+U001882,2025-07-10,3,value,mobile,organic,204,6,2026-01-30,Very High
+U001883,2025-06-18,1,regular,mobile,email,223,7,2026-01-30,Very High
+U001884,2025-12-03,1,value,mobile,paid_social,51,1,2026-01-30,Medium
+U001885,2025-10-07,2,value,web,paid_social,108,3,2026-01-30,High
+U001886,2025-06-19,3,regular,web,organic,180,6,2026-01-30,Very High
+U001887,2025-10-15,3,value,mobile,email,100,3,2026-01-30,High
+U001888,2025-08-16,1,regular,web,referral,60,2,2026-01-30,High
+U001889,2025-05-20,3,value,mobile,search,90,3,2026-01-30,Very High
+U001890,2025-08-25,2,regular,web,organic,152,4,2026-01-30,High
+U001891,2025-06-20,2,regular,web,paid_social,120,4,2026-01-30,Very High
+U001892,2025-07-05,1,regular,web,referral,205,6,2026-01-30,Very High
+U001893,2025-12-11,3,regular,web,referral,49,1,2026-01-30,Medium
+U001894,2025-10-30,1,value,web,email,89,2,2026-01-30,High
+U001895,2025-06-07,3,regular,mobile,paid_social,233,7,2026-01-30,Very High
+U001896,2025-12-04,2,value,mobile,organic,55,1,2026-01-30,Medium
+U001897,2025-09-26,2,regular,web,search,60,2,2026-01-30,High
+U001898,2025-12-10,2,value,web,referral,51,1,2026-01-30,Medium
+U001899,2025-11-08,3,regular,mobile,organic,80,2,2026-01-30,Medium
+U001900,2025-07-29,1,value,web,organic,180,5,2026-01-30,Very High
+U001901,2025-09-16,1,premium,web,paid_social,129,4,2026-01-30,High
+U001902,2025-09-15,2,regular,web,search,60,2,2026-01-30,High
+U001903,2025-11-01,2,regular,mobile,referral,86,2,2026-01-30,High
+U001904,2025-07-06,1,value,mobile,organic,204,6,2026-01-30,Very High
+U001905,2025-07-27,1,value,mobile,organic,184,6,2026-01-30,Very High
+U001906,2025-07-05,2,value,mobile,organic,203,6,2026-01-30,Very High
+U001907,2025-07-18,1,premium,mobile,paid_social,193,6,2026-01-30,Very High
+U001908,2025-06-14,1,regular,web,paid_social,224,7,2026-01-30,Very High
+U001909,2025-05-14,3,value,web,search,259,8,2026-01-30,Very High
+U001910,2025-12-26,2,regular,web,search,29,1,2026-01-30,Medium
+U001911,2025-05-23,3,regular,web,organic,60,2,2026-01-30,Very High
+U001912,2025-12-13,3,value,mobile,paid_social,42,1,2026-01-30,Medium
+U001913,2025-05-05,1,regular,web,email,265,8,2026-01-30,Very High
+U001914,2025-11-16,2,value,web,paid_social,73,2,2026-01-30,Medium
+U001915,2025-07-26,2,value,web,organic,90,3,2026-01-30,Very High
+U001916,2025-09-11,2,regular,mobile,paid_social,135,4,2026-01-30,High
+U001917,2025-07-14,1,value,mobile,organic,180,6,2026-01-30,Very High
+U001918,2025-09-05,1,premium,mobile,organic,142,4,2026-01-30,High
+U001919,2025-08-26,1,regular,web,organic,60,2,2026-01-30,High
+U001920,2025-09-14,2,regular,web,organic,120,4,2026-01-30,High
+U001921,2025-08-11,3,regular,mobile,organic,169,5,2026-01-30,High
+U001922,2025-09-16,2,premium,mobile,referral,133,4,2026-01-30,High
+U001923,2025-11-28,2,value,mobile,organic,56,1,2026-01-30,Medium
+U001924,2025-08-22,3,regular,web,paid_social,90,3,2026-01-30,High
+U001925,2025-08-03,2,regular,web,email,179,5,2026-01-30,Very High
+U001926,2025-06-07,1,premium,mobile,search,236,7,2026-01-30,Very High
+U001927,2025-08-03,3,value,mobile,search,174,5,2026-01-30,Very High
+U001928,2025-06-05,2,regular,,paid_social,210,7,2026-01-30,Very High
+U001929,2025-06-19,1,regular,web,organic,224,7,2026-01-30,Very High
+U001930,2025-12-30,2,value,web,search,25,1,2026-01-30,Medium
+U001931,2025-05-27,3,premium,web,search,242,7,2026-01-30,Very High
+U001932,2025-09-02,2,value,mobile,referral,30,1,2026-01-30,High
+U001933,2025-11-30,2,value,web,referral,56,1,2026-01-30,Medium
+U001934,2025-12-30,1,regular,web,referral,31,1,2026-01-30,Medium
+U001935,2025-06-10,1,regular,,paid_social,180,6,2026-01-30,Very High
+U001936,2025-06-15,1,value,mobile,search,225,7,2026-01-30,Very High
+U001937,2025-08-06,2,value,web,referral,30,1,2026-01-30,High
+U001938,2025-09-21,3,value,web,referral,120,4,2026-01-30,High
+U001939,2025-12-31,1,regular,mobile,search,25,1,2026-01-30,Low
+U001940,2025-06-26,2,premium,mobile,email,211,6,2026-01-30,Very High
+U001941,2025-06-15,1,regular,mobile,referral,229,7,2026-01-30,Very High
+U001942,2025-07-07,1,value,,search,90,3,2026-01-30,Very High
+U001943,2025-12-10,2,regular,web,organic,46,1,2026-01-30,Medium
+U001944,2025-05-12,2,premium,mobile,organic,30,1,2026-01-30,Very High
+U001945,2025-08-08,2,regular,mobile,paid_social,172,5,2026-01-30,High
+U001946,2025-06-03,2,value,web,organic,90,3,2026-01-30,Very High
+U001947,2025-06-13,2,value,mobile,search,90,3,2026-01-30,Very High
+U001948,2025-12-21,1,premium,web,paid_social,33,1,2026-01-30,Medium
+U001949,2025-05-05,1,premium,web,referral,270,9,2026-01-30,Very High
+U001950,2025-07-24,3,value,web,referral,188,6,2026-01-30,Very High
+U001951,2025-12-20,3,regular,web,paid_social,39,1,2026-01-30,Medium
+U001952,2025-10-04,3,value,mobile,search,60,2,2026-01-30,High
+U001953,2025-05-23,3,value,web,organic,247,8,2026-01-30,Very High
+U001954,2025-08-29,2,regular,mobile,paid_social,147,4,2026-01-30,High
+U001955,2026-01-03,3,regular,web,organic,27,1,2026-01-30,Low
+U001956,2025-08-13,2,regular,web,search,166,5,2026-01-30,High
+U001957,2025-09-14,1,premium,web,email,132,4,2026-01-30,High
+U001958,2025-09-15,1,regular,web,search,120,4,2026-01-30,High
+U001959,2025-10-17,1,value,mobile,paid_social,99,3,2026-01-30,High
+U001960,2025-06-20,1,regular,mobile,paid_social,217,7,2026-01-30,Very High
+U001961,2025-12-01,2,regular,web,referral,56,1,2026-01-30,Medium
+U001962,2026-01-08,2,regular,mobile,search,18,1,2026-01-30,Low
+U001963,2025-06-09,3,premium,mobile,search,229,7,2026-01-30,Very High
+U001964,2025-11-26,2,regular,mobile,organic,60,2,2026-01-30,Medium
+U001965,2025-11-26,1,value,web,paid_social,63,2,2026-01-30,Medium
+U001966,2025-11-07,2,value,web,organic,60,2,2026-01-30,Medium
+U001967,2025-08-06,2,regular,mobile,search,173,5,2026-01-30,High
+U001968,2025-08-30,1,premium,mobile,paid_social,153,5,2026-01-30,High
+U001969,2025-12-01,2,value,web,organic,54,1,2026-01-30,Medium
+U001970,2025-06-12,2,value,mobile,search,210,7,2026-01-30,Very High
+U001971,2025-11-29,2,regular,web,organic,55,1,2026-01-30,Medium
+U001972,2025-12-22,3,value,mobile,organic,39,1,2026-01-30,Medium
+U001973,2025-10-23,3,value,web,organic,98,3,2026-01-30,High
+U001974,2025-07-29,2,premium,mobile,organic,150,5,2026-01-30,Very High
+U001975,2025-09-22,1,regular,web,email,128,4,2026-01-30,High
+U001976,2025-05-17,3,premium,web,email,256,8,2026-01-30,Very High
+U001977,2025-12-24,2,regular,mobile,paid_social,34,1,2026-01-30,Medium
+U001978,2025-07-29,1,value,web,paid_social,178,5,2026-01-30,Very High
+U001979,2025-05-19,2,premium,mobile,paid_social,256,8,2026-01-30,Very High
+U001980,2025-11-20,2,value,mobile,referral,60,2,2026-01-30,Medium
+U001981,2025-10-17,2,value,web,search,104,3,2026-01-30,High
+U001982,2025-10-08,1,premium,web,organic,110,3,2026-01-30,High
+U001983,2025-05-18,2,regular,mobile,paid_social,255,8,2026-01-30,Very High
+U001984,2025-11-09,1,premium,mobile,email,79,2,2026-01-30,Medium
+U001985,2025-10-11,1,value,mobile,organic,106,3,2026-01-30,High
+U001986,2025-11-20,1,premium,web,search,60,2,2026-01-30,Medium
+U001987,2025-11-28,3,regular,mobile,search,59,1,2026-01-30,Medium
+U001988,2025-06-27,2,regular,web,search,215,7,2026-01-30,Very High
+U001989,2025-06-26,2,premium,,paid_social,217,7,2026-01-30,Very High
+U001990,2025-12-22,2,regular,web,search,35,1,2026-01-30,Medium
+U001991,2025-09-15,3,regular,web,email,120,4,2026-01-30,High
+U001992,2025-08-22,2,regular,mobile,referral,60,2,2026-01-30,High
+U001993,2025-07-16,3,regular,mobile,organic,193,6,2026-01-30,Very High
+U001994,2025-10-12,2,premium,web,referral,104,3,2026-01-30,High
+U001995,2025-11-10,1,regular,mobile,paid_social,78,2,2026-01-30,Medium
+U001996,2025-05-05,2,value,web,search,264,8,2026-01-30,Very High
+U001997,2025-09-20,2,value,web,search,90,3,2026-01-30,High
+U001998,2026-01-09,3,premium,web,referral,19,1,2026-01-30,Low
+U001999,2025-07-14,3,premium,web,search,197,6,2026-01-30,Very High
+U002000,2025-07-14,2,premium,web,organic,200,6,2026-01-30,Very High
+U002001,2025-12-11,3,value,web,organic,45,1,2026-01-30,Medium
+U002002,2025-05-20,2,regular,web,organic,210,7,2026-01-30,Very High
+U002003,2025-08-12,2,regular,mobile,paid_social,166,5,2026-01-30,High
+U002004,2025-08-28,2,regular,mobile,organic,150,4,2026-01-30,High
+U002005,2025-11-21,1,value,mobile,paid_social,30,1,2026-01-30,Medium
+U002006,2025-06-06,3,regular,web,search,234,7,2026-01-30,Very High
+U002007,2025-08-21,1,value,mobile,referral,60,2,2026-01-30,High
+U002008,2025-06-12,2,regular,web,search,230,7,2026-01-30,Very High
+U002009,2025-11-18,2,value,mobile,email,60,2,2026-01-30,Medium
+U002010,2025-10-10,1,value,mobile,email,109,3,2026-01-30,High
+U002011,2025-09-06,1,value,web,organic,145,4,2026-01-30,High
+U002012,2025-08-11,2,premium,web,paid_social,30,1,2026-01-30,High
+U002013,2025-06-12,1,regular,mobile,organic,60,2,2026-01-30,Very High
+U002014,2025-12-22,2,premium,mobile,referral,30,1,2026-01-30,Medium
+U002015,2025-10-14,2,regular,mobile,paid_social,60,2,2026-01-30,High
+U002016,2025-07-24,1,regular,mobile,organic,186,6,2026-01-30,Very High
+U002017,2025-08-16,1,value,mobile,organic,166,5,2026-01-30,High
+U002018,2025-11-03,3,regular,web,search,30,1,2026-01-29,Medium
+U002019,2025-11-01,3,value,mobile,referral,60,2,2026-01-30,Medium
+U002020,2025-08-28,1,regular,web,referral,150,4,2026-01-30,High
+U002021,2025-07-20,3,regular,web,organic,189,6,2026-01-30,Very High
+U002022,2025-10-17,2,premium,web,organic,105,3,2026-01-30,High
+U002023,2025-10-17,2,value,mobile,search,30,1,2026-01-30,High
+U002024,2025-10-02,2,regular,mobile,paid_social,116,3,2026-01-30,High
+U002025,2025-05-23,2,value,web,organic,245,8,2026-01-30,Very High
+U002026,2025-08-31,3,value,web,organic,150,4,2026-01-30,High
+U002027,2025-10-06,2,regular,web,referral,30,1,2026-01-30,High
+U002028,2025-12-29,2,regular,mobile,search,29,1,2026-01-30,Medium
+U002029,2025-09-13,2,regular,mobile,paid_social,132,4,2026-01-30,High
+U002030,2025-07-30,1,value,web,search,177,5,2026-01-30,Very High
+U002031,2025-09-21,2,premium,web,search,90,3,2026-01-30,High
+U002032,2025-06-18,1,premium,mobile,paid_social,120,4,2026-01-30,Very High
+U002033,2025-05-27,2,regular,web,organic,90,3,2026-01-30,Very High
+U002034,2025-10-22,1,premium,web,organic,99,3,2026-01-30,High
+U002035,2026-01-07,1,value,web,email,16,1,2026-01-30,Low
+U002036,2025-12-03,2,regular,web,referral,55,1,2026-01-30,Medium
+U002037,2025-09-28,2,premium,web,paid_social,118,3,2026-01-30,High
+U002038,2025-05-15,2,regular,mobile,organic,210,7,2026-01-30,Very High
+U002039,2026-01-07,1,regular,web,organic,20,1,2026-01-30,Low
+U002040,2025-08-25,2,regular,web,organic,151,4,2026-01-30,High
+U002041,2025-07-16,2,regular,mobile,email,194,6,2026-01-30,Very High
+U002042,2025-12-15,2,regular,mobile,referral,30,1,2026-01-30,Medium
+U002043,2025-11-08,2,value,web,search,83,2,2026-01-30,Medium
+U002044,2025-11-09,2,value,web,email,82,2,2026-01-30,Medium
+U002045,2025-07-13,2,regular,mobile,organic,199,6,2026-01-30,Very High
+U002046,2026-01-08,3,regular,web,search,19,1,2026-01-30,Low
+U002047,2025-08-26,3,regular,mobile,organic,153,4,2026-01-30,High
+U002048,2025-09-15,2,premium,web,organic,132,4,2026-01-30,High
+U002049,2025-11-09,2,regular,web,email,75,2,2026-01-30,Medium
+U002050,2025-10-17,1,regular,web,referral,98,3,2026-01-30,High
+U002051,2025-06-17,3,regular,mobile,organic,227,7,2026-01-30,Very High
+U002052,2025-07-19,2,regular,web,organic,195,6,2026-01-30,Very High
+U002053,2025-08-03,2,regular,web,paid_social,178,5,2026-01-30,High
+U002054,2025-12-28,3,regular,web,organic,29,1,2026-01-30,Medium
+U002055,2025-10-31,2,regular,mobile,search,84,2,2026-01-30,High
+U002056,2025-08-04,1,regular,web,paid_social,176,5,2026-01-30,High
+U002057,2025-11-05,1,regular,mobile,organic,86,2,2026-01-30,Medium
+U002058,2025-11-06,1,regular,mobile,organic,85,2,2026-01-30,Medium
+U002059,2025-08-11,2,value,web,organic,120,4,2026-01-30,High
+U002060,2025-08-14,1,regular,mobile,email,162,5,2026-01-30,High
+U002061,2025-12-15,3,regular,mobile,search,42,1,2026-01-30,Medium
+U002062,2025-09-23,3,value,web,paid_social,30,1,2026-01-30,High
+U002063,2025-06-11,2,regular,web,organic,232,7,2026-01-30,Very High
+U002064,2025-11-01,2,regular,web,paid_social,30,1,2026-01-30,Medium
+U002065,2025-09-29,2,regular,web,organic,60,2,2026-01-30,High
+U002066,2025-09-09,1,regular,web,organic,30,1,2026-01-30,High
+U002067,2025-11-03,2,value,mobile,paid_social,86,2,2026-01-30,Medium
+U002068,2025-12-18,1,value,mobile,paid_social,40,1,2026-01-30,Medium
+U002069,2025-07-26,1,value,web,organic,120,4,2026-01-30,Very High
+U002070,2025-08-18,2,regular,web,search,161,5,2026-01-30,High
+U002071,2025-06-21,1,regular,web,email,221,7,2026-01-30,Very High
+U002072,2025-10-14,2,regular,web,organic,106,3,2026-01-30,High
+U002073,2025-08-14,2,regular,web,organic,150,5,2026-01-30,High
+U002074,2025-07-29,3,value,mobile,search,178,5,2026-01-30,High
+U002075,2025-10-26,2,value,mobile,organic,92,2,2026-01-30,High
+U002076,2025-08-15,3,value,web,paid_social,168,5,2026-01-30,High
+U002077,2025-08-29,2,regular,mobile,paid_social,148,4,2026-01-30,High
+U002078,2025-08-23,3,value,mobile,search,60,2,2026-01-30,High
+U002079,2025-07-08,2,regular,mobile,paid_social,203,6,2026-01-30,Very High
+U002080,2025-06-05,1,regular,web,search,237,7,2026-01-30,Very High
+U002081,2025-11-28,3,regular,web,paid_social,57,1,2026-01-30,Medium
+U002082,2025-05-28,2,value,mobile,organic,242,7,2026-01-30,Very High
+U002083,2025-07-25,1,value,web,organic,30,1,2026-01-30,Very High
+U002084,2025-10-19,1,regular,mobile,paid_social,96,3,2026-01-30,High
+U002085,2025-06-06,2,regular,web,organic,231,7,2026-01-30,Very High
+U002086,2025-10-16,2,value,mobile,organic,102,3,2026-01-30,High
+U002087,2025-11-04,2,premium,mobile,search,86,2,2026-01-30,Medium
+U002088,2025-10-18,3,regular,web,paid_social,104,3,2026-01-30,High
+U002089,2025-07-20,2,regular,web,organic,192,6,2026-01-30,Very High
+U002090,2025-05-09,2,value,mobile,paid_social,266,8,2026-01-30,Very High
+U002091,2025-12-13,2,value,web,paid_social,41,1,2026-01-30,Medium
+U002092,2025-07-25,3,value,mobile,paid_social,185,6,2026-01-30,Very High
+U002093,2025-11-23,1,value,mobile,organic,60,2,2026-01-30,Medium
+U002094,2025-06-23,1,regular,web,referral,218,7,2026-01-30,Very High
+U002095,2025-06-14,2,regular,mobile,organic,226,7,2026-01-30,Very High
+U002096,2025-11-16,2,premium,web,email,71,2,2026-01-30,Medium
+U002097,2025-12-26,3,premium,mobile,paid_social,35,1,2026-01-30,Medium
+U002098,2025-12-07,2,value,web,organic,48,1,2026-01-30,Medium
+U002099,2025-11-09,3,value,web,referral,78,2,2026-01-30,Medium
+U002100,2025-07-05,2,regular,web,search,203,6,2026-01-30,Very High
+U002101,2025-12-20,1,premium,mobile,search,34,1,2026-01-30,Medium
+U002102,2025-10-19,1,premium,mobile,search,102,3,2026-01-30,High
+U002103,2025-06-17,1,value,mobile,paid_social,226,7,2026-01-30,Very High
+U002104,2025-06-06,2,value,web,paid_social,233,7,2026-01-30,Very High
+U002105,2025-12-09,2,value,web,referral,51,1,2026-01-30,Medium
+U002106,2025-07-13,2,regular,mobile,organic,195,6,2026-01-30,Very High
+U002107,2025-11-13,2,regular,mobile,paid_social,60,2,2026-01-30,Medium
+U002108,2025-06-08,2,regular,web,paid_social,90,3,2026-01-30,Very High
+U002109,2025-07-14,2,regular,mobile,paid_social,90,3,2026-01-30,Very High
+U002110,2025-07-15,2,value,web,search,60,2,2026-01-30,Very High
+U002111,2025-07-14,2,regular,web,search,200,6,2026-01-30,Very High
+U002112,2025-10-21,2,value,mobile,paid_social,94,3,2026-01-30,High
+U002113,2025-12-20,2,regular,web,organic,30,1,2026-01-30,Medium
+U002114,2025-12-19,2,regular,web,organic,42,1,2026-01-30,Medium
+U002115,2025-11-07,2,regular,mobile,search,83,2,2026-01-30,Medium
+U002116,2025-06-24,2,value,mobile,organic,180,5,2026-01-30,Very High
+U002117,2026-01-01,2,regular,web,organic,26,1,2026-01-30,Low
+U002118,2025-09-18,2,regular,mobile,organic,60,2,2026-01-30,High
+U002119,2025-09-19,1,value,web,paid_social,127,4,2026-01-30,High
+U002120,2025-10-28,2,value,web,email,94,3,2026-01-30,High
+U002121,2025-11-14,3,regular,web,search,77,2,2026-01-30,Medium
+U002122,2025-12-30,1,value,web,organic,31,1,2026-01-30,Medium
+U002123,2025-09-28,3,value,web,referral,90,3,2026-01-30,High
+U002124,2025-10-05,1,value,web,organic,30,1,2026-01-30,High
+U002125,2025-11-08,2,value,mobile,email,60,2,2026-01-30,Medium
+U002126,2025-07-08,2,regular,mobile,search,203,6,2026-01-30,Very High
+U002127,2025-07-21,1,regular,mobile,organic,193,6,2026-01-30,Very High
+U002128,2025-10-08,3,value,mobile,search,112,3,2026-01-30,High
+U002129,2025-05-21,2,regular,web,organic,249,8,2026-01-30,Very High
+U002130,2025-07-24,3,value,web,paid_social,30,1,2026-01-30,Very High
+U002131,2025-11-01,2,value,web,organic,90,3,2026-01-30,Medium
+U002132,2026-01-05,3,value,mobile,referral,18,1,2026-01-30,Low
+U002133,2025-09-12,3,regular,web,paid_social,139,4,2026-01-30,High
+U002134,2025-08-13,2,premium,web,referral,164,5,2026-01-30,High
+U002135,2025-08-23,1,regular,web,referral,159,5,2026-01-30,High
+U002136,2025-10-24,2,value,web,organic,60,1,2026-01-30,High
+U002137,2025-09-18,2,value,mobile,search,127,4,2026-01-30,High
+U002138,2025-05-10,3,value,mobile,referral,240,8,2026-01-30,Very High
+U002139,2025-09-17,2,regular,web,search,131,4,2026-01-30,High
+U002140,2025-08-13,2,value,mobile,organic,170,5,2026-01-29,High
+U002141,2025-10-27,1,premium,mobile,organic,95,3,2026-01-30,High
+U002142,2025-12-10,2,regular,web,organic,48,1,2026-01-30,Medium
+U002143,2026-01-01,3,regular,web,referral,24,1,2026-01-30,Low
+U002144,2025-10-05,1,regular,mobile,search,90,3,2026-01-30,High
+U002145,2025-08-04,2,value,web,paid_social,178,5,2026-01-30,High
+U002146,2025-08-24,3,regular,web,email,157,5,2026-01-30,High
+U002147,2025-06-18,1,value,web,organic,223,7,2026-01-30,Very High
+U002148,2025-12-25,1,regular,mobile,paid_social,33,1,2026-01-30,Medium
+U002149,2025-12-03,2,regular,mobile,organic,55,1,2026-01-30,Medium
+U002150,2025-12-05,2,value,mobile,organic,50,1,2026-01-30,Medium
+U002151,2025-07-26,1,regular,web,organic,186,6,2026-01-30,Very High
+U002152,2025-07-24,3,value,web,organic,187,6,2026-01-30,Very High
+U002153,2025-12-06,2,value,mobile,search,30,1,2026-01-30,Medium
+U002154,2025-09-18,3,regular,mobile,search,60,2,2026-01-30,High
+U002155,2025-10-28,3,regular,mobile,organic,94,3,2026-01-30,High
+U002156,2025-09-04,3,premium,mobile,organic,148,4,2026-01-30,High
+U002157,2025-08-24,2,regular,web,paid_social,157,5,2026-01-30,High
+U002158,2025-10-10,2,regular,mobile,organic,90,3,2026-01-30,High
+U002159,2025-11-25,2,value,mobile,referral,60,2,2026-01-30,Medium
+U002160,2025-07-27,1,value,mobile,email,185,6,2026-01-30,Very High
+U002161,2025-11-24,2,premium,mobile,paid_social,61,2,2026-01-30,Medium
+U002162,2025-07-05,1,value,web,paid_social,203,6,2026-01-30,Very High
+U002163,2025-08-14,2,regular,mobile,paid_social,165,5,2026-01-30,High
+U002164,2025-12-20,1,value,web,paid_social,35,1,2026-01-30,Medium
+U002165,2025-12-30,2,value,web,email,30,1,2026-01-30,Medium
+U002166,2025-12-22,1,regular,mobile,email,39,1,2026-01-30,Medium
+U002167,2025-07-23,2,regular,mobile,search,189,6,2026-01-30,Very High
+U002168,2025-12-02,3,regular,,paid_social,59,1,2026-01-30,Medium
+U002169,2025-12-25,1,premium,web,referral,33,1,2026-01-30,Medium
+U002170,2026-01-05,3,value,web,organic,23,1,2026-01-30,Low
+U002171,2025-05-10,3,regular,web,search,258,8,2026-01-30,Very High
+U002172,2025-11-07,2,value,mobile,paid_social,60,2,2026-01-30,Medium
+U002173,2026-01-10,2,regular,mobile,paid_social,16,1,2026-01-30,Low
+U002174,2025-11-12,2,value,mobile,search,72,2,2026-01-30,Medium
+U002175,2025-07-02,1,regular,web,organic,208,6,2026-01-30,Very High
+U002176,2025-11-12,2,value,mobile,organic,75,2,2026-01-30,Medium
+U002177,2025-05-31,1,regular,mobile,search,243,6,2026-01-30,Very High
+U002178,2025-09-02,3,regular,web,email,148,4,2026-01-30,High
+U002179,2025-10-09,3,premium,mobile,referral,30,1,2026-01-30,High
+U002180,2025-08-27,3,value,mobile,search,152,4,2026-01-30,High
+U002181,2025-10-27,2,premium,web,organic,92,3,2026-01-30,High
+U002182,2025-07-04,2,value,web,referral,150,5,2026-01-30,Very High
+U002183,2025-10-04,3,value,mobile,paid_social,114,3,2026-01-30,High
+U002184,2025-10-13,1,value,mobile,search,90,3,2026-01-30,High
+U002185,2025-10-11,1,value,mobile,search,60,2,2026-01-30,High
+U002186,2025-07-16,2,regular,mobile,organic,197,6,2026-01-30,Very High
+U002187,2025-07-20,2,value,web,referral,189,6,2026-01-30,Very High
+U002188,2025-07-08,2,regular,mobile,paid_social,205,6,2026-01-30,Very High
+U002189,2025-08-28,1,regular,mobile,search,120,4,2026-01-30,High
+U002190,2025-09-29,2,regular,web,email,122,3,2026-01-30,High
+U002191,2025-08-03,2,regular,mobile,paid_social,60,2,2026-01-30,High
+U002192,2025-08-15,1,regular,web,email,164,5,2026-01-30,High
+U002193,2025-07-15,1,value,web,search,90,3,2026-01-30,Very High
+U002194,2025-06-28,2,regular,web,search,216,7,2026-01-30,Very High
+U002195,2025-10-17,3,value,mobile,email,104,3,2026-01-30,High
+U002196,2025-11-25,2,value,,email,61,2,2026-01-30,Medium
+U002197,2025-07-16,2,value,web,email,195,6,2026-01-30,Very High
+U002198,2025-12-07,3,regular,mobile,referral,47,1,2026-01-30,Medium
+U002199,2025-09-25,2,value,web,search,90,3,2026-01-30,High
+U002200,2025-06-16,3,regular,mobile,organic,225,7,2026-01-30,Very High
+U002201,2025-08-04,2,value,mobile,search,179,5,2026-01-30,High
+U002202,2025-05-06,2,regular,web,email,266,8,2026-01-30,Very High
+U002203,2025-05-14,1,regular,web,search,150,5,2026-01-30,Very High
+U002204,2025-07-28,1,value,mobile,paid_social,180,6,2026-01-30,Very High
+U002205,2025-08-27,3,regular,web,email,120,3,2026-01-30,High
+U002206,2025-11-21,3,regular,web,email,64,2,2026-01-30,Medium
+U002207,2025-06-07,3,regular,mobile,email,210,7,2026-01-30,Very High
+U002208,2025-12-01,3,value,mobile,search,56,1,2026-01-30,Medium
+U002209,2025-07-02,1,regular,mobile,search,207,6,2026-01-30,Very High
+U002210,2025-06-08,3,value,mobile,email,235,7,2026-01-30,Very High
+U002211,2025-10-27,2,value,mobile,organic,92,2,2026-01-30,High
+U002212,2025-11-15,3,value,mobile,organic,76,2,2026-01-30,Medium
+U002213,2025-10-03,1,regular,mobile,email,119,3,2026-01-30,High
+U002214,2025-06-03,2,value,mobile,paid_social,30,1,2026-01-30,Very High
+U002215,2025-06-02,3,regular,mobile,search,241,7,2026-01-30,Very High
+U002216,2025-08-10,3,value,web,organic,166,5,2026-01-30,High
+U002217,2025-08-26,2,regular,web,search,30,1,2026-01-30,High
+U002218,2026-01-10,2,value,web,email,16,1,2026-01-30,Low
+U002219,2025-07-15,2,regular,web,paid_social,196,6,2026-01-30,Very High
+U002220,2025-06-22,3,regular,web,search,217,7,2026-01-30,Very High
+U002221,2025-12-28,2,regular,web,search,30,1,2026-01-30,Medium
+U002222,2025-06-12,2,value,mobile,referral,90,3,2026-01-30,Very High
+U002223,2025-05-11,2,regular,web,email,120,4,2026-01-30,Very High
+U002224,2025-08-19,2,premium,web,search,157,5,2026-01-30,High
+U002225,2025-08-13,2,premium,web,paid_social,164,5,2026-01-30,High
+U002226,2025-10-07,2,value,web,organic,60,2,2026-01-30,High
+U002227,2025-12-11,3,regular,mobile,search,45,1,2026-01-30,Medium
+U002228,2025-12-25,3,value,web,organic,31,1,2026-01-30,Medium
+U002229,2025-07-16,3,value,web,search,193,6,2026-01-30,Very High
+U002230,2026-01-06,2,regular,mobile,search,22,1,2026-01-30,Low
+U002231,2025-10-10,2,regular,web,organic,111,3,2026-01-30,High
+U002232,2025-05-22,2,regular,web,organic,30,1,2026-01-30,Very High
+U002233,2025-12-26,3,regular,mobile,organic,28,1,2026-01-30,Medium
+U002234,2025-06-08,2,value,mobile,organic,235,7,2026-01-30,Very High
+U002235,2025-09-29,2,regular,mobile,paid_social,120,4,2026-01-30,High
+U002236,2025-11-19,2,value,mobile,organic,30,1,2026-01-30,Medium
+U002237,2025-07-06,2,value,mobile,organic,90,3,2026-01-30,Very High
+U002238,2025-07-11,2,value,web,email,200,6,2026-01-30,Very High
+U002239,2025-09-01,1,premium,mobile,organic,150,5,2026-01-30,High
+U002240,2025-12-13,2,regular,mobile,referral,48,1,2026-01-30,Medium
+U002241,2025-06-30,2,value,web,paid_social,120,3,2026-01-30,Very High
+U002242,2025-10-18,1,regular,mobile,paid_social,90,3,2026-01-30,High
+U002243,2025-08-26,3,premium,web,search,150,5,2026-01-30,High
+U002244,2025-06-02,2,premium,mobile,organic,237,7,2026-01-30,Very High
+U002245,2025-10-30,1,regular,mobile,referral,86,2,2026-01-30,High
+U002246,2025-11-29,3,value,web,referral,59,1,2026-01-30,Medium
+U002247,2025-09-26,2,regular,web,search,119,3,2026-01-30,High
+U002248,2025-06-18,3,regular,mobile,paid_social,90,3,2026-01-30,Very High
+U002249,2025-06-13,2,premium,mobile,search,225,7,2026-01-30,Very High
+U002250,2025-08-19,3,regular,web,email,162,5,2026-01-30,High
+U002251,2025-09-09,2,regular,web,referral,138,4,2026-01-30,High
+U002252,2025-09-20,2,value,mobile,organic,125,4,2026-01-30,High
+U002253,2025-07-05,1,regular,web,referral,202,6,2026-01-30,Very High
+U002254,2025-09-07,2,value,mobile,email,60,2,2026-01-30,High
+U002255,2025-07-18,2,value,mobile,paid_social,180,6,2026-01-30,Very High
+U002256,2025-10-24,2,regular,web,organic,30,1,2026-01-30,High
+U002257,2025-11-20,2,regular,mobile,referral,69,2,2026-01-30,Medium
+U002258,2025-10-15,3,premium,web,paid_social,101,3,2026-01-30,High
+U002259,2025-05-05,2,regular,mobile,organic,264,8,2026-01-30,Very High
+U002260,2026-01-09,2,premium,mobile,referral,19,1,2026-01-30,Low
+U002261,2025-05-10,3,regular,web,search,30,1,2026-01-30,Very High
+U002262,2026-01-10,2,regular,web,referral,20,1,2026-01-30,Low
+U002263,2025-05-12,3,value,web,paid_social,260,8,2026-01-30,Very High
+U002264,2025-09-11,3,regular,mobile,organic,134,4,2026-01-30,High
+U002265,2025-05-31,3,value,web,email,210,7,2026-01-30,Very High
+U002266,2025-05-28,3,value,mobile,search,241,6,2026-01-30,Very High
+U002267,2025-10-23,2,value,mobile,search,94,3,2026-01-30,High
+U002268,2025-11-03,1,regular,web,search,84,2,2026-01-30,Medium
+U002269,2025-06-03,2,regular,mobile,organic,234,7,2026-01-30,Very High
+U002270,2026-01-05,3,premium,web,paid_social,18,1,2026-01-30,Low
+U002271,2025-07-24,2,premium,mobile,search,188,6,2026-01-30,Very High
+U002272,2025-07-23,3,premium,web,email,185,6,2026-01-30,Very High
+U002273,2025-07-18,1,value,mobile,email,194,6,2026-01-30,Very High
+U002274,2025-08-28,2,premium,web,paid_social,150,5,2026-01-30,High
+U002275,2025-06-18,2,regular,web,organic,222,7,2026-01-30,Very High
+U002276,2025-08-19,2,premium,mobile,paid_social,90,3,2026-01-30,High
+U002277,2025-06-26,1,value,mobile,organic,212,6,2026-01-30,Very High
+U002278,2025-05-17,1,value,mobile,referral,255,8,2026-01-30,Very High
+U002279,2025-08-05,3,premium,mobile,search,172,5,2026-01-30,High
+U002280,2025-10-20,2,value,web,email,96,3,2026-01-30,High
+U002281,2025-11-12,1,value,mobile,search,72,2,2026-01-30,Medium
+U002282,2025-08-01,1,regular,web,organic,178,5,2026-01-30,Very High
+U002283,2025-07-25,2,value,web,email,188,6,2026-01-30,Very High
+U002284,2025-11-18,1,value,mobile,search,71,2,2026-01-30,Medium
+U002285,2025-10-22,2,premium,mobile,referral,94,3,2026-01-30,High
+U002286,2025-11-29,3,premium,web,email,59,1,2026-01-30,Medium
+U002287,2025-12-18,1,premium,web,search,37,1,2026-01-30,Medium
+U002288,2025-11-27,2,value,mobile,search,30,1,2026-01-30,Medium
+U002289,2025-12-26,1,value,web,search,28,1,2026-01-30,Medium
+U002290,2025-08-17,2,regular,web,referral,164,5,2026-01-30,High
+U002291,2025-08-12,3,regular,web,email,166,5,2026-01-30,High
+U002292,2025-07-24,2,value,web,organic,185,6,2026-01-30,Very High
+U002293,2025-07-03,3,regular,web,paid_social,210,6,2026-01-30,Very High
+U002294,2025-11-08,1,premium,mobile,organic,76,2,2026-01-30,Medium
+U002295,2025-10-31,2,regular,web,paid_social,60,2,2026-01-30,High
+U002296,2025-11-22,2,regular,web,referral,64,2,2026-01-30,Medium
+U002297,2025-06-16,2,regular,mobile,referral,224,7,2026-01-30,Very High
+U002298,2025-09-05,3,value,mobile,search,60,2,2026-01-30,High
+U002299,2025-06-29,1,value,mobile,search,213,6,2026-01-30,Very High
+U002300,2025-12-15,3,regular,mobile,organic,41,1,2026-01-30,Medium
+U002301,2025-07-11,3,regular,mobile,organic,150,5,2026-01-30,Very High
+U002302,2025-06-10,2,regular,mobile,search,233,7,2026-01-30,Very High
+U002303,2025-09-25,2,regular,mobile,referral,125,4,2026-01-30,High
+U002304,2025-12-11,2,value,mobile,search,49,1,2026-01-30,Medium
+U002305,2025-12-20,2,value,mobile,organic,30,1,2026-01-30,Medium
+U002306,2025-05-29,3,value,web,paid_social,90,3,2026-01-30,Very High
+U002307,2025-07-25,2,value,mobile,organic,187,6,2026-01-30,Very High
+U002308,2025-06-12,3,regular,mobile,organic,232,7,2026-01-30,Very High
+U002309,2025-07-21,2,regular,web,email,192,6,2026-01-30,Very High
+U002310,2025-09-15,2,premium,mobile,organic,90,3,2026-01-30,High
+U002311,2025-07-14,2,regular,web,search,194,6,2026-01-30,Very High
+U002312,2025-05-21,2,regular,web,search,252,8,2026-01-30,Very High
+U002313,2025-09-10,3,value,mobile,organic,137,4,2026-01-30,High
+U002314,2025-05-18,1,regular,web,organic,251,8,2026-01-30,Very High
+U002315,2025-06-30,3,value,web,organic,208,6,2026-01-30,Very High
+U002316,2025-05-05,3,premium,web,search,270,9,2026-01-30,Very High
+U002317,2025-05-26,3,regular,mobile,referral,248,8,2026-01-30,Very High
+U002318,2025-08-22,2,value,web,search,156,5,2026-01-30,High
+U002319,2025-12-04,3,value,mobile,search,30,1,2026-01-30,Medium
+U002320,2025-11-15,2,value,mobile,search,76,2,2026-01-30,Medium
+U002321,2025-05-29,3,premium,mobile,email,240,8,2026-01-30,Very High
+U002322,2025-05-13,1,value,mobile,organic,180,6,2026-01-30,Very High
+U002323,2025-07-28,2,value,mobile,referral,182,4,2026-01-30,Very High
+U002324,2025-10-15,2,value,web,organic,30,1,2026-01-30,High
+U002325,2025-11-08,2,regular,mobile,email,30,1,2026-01-30,Medium
+U002326,2025-11-27,2,regular,web,organic,64,2,2026-01-30,Medium
+U002327,2025-07-29,3,regular,web,organic,60,2,2026-01-30,Very High
+U002328,2025-06-16,2,value,web,search,226,7,2026-01-30,Very High
+U002329,2025-05-11,2,value,mobile,organic,30,1,2026-01-30,Very High
+U002330,2025-06-10,1,premium,web,paid_social,230,7,2026-01-30,Very High
+U002331,2025-05-21,3,value,mobile,paid_social,253,8,2026-01-30,Very High
+U002332,2025-12-07,3,value,web,paid_social,30,1,2026-01-30,Medium
+U002333,2025-07-11,2,regular,web,organic,198,6,2026-01-30,Very High
+U002334,2025-11-27,2,value,web,paid_social,63,2,2026-01-30,Medium
+U002335,2025-09-20,3,value,mobile,organic,60,2,2026-01-30,High
+U002336,2025-09-17,3,regular,web,email,134,4,2026-01-30,High
+U002337,2025-08-27,2,regular,web,paid_social,154,5,2026-01-30,High
+U002338,2025-11-26,2,value,web,paid_social,62,1,2026-01-30,Medium
+U002339,2025-05-15,3,value,web,referral,120,4,2026-01-30,Very High
+U002340,2025-05-28,2,regular,mobile,paid_social,120,4,2026-01-30,Very High
+U002341,2025-08-19,3,value,web,search,163,5,2026-01-30,High
+U002342,2025-08-12,2,value,web,organic,120,4,2026-01-30,High
+U002343,2025-09-18,3,regular,mobile,paid_social,128,4,2026-01-30,High
+U002344,2025-11-06,1,regular,web,search,79,2,2026-01-30,Medium
+U002345,2025-09-29,1,premium,web,organic,122,2,2026-01-30,High
+U002346,2025-07-08,3,value,mobile,referral,201,6,2026-01-30,Very High
+U002347,2025-07-26,3,value,mobile,organic,186,6,2026-01-30,Very High
+U002348,2025-11-09,3,regular,mobile,paid_social,79,2,2026-01-30,Medium
+U002349,2025-06-24,3,regular,web,organic,150,5,2026-01-30,Very High
+U002350,2025-09-08,2,value,web,search,60,2,2026-01-30,High
+U002351,2025-09-17,2,regular,web,referral,60,2,2026-01-30,High
+U002352,2025-11-09,1,value,web,organic,80,2,2026-01-30,Medium
+U002353,2025-10-31,2,regular,web,paid_social,84,2,2026-01-30,High
+U002354,2025-08-29,1,regular,mobile,paid_social,150,3,2026-01-30,High
+U002355,2025-07-21,3,regular,mobile,referral,193,6,2026-01-30,Very High
+U002356,2025-08-05,1,premium,web,organic,176,5,2026-01-30,High
+U002357,2025-08-16,1,premium,web,referral,165,5,2026-01-30,High
+U002358,2025-06-29,1,value,mobile,search,210,5,2026-01-30,Very High
+U002359,2025-10-08,1,value,web,search,109,3,2026-01-30,High
+U002360,2025-06-26,1,regular,web,search,214,6,2026-01-30,Very High
+U002361,2025-10-14,2,value,web,search,60,2,2026-01-30,High
+U002362,2025-11-09,2,regular,mobile,search,60,2,2026-01-30,Medium
+U002363,2026-01-01,2,value,mobile,organic,28,1,2026-01-30,Low
+U002364,2025-06-03,3,premium,web,search,234,7,2026-01-30,Very High
+U002365,2025-11-11,2,regular,web,paid_social,78,2,2026-01-30,Medium
+U002366,2025-05-26,2,regular,mobile,search,243,6,2026-01-30,Very High
+U002367,2025-07-28,2,regular,mobile,organic,184,6,2026-01-30,Very High
+U002368,2025-06-18,1,value,mobile,search,210,7,2026-01-30,Very High
+U002369,2025-06-14,2,premium,web,search,227,7,2026-01-30,Very High
+U002370,2025-06-18,3,value,mobile,paid_social,224,7,2026-01-30,Very High
+U002371,2025-05-16,2,value,mobile,email,256,8,2026-01-30,Very High
+U002372,2025-11-27,2,value,mobile,search,60,1,2026-01-30,Medium
+U002373,2025-05-20,2,regular,web,paid_social,251,8,2026-01-30,Very High
+U002374,2025-08-13,3,value,mobile,organic,30,1,2026-01-30,High
+U002375,2025-10-27,2,value,web,email,89,2,2026-01-29,High
+U002376,2026-01-08,2,value,web,organic,19,1,2026-01-30,Low
+U002377,2025-12-05,3,value,web,search,54,1,2026-01-30,Medium
+U002378,2025-06-08,2,value,mobile,organic,90,3,2026-01-30,Very High
+U002379,2026-01-07,2,regular,web,organic,18,1,2026-01-30,Low
+U002380,2025-10-16,1,value,mobile,referral,99,3,2026-01-30,High
+U002381,2025-06-19,1,value,web,organic,223,7,2026-01-30,Very High
+U002382,2025-08-25,3,regular,web,organic,60,2,2026-01-30,High
+U002383,2025-12-21,2,regular,web,organic,33,1,2026-01-30,Medium
+U002384,2025-08-11,2,value,mobile,email,60,2,2026-01-30,High
+U002385,2025-06-20,2,value,web,referral,220,7,2026-01-30,Very High
+U002386,2025-12-10,1,value,web,email,49,1,2026-01-30,Medium
+U002387,2025-12-30,3,premium,web,referral,31,1,2026-01-30,Medium
+U002388,2026-01-04,1,value,web,email,26,1,2026-01-30,Low
+U002389,2025-12-30,3,value,web,search,24,1,2026-01-30,Medium
+U002390,2025-12-10,2,regular,web,organic,45,1,2026-01-30,Medium
+U002391,2025-08-27,2,value,web,organic,150,5,2026-01-30,High
+U002392,2025-06-22,1,value,mobile,organic,180,6,2026-01-30,Very High
+U002393,2025-10-06,3,value,web,paid_social,115,3,2026-01-30,High
+U002394,2025-06-29,1,regular,web,organic,213,6,2026-01-30,Very High
+U002395,2025-08-31,1,regular,web,organic,148,4,2026-01-30,High
+U002396,2025-10-16,3,regular,web,paid_social,102,3,2026-01-30,High
+U002397,2025-12-28,2,regular,mobile,organic,33,1,2026-01-30,Medium
+U002398,2025-07-16,2,value,web,organic,197,6,2026-01-30,Very High
+U002399,2025-07-07,1,premium,web,organic,207,6,2026-01-30,Very High
+U002400,2025-11-05,3,regular,mobile,paid_social,60,2,2026-01-30,Medium
+U002401,2025-05-06,2,regular,web,organic,266,8,2026-01-30,Very High
+U002402,2025-09-24,1,regular,mobile,organic,124,4,2026-01-30,High
+U002403,2025-11-08,2,value,mobile,organic,79,2,2026-01-30,Medium
+U002404,2025-09-20,1,value,web,paid_social,120,4,2026-01-30,High
+U002405,2025-08-09,2,regular,web,organic,150,5,2026-01-30,High
+U002406,2025-11-28,1,value,web,organic,30,1,2026-01-30,Medium
+U002407,2025-08-06,1,regular,web,email,177,5,2026-01-30,High
+U002408,2025-10-30,2,value,web,referral,88,2,2026-01-30,High
+U002409,2025-08-29,3,value,mobile,organic,147,4,2026-01-30,High
+U002410,2025-05-11,1,premium,web,organic,257,8,2026-01-30,Very High
+U002411,2025-09-15,1,regular,web,organic,132,4,2026-01-30,High
+U002412,2025-05-17,3,regular,web,paid_social,254,8,2026-01-30,Very High
+U002413,2025-12-24,3,value,mobile,organic,34,1,2026-01-30,Medium
+U002414,2025-10-02,2,regular,mobile,email,30,1,2026-01-30,High
+U002415,2025-08-06,1,premium,web,referral,172,5,2026-01-30,High
+U002416,2025-09-04,2,regular,mobile,paid_social,145,4,2026-01-30,High
+U002417,2025-10-07,1,regular,web,organic,112,3,2026-01-30,High
+U002418,2025-07-09,1,regular,mobile,referral,204,6,2026-01-30,Very High
+U002419,2025-07-16,2,value,mobile,paid_social,194,6,2026-01-30,Very High
+U002420,2025-08-18,2,regular,mobile,referral,160,5,2026-01-30,High
+U002421,2025-07-08,2,premium,web,organic,206,6,2026-01-30,Very High
+U002422,2025-11-11,2,regular,web,paid_social,78,2,2026-01-30,Medium
+U002423,2025-05-31,2,regular,mobile,referral,238,7,2026-01-30,Very High
+U002424,2025-11-28,2,regular,web,email,61,2,2026-01-29,Medium
+U002425,2025-07-31,3,regular,web,paid_social,150,4,2026-01-30,Very High
+U002426,2025-09-22,3,premium,mobile,search,123,4,2026-01-30,High
+U002427,2025-06-13,2,regular,mobile,search,150,5,2026-01-30,Very High
+U002428,2025-08-09,2,value,mobile,paid_social,120,4,2026-01-30,High
+U002429,2025-11-10,2,value,mobile,email,78,2,2026-01-30,Medium
+U002430,2025-07-11,1,regular,mobile,paid_social,199,6,2026-01-30,Very High
+U002431,2025-06-07,2,value,web,organic,236,7,2026-01-30,Very High
+U002432,2025-09-13,1,regular,mobile,organic,135,4,2026-01-30,High
+U002433,2025-06-14,2,regular,mobile,paid_social,60,2,2026-01-30,Very High
+U002434,2025-07-23,2,regular,mobile,referral,90,3,2026-01-30,Very High
+U002435,2025-08-26,1,value,web,organic,152,4,2026-01-30,High
+U002436,2025-09-23,1,regular,web,search,128,4,2026-01-30,High
+U002437,2025-10-12,2,regular,mobile,email,30,1,2026-01-30,High
+U002438,2025-10-21,3,value,web,search,90,3,2026-01-30,High
+U002439,2025-12-02,2,regular,web,organic,54,1,2026-01-30,Medium
+U002440,2025-05-21,2,regular,mobile,search,180,6,2026-01-30,Very High
+U002441,2025-08-03,1,regular,web,search,179,5,2026-01-30,High
+U002442,2025-05-05,2,value,web,organic,210,7,2026-01-30,Very High
+U002443,2025-05-07,1,value,web,paid_social,263,8,2026-01-30,Very High
+U002444,2025-06-27,2,regular,web,paid_social,216,7,2026-01-30,Very High
+U002445,2025-10-02,3,value,mobile,paid_social,118,3,2026-01-30,High
+U002446,2025-12-15,2,regular,web,paid_social,45,1,2026-01-30,Medium
+U002447,2025-11-15,2,regular,web,organic,76,2,2026-01-30,Medium
+U002448,2025-10-14,1,value,web,organic,106,3,2026-01-30,High
+U002449,2025-11-16,1,regular,web,organic,69,2,2026-01-30,Medium
+U002450,2025-06-17,2,premium,web,organic,221,7,2026-01-30,Very High
+U002451,2025-12-01,3,regular,web,paid_social,55,1,2026-01-30,Medium
+U002452,2025-12-14,1,regular,web,organic,43,1,2026-01-30,Medium
+U002453,2025-05-28,2,regular,web,paid_social,240,7,2026-01-30,Very High
+U002454,2025-08-30,2,value,web,organic,146,4,2026-01-30,High
+U002455,2025-11-29,1,value,web,organic,30,1,2026-01-30,Medium
+U002456,2025-09-01,1,regular,web,organic,151,3,2026-01-30,High
+U002457,2025-12-01,2,regular,web,search,30,1,2026-01-30,Medium
+U002458,2025-12-25,2,value,web,paid_social,30,1,2026-01-30,Medium
+U002459,2025-09-01,2,value,web,referral,120,4,2026-01-30,High
+U002460,2025-05-19,2,regular,web,organic,240,8,2026-01-30,Very High
+U002461,2025-07-29,3,value,mobile,paid_social,179,5,2026-01-30,Very High
+U002462,2025-06-28,3,regular,web,paid_social,214,7,2026-01-30,Very High
+U002463,2025-09-01,3,regular,mobile,organic,146,4,2026-01-30,High
+U002464,2025-09-29,3,regular,mobile,organic,121,3,2026-01-30,High
+U002465,2025-08-29,3,value,web,organic,154,5,2026-01-30,High
+U002466,2025-06-23,3,value,web,organic,180,6,2026-01-30,Very High
+U002467,2025-07-19,2,regular,web,referral,192,6,2026-01-30,Very High
+U002468,2025-10-22,3,regular,web,search,98,3,2026-01-30,High
+U002469,2025-05-11,3,value,web,search,263,8,2026-01-30,Very High
+U002470,2025-06-27,2,regular,web,paid_social,216,7,2026-01-30,Very High
+U002471,2025-12-14,2,regular,mobile,search,47,1,2026-01-30,Medium
+U002472,2025-05-29,2,value,web,paid_social,246,8,2026-01-30,Very High
+U002473,2025-08-17,3,regular,mobile,organic,120,4,2026-01-30,High
+U002474,2025-06-25,2,value,mobile,search,90,3,2026-01-30,Very High
+U002475,2025-05-31,3,regular,web,organic,244,7,2026-01-30,Very High
+U002476,2025-08-19,3,value,mobile,organic,163,5,2026-01-30,High
+U002477,2025-09-12,3,regular,mobile,organic,133,4,2026-01-30,High
+U002478,2025-06-18,1,value,web,paid_social,60,2,2026-01-30,Very High
+U002479,2025-05-24,2,regular,web,paid_social,246,8,2026-01-30,Very High
+U002480,2025-06-07,3,regular,web,paid_social,237,7,2026-01-30,Very High
+U002481,2025-10-15,3,premium,web,organic,101,3,2026-01-30,High
+U002482,2025-12-06,3,regular,web,email,53,1,2026-01-30,Medium
+U002483,2025-06-19,2,regular,web,organic,224,7,2026-01-29,Very High
+U002484,2025-07-24,2,value,web,referral,185,6,2026-01-30,Very High
+U002485,2025-07-30,1,value,mobile,paid_social,120,3,2026-01-30,Very High
+U002486,2025-08-03,3,value,web,paid_social,173,5,2026-01-30,High
+U002487,2025-07-05,2,regular,web,search,202,6,2026-01-30,Very High
+U002488,2025-05-18,2,regular,web,paid_social,60,2,2026-01-30,Very High
+U002489,2025-09-13,3,regular,mobile,paid_social,138,4,2026-01-30,High
+U002490,2025-08-02,2,regular,mobile,organic,181,5,2026-01-30,High
+U002491,2025-07-29,1,regular,web,referral,181,5,2026-01-30,Very High
+U002492,2025-07-10,1,value,mobile,organic,201,6,2026-01-30,Very High
+U002493,2025-12-24,3,value,web,search,31,1,2026-01-30,Medium
+U002494,2025-10-05,2,regular,mobile,paid_social,114,3,2026-01-30,High
+U002495,2025-08-18,1,value,mobile,referral,162,5,2026-01-30,High
+U002496,2025-06-25,2,value,web,search,90,3,2026-01-30,Very High
+U002497,2025-11-22,2,premium,mobile,organic,62,2,2026-01-30,Medium
+U002498,2025-12-13,3,premium,mobile,search,42,1,2026-01-30,Medium
+U002499,2025-05-13,2,regular,mobile,organic,258,8,2026-01-30,Very High
+U002500,2025-12-24,1,value,web,search,30,1,2026-01-30,Medium
